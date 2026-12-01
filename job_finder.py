@@ -612,7 +612,7 @@ def fetch_linkedin() -> list[dict]:
             encoded = keyword.replace(" ", "%20")
             url = (
                 f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-                f"?keywords={encoded}&location=Worldwide&f_TPR=r50400&f_WT=2&start=0"
+                f"?keywords={encoded}&location=Nigeria&f_TPR=r86400&f_WT=2&start=0"
             )
             r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code == 429:  # rate limited: wait and try once more
@@ -664,9 +664,19 @@ def fetch_linkedin() -> list[dict]:
     print(f"[LinkedIn] Fetching descriptions for {len(jobs)} jobs...")
     for j in jobs:
         try:
-            r = requests.get(j["url"], headers=HEADERS, timeout=8)
+            jid_m = re.search(r"/view/(\d+)", j["url"])
+            api = f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid_m.group(1)}" if jid_m else j["url"]
+            r = requests.get(api, headers=HEADERS, timeout=10)
+            if r.status_code == 429:
+                time.sleep(15)
+                r = requests.get(api, headers=HEADERS, timeout=10)
             if r.status_code == 200:
                 soup = BeautifulSoup(r.text, "lxml")
+                # Real job location ("London, England, United Kingdom"). f_WT=2 remote
+                # jobs are usually remote within that one country, so this matters most.
+                loc_el = soup.find(class_=lambda c: c and "topcard__flavor--bullet" in c)
+                if loc_el and loc_el.get_text(strip=True):
+                    j["location"] = loc_el.get_text(strip=True)
 
                 # Extract work arrangement from JSON-LD (most reliable signal)
                 # jobLocationType: "TELECOMMUTE" = remote, anything else = not remote
@@ -739,16 +749,9 @@ def fetch_linkedin() -> list[dict]:
             print(f"  [DROP linkedin=onsite] {j['title']} at {j['company']}")
             continue
 
-        # No description: LinkedIn often blocks job pages from cloud runners.
-        # Keep the job (search used the remote-only filter) unless the title
-        # itself says hybrid/on-site, and flag it so the digest says so.
+        # Drop if no description fetched (can't verify)
         if not desc:
-            if is_hybrid_or_onsite(j["title"]) or re.search(r"hybrid|on-?site|in office", j["title"], re.I):
-                print(f"  [DROP no-description, title hybrid] {j['title']} at {j['company']}")
-                continue
-            j["desc_missing"] = True
-            print(f"  [KEEP no-description, title only] {j['title']} at {j['company']}")
-            confirmed_remote.append(j)
+            print(f"  [DROP no-description] {j['title']} at {j['company']}")
             continue
 
         # Drop if description text reveals hybrid/onsite regardless of metadata
@@ -1673,6 +1676,8 @@ def classify_remote(job: dict) -> tuple[str, str]:
         if re.search(r"\b(?:Africa|Nigeria|Worldwide|Global(?:ly)?|Anywhere)\b",
                      loc, re.IGNORECASE):
             return "global", f"location field open worldwide: {loc[:40]}"
+        if re.search(r"EMEA|Europe, Middle East (and|&) Africa", loc, re.IGNORECASE):
+            return "unverified", f"location field is a region that includes Nigeria: {loc[:40]}"
         if not GENERIC_LOCATION.fullmatch(loc):
             return "region_locked", f"location field restricts to: {loc[:40]}"
 
