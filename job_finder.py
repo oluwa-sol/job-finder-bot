@@ -598,6 +598,14 @@ def fetch_linkedin() -> list[dict]:
         "Generative AI Engineer",
         "GoHighLevel Automation",
         "AI Workflow Engineer",
+        "AI Engineer",
+        "Applied AI Engineer",
+        "AI Agent Engineer",
+        "Forward Deployed Engineer AI",
+        "AI Operations",
+        "Automation Engineer",
+        "GTM Engineer",
+        "Claude Code",
     ]
     for keyword in keywords_to_try:
         try:
@@ -607,6 +615,9 @@ def fetch_linkedin() -> list[dict]:
                 f"?keywords={encoded}&location=Worldwide&f_TPR=r50400&f_WT=2&start=0"
             )
             r = requests.get(url, headers=HEADERS, timeout=15)
+            if r.status_code == 429:  # rate limited: wait and try once more
+                time.sleep(20)
+                r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code != 200:
                 print(f"[LinkedIn] Status {r.status_code} for '{keyword}'")
                 time.sleep(3)
@@ -637,12 +648,19 @@ def fetch_linkedin() -> list[dict]:
                     "posted": "",
                     "source": "LinkedIn",
                 })
-            time.sleep(1.5)
+            time.sleep(4)
         except Exception as e:
             print(f"[LinkedIn] Error for '{keyword}': {e}")
             time.sleep(3)
-    # Fetch descriptions and external apply URLs for LinkedIn jobs (cap at 30)
-    jobs = jobs[:30]
+    # Dedupe across keywords and skip jobs already seen, so the description
+    # budget is spent on new jobs only (it used to go on repeats).
+    seen = load_seen()
+    uniq, urls = [], set()
+    for j in jobs:
+        if j["url"] in urls or job_id(j["url"]) in seen or role_key(j) in seen:
+            continue
+        urls.add(j["url"]); uniq.append(j)
+    jobs = uniq[:45]
     print(f"[LinkedIn] Fetching descriptions for {len(jobs)} jobs...")
     for j in jobs:
         try:
@@ -721,9 +739,16 @@ def fetch_linkedin() -> list[dict]:
             print(f"  [DROP linkedin=onsite] {j['title']} at {j['company']}")
             continue
 
-        # Drop if no description fetched (can't verify)
+        # No description: LinkedIn often blocks job pages from cloud runners.
+        # Keep the job (search used the remote-only filter) unless the title
+        # itself says hybrid/on-site, and flag it so the digest says so.
         if not desc:
-            print(f"  [DROP no-description] {j['title']} at {j['company']}")
+            if is_hybrid_or_onsite(j["title"]) or re.search(r"hybrid|on-?site|in office", j["title"], re.I):
+                print(f"  [DROP no-description, title hybrid] {j['title']} at {j['company']}")
+                continue
+            j["desc_missing"] = True
+            print(f"  [KEEP no-description, title only] {j['title']} at {j['company']}")
+            confirmed_remote.append(j)
             continue
 
         # Drop if description text reveals hybrid/onsite regardless of metadata
@@ -838,6 +863,112 @@ def fetch_linkedin_sponsored() -> list[dict]:
             pass
     print(f"[LinkedIn-Sponsored] {len(kept)} jobs offer sponsorship or relocation")
     return kept
+
+
+# ── Source: company job boards (Greenhouse / Lever / Ashby public APIs) ───────
+
+# Companies watched directly, because they sponsor visas or hire remotely and
+# their roles rarely show up on the remote boards. Add one line per company:
+#   (display name, ATS, board id)   board id = the slug in their careers URL
+COMPANY_BOARDS = [
+    # UK / Ireland
+    ("Monzo",       "greenhouse", "monzo"),        # bank, states it sponsors visas
+    ("Wise",        "greenhouse", "wise"),
+    ("GoCardless",  "greenhouse", "gocardless"),
+    ("Cleo",        "greenhouse", "cleo"),         # AI money assistant
+    ("Deliveroo",   "greenhouse", "deliveroo"),
+    ("Intercom",    "greenhouse", "intercom"),     # AI customer service (Fin)
+    ("PolyAI",      "greenhouse", "polyai"),       # voice AI agents
+    ("Form3",       "greenhouse", "form3"),
+    ("Synthesia",   "ashby",      "synthesia"),    # AI video
+    ("ElevenLabs",  "ashby",      "elevenlabs"),   # voice AI
+    ("Faculty",     "ashby",      "faculty"),      # applied AI consultancy
+    ("Multiverse",  "ashby",      "multiverse"),
+    ("Wayve",       "ashby",      "wayve"),        # states it sponsors visas
+    ("Marshmallow", "ashby",      "marshmallow"),
+    ("Paddle",      "ashby",      "paddle"),
+    ("TrueLayer",   "ashby",      "truelayer"),
+    ("Tractable",   "ashby",      "tractable"),
+    ("Spotify",     "lever",      "spotify"),
+    # EU
+    ("N26",         "greenhouse", "n26"),          # Germany
+    ("Adyen",       "greenhouse", "adyen"),        # Netherlands
+    ("Celonis",     "greenhouse", "celonis"),      # Germany, process automation
+    ("DeepL",       "ashby",      "deepl"),        # Germany
+    ("Mollie",      "ashby",      "mollie"),       # Netherlands
+    ("Doctolib",    "ashby",      "doctolib"),     # France, health tech
+    ("n8n",         "ashby",      "n8n"),          # Germany, automation
+    ("Miro",        "ashby",      "miro"),
+    # Remote-first / global
+    ("GitLab",      "greenhouse", "gitlab"),
+    ("Zapier",      "ashby",      "zapier"),
+    ("Stripe",      "greenhouse", "stripe"),
+    ("Cohere",      "ashby",      "cohere"),
+]
+# Checked Nov 2026. Only roles that offer sponsorship or are genuinely global
+# survive classify_remote(), so watching more companies costs no extra scoring.
+
+def fetch_company_boards() -> list[dict]:
+    """Pull every open role from each watched company's public job board.
+
+    Titles are filtered with is_relevant() later in the pipeline like every other
+    source; sponsorship is detected from the full description by classify_remote().
+    """
+    import html as _html
+    jobs = []
+    for name, ats, board in COMPANY_BOARDS:
+        try:
+            if ats == "greenhouse":
+                r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs",
+                                 params={"content": "true"}, headers=HEADERS, timeout=30)
+                r.raise_for_status()
+                for j in r.json().get("jobs", []):
+                    jobs.append({
+                        "title": j.get("title", ""),
+                        "company": name,
+                        "url": j.get("absolute_url", ""),
+                        "apply_url": j.get("absolute_url", ""),
+                        "description": clean_html(_html.unescape(j.get("content", "") or "")),
+                        "location": (j.get("location") or {}).get("name", ""),
+                        "posted": (j.get("updated_at") or "")[:10],
+                        "source": f"Company-{name}",
+                    })
+            elif ats == "lever":
+                r = requests.get(f"https://api.lever.co/v0/postings/{board}", params={"mode": "json"},
+                                 headers=HEADERS, timeout=30)
+                r.raise_for_status()
+                for j in r.json():
+                    jobs.append({
+                        "title": j.get("text", ""),
+                        "company": name,
+                        "url": j.get("hostedUrl", ""),
+                        "apply_url": j.get("applyUrl") or j.get("hostedUrl", ""),
+                        "description": clean_html(j.get("descriptionPlain") or j.get("description", "") or ""),
+                        "location": (j.get("categories") or {}).get("location", ""),
+                        "posted": "",
+                        "source": f"Company-{name}",
+                    })
+            elif ats == "ashby":
+                r = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{board}",
+                                 params={"includeCompensation": "false"}, headers=HEADERS, timeout=30)
+                r.raise_for_status()
+                for j in r.json().get("jobs", []):
+                    jobs.append({
+                        "title": j.get("title", ""),
+                        "company": name,
+                        "url": j.get("jobUrl", ""),
+                        "apply_url": j.get("applyUrl") or j.get("jobUrl", ""),
+                        "description": clean_html(j.get("descriptionPlain") or j.get("descriptionHtml", "") or ""),
+                        "location": j.get("location", ""),
+                        "posted": (j.get("publishedAt") or "")[:10],
+                        "source": f"Company-{name}",
+                    })
+            print(f"[Company boards] {name}: {sum(1 for x in jobs if x['company'] == name)} open roles")
+        except Exception as e:
+            print(f"[Company boards] {name} ({ats}) failed: {e}")
+    relevant = [j for j in jobs if is_relevant(j["title"])]
+    print(f"[Company boards] {len(relevant)} AI/automation roles of {len(jobs)}")
+    return relevant
 
 
 # ── Visa sponsorship detection ────────────────────────────────────────────────
@@ -1012,6 +1143,8 @@ Return ONLY a JSON object, no markdown, no explanation outside the JSON:
             result = json.loads(match.group())
             job["score"] = int(result.get("score", 0))
             job["reason"] = result.get("reason", "")
+            if job.get("desc_missing"):
+                job["reason"] += " (Scored on title only: LinkedIn description not checked, open the link to confirm.)"
         else:
             job["score"] = 0
             job["reason"] = "Could not parse score."
@@ -1708,7 +1841,7 @@ def main():
     for fetcher in [
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
         fetch_jobicy, fetch_himalayas, fetch_workingnomads,
-        fetch_linkedin, fetch_linkedin_sponsored,
+        fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
         t0 = time.time()
@@ -1773,7 +1906,10 @@ def main():
                      "WorkingNomads", "Jobicy", "Arbeitnow"]
     def source_rank(j):
         src = j.get("source", "")
-        return CURATED_FIRST.index(src) if src in CURATED_FIRST else len(CURATED_FIRST)
+        if src in CURATED_FIRST:
+            return CURATED_FIRST.index(src)
+        # Company boards last: many ML research roles, the scorer filters them
+        return len(CURATED_FIRST) + (1 if src.startswith("Company-") else 0)
     new_jobs.sort(key=source_rank)
 
     # Score with Claude (cap at 50 to control API cost)
