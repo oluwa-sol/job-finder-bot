@@ -607,19 +607,24 @@ def fetch_linkedin() -> list[dict]:
         "GTM Engineer",
         "Claude Code",
     ]
-    for keyword in keywords_to_try:
+    # Nigeria alone returned 1-3 jobs a day. Worldwide and EMEA searches add the
+    # global-remote roles; the real-location check later drops country-locked ones.
+    # Window is 3 days: seen_jobs dedupes, so nothing repeats.
+    scopes = ["location=Nigeria", "geoId=92000000", "geoId=91000007"]
+    searches = [(k, sc) for sc in scopes for k in keywords_to_try]
+    for keyword, scope in searches:
         try:
             encoded = keyword.replace(" ", "%20")
             url = (
                 f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-                f"?keywords={encoded}&location=Nigeria&f_TPR=r86400&f_WT=2&start=0"
+                f"?keywords={encoded}&{scope}&f_TPR=r259200&f_WT=2&start=0"
             )
             r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code == 429:  # rate limited: wait and try once more
-                time.sleep(20)
+                time.sleep(45)
                 r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code != 200:
-                print(f"[LinkedIn] Status {r.status_code} for '{keyword}'")
+                print(f"[LinkedIn] Status {r.status_code} for '{keyword}' ({scope})")
                 time.sleep(3)
                 continue
             soup = BeautifulSoup(r.text, "lxml")
@@ -660,7 +665,7 @@ def fetch_linkedin() -> list[dict]:
         if j["url"] in urls or job_id(j["url"]) in seen or role_key(j) in seen:
             continue
         urls.add(j["url"]); uniq.append(j)
-    jobs = uniq[:45]
+    jobs = uniq[:70]
     print(f"[LinkedIn] Fetching descriptions for {len(jobs)} jobs...")
     for j in jobs:
         try:
