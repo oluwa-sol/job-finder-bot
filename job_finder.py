@@ -611,8 +611,17 @@ def fetch_linkedin() -> list[dict]:
     # global-remote roles; the real-location check later drops country-locked ones.
     # Window is 3 days: seen_jobs dedupes, so nothing repeats.
     scopes = ["location=Nigeria", "geoId=92000000", "geoId=91000007"]
-    searches = [(k, sc) for sc in scopes for k in keywords_to_try]
+    # Wider scopes only use the core titles, or LinkedIn rate-limits the run
+    # (69 searches took 29 minutes on 4 Dec). Hard time budget as a backstop.
+    core = ["AI Automation Engineer", "AI Agent Developer", "n8n automation",
+            "AI Solutions Engineer", "AI Workflow Automation", "Applied AI Engineer",
+            "AI Implementation Specialist", "Forward Deployed Engineer AI"]
+    searches = [(k, scopes[0]) for k in keywords_to_try] +                [(k, sc) for sc in scopes[1:] for k in core]
+    t_start = time.time()
     for keyword, scope in searches:
+        if time.time() - t_start > 600:
+            print("[LinkedIn] Search time budget used up, stopping searches")
+            break
         try:
             encoded = keyword.replace(" ", "%20")
             url = (
@@ -621,7 +630,7 @@ def fetch_linkedin() -> list[dict]:
             )
             r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code == 429:  # rate limited: wait and try once more
-                time.sleep(45)
+                time.sleep(25)
                 r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code != 200:
                 print(f"[LinkedIn] Status {r.status_code} for '{keyword}' ({scope})")
@@ -665,7 +674,7 @@ def fetch_linkedin() -> list[dict]:
         if j["url"] in urls or job_id(j["url"]) in seen or role_key(j) in seen:
             continue
         urls.add(j["url"]); uniq.append(j)
-    jobs = uniq[:70]
+    jobs = uniq[:50]
     print(f"[LinkedIn] Fetching descriptions for {len(jobs)} jobs...")
     for j in jobs:
         try:
