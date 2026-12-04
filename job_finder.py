@@ -1905,7 +1905,7 @@ def main():
     source_health = {}
     for fetcher in [
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
-        fetch_jobicy, fetch_himalayas, fetch_workingnomads, fetch_landed,
+        fetch_jobicy, fetch_himalayas, fetch_workingnomads,
         fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
