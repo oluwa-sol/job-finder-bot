@@ -5,48 +5,48 @@
     "seconds": 0.1
   },
   "wwr": {
-    "count": 25,
+    "count": 21,
     "status": "ok",
-    "seconds": 2.5
+    "seconds": 2.6
   },
   "remoteok": {
-    "count": 5,
+    "count": 4,
     "status": "ok",
-    "seconds": 0.9
+    "seconds": 0.5
   },
   "arbeitnow": {
-    "count": 0,
-    "status": "empty",
-    "seconds": 0.2
-  },
-  "jobicy": {
-    "count": 19,
-    "status": "ok",
-    "seconds": 5.4
-  },
-  "himalayas": {
-    "count": 7,
+    "count": 1,
     "status": "ok",
     "seconds": 0.3
+  },
+  "jobicy": {
+    "count": 18,
+    "status": "ok",
+    "seconds": 4.9
+  },
+  "himalayas": {
+    "count": 8,
+    "status": "ok",
+    "seconds": 0.5
   },
   "workingnomads": {
     "count": 5,
     "status": "ok",
-    "seconds": 0.1
+    "seconds": 0.3
   },
   "linkedin": {
-    "count": 2,
+    "count": 1,
     "status": "ok",
-    "seconds": 218.7
+    "seconds": 391.3
   },
   "linkedin_sponsored": {
-    "count": 2,
+    "count": 3,
     "status": "ok",
-    "seconds": 48.2
+    "seconds": 27.7
   },
   "company_boards": {
-    "count": 291,
+    "count": 294,
     "status": "ok",
-    "seconds": 5.8
+    "seconds": 4.9
   }
 }
