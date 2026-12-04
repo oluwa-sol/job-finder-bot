@@ -397,6 +397,52 @@ def fetch_himalayas() -> list[dict]:
 
 # ── Source: Working Nomads ────────────────────────────────────────────────────
 
+def fetch_landed() -> list[dict]:
+    """Landed.jobs lists remote roles open to applicants in Nigeria (Nigeria-named,
+    EMEA and worldwide). Reads the schema.org ItemList on the listing pages only:
+    robots.txt disallows the /j/ job pages."""
+    jobs, seen_urls = [], set()
+    for path in ["/remote-jobs/nigeria/ai", "/remote-jobs/nigeria/software-engineer",
+                 "/remote-jobs/nigeria/data-engineer", "/remote-jobs/nigeria"]:
+        try:
+            r = requests.get("https://www.landed.jobs" + path, headers=HEADERS, timeout=20)
+            if r.status_code != 200:
+                print(f"[Landed] Status {r.status_code} for {path}")
+                continue
+            soup = BeautifulSoup(r.text, "lxml")
+            for sc in soup.find_all("script", type="application/ld+json"):
+                try:
+                    data = json.loads(sc.string or "")
+                except Exception:
+                    continue
+                for d in (data if isinstance(data, list) else [data]):
+                    if d.get("@type") != "ItemList":
+                        continue
+                    for e in d.get("itemListElement", []):
+                        url, name = e.get("url", ""), e.get("name", "")
+                        if not url or url in seen_urls or " at " not in name:
+                            continue
+                        title, company = name.rsplit(" at ", 1)
+                        seen_urls.add(url)
+                        if not is_relevant(title):
+                            continue
+                        jobs.append({
+                            "title": title.strip(),
+                            "company": company.strip(),
+                            "url": url,
+                            "description": f"{title} at {company}. Remote role listed by "
+                                           "Landed as open to applicants in Nigeria.",
+                            "location": "Nigeria-eligible",
+                            "posted": "",
+                            "source": "Landed",
+                        })
+            time.sleep(2)
+        except Exception as e:
+            print(f"[Landed] Error for {path}: {e}")
+    print(f"[Landed] {len(jobs)} relevant jobs found")
+    return jobs
+
+
 def fetch_workingnomads() -> list[dict]:
     """
     The /feed?category=... RSS endpoints started returning 404 (checked Aug 2026).
@@ -1361,7 +1407,7 @@ def is_fresh(job: dict) -> bool:
 # Sources that use remote-only APIs/filters — all results are remote-confirmed
 REMOTE_CONFIRMED_SOURCES = {
     "Remotive", "RemoteOK", "WeWorkRemotely", "WorkingNomads", "RemoteCo",
-    "Jobspresso", "AIJobs", "Wellfound",
+    "Jobspresso", "AIJobs", "Wellfound", "Landed",
     # LinkedIn bot uses f_WT=2 (remote-only work type filter)
     "LinkedIn",
 }
@@ -1445,7 +1491,7 @@ COUNTRY_NOUNS = [
 # Abbreviations and regions that behave like countries in job postings.
 COUNTRY_ABBREV = [
     r"U\.?S\.?A?\.?", r"U\.?K\.?", r"UAE", r"EU", r"EEA",
-    r"LATAM", r"EMEA", r"APAC", r"ANZ",
+    r"LATAM", r"APAC", r"ANZ",  # EMEA left out on purpose: it includes Nigeria
 ]
 
 _COUNTRY_ALT = "|".join(
@@ -1590,7 +1636,7 @@ SOFT_LOCATION_PREFERENCE = [
     r"preference (given )?to candidates (located |based )?in",
     r"remote\s*[-–—]\s*(India|Philippines|Pakistan|Brazil|Mexico|Poland|Ukraine|Vietnam)",
     r"headquarters:\s*remote\s*[-–—]\s*\w+",
-    r"remote \(?(US|USA|United States|UK|EU|Canada|EMEA|APAC|LATAM)\)?[- ]only",
+    r"remote \(?(US|USA|United States|UK|EU|Canada|APAC|LATAM)\)?[- ]only",
     r"\bopen to remote (?:candidates )?(?:within|in) (?:the )?(US|USA|United States|UK|EU|Canada)\b",
 ]
 
@@ -1859,7 +1905,7 @@ def main():
     source_health = {}
     for fetcher in [
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
-        fetch_jobicy, fetch_himalayas, fetch_workingnomads,
+        fetch_jobicy, fetch_himalayas, fetch_workingnomads, fetch_landed,
         fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
