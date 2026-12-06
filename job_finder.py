@@ -2086,8 +2086,21 @@ def main():
     for j in scored:
         j["scraped_at"] = batch_ts
 
-    # Save results
-    LATEST_FILE.write_text(json.dumps(scored, indent=2, ensure_ascii=False), encoding="utf-8")
+    # Save results. Keep the previous runs' jobs from the last 48 hours as well,
+    # so a quiet run never wipes a good batch before /reviewjobs sees it.
+    keep = scored
+    try:
+        cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+        urls = {j["url"] for j in scored}
+        for old in json.loads(LATEST_FILE.read_text(encoding="utf-8")):
+            ts = old.get("scraped_at", "")
+            if old.get("url") not in urls and ts and datetime.fromisoformat(ts) >= cutoff:
+                keep.append(old)
+                urls.add(old.get("url"))
+    except Exception as e:
+        print(f"[Save] Could not merge previous jobs_latest.json: {e}")
+    keep.sort(key=lambda j: j.get("score", 0), reverse=True)
+    LATEST_FILE.write_text(json.dumps(keep, indent=2, ensure_ascii=False), encoding="utf-8")
     save_seen(seen, seen_ts)
 
     print(f"\nTop 5 matches:")
