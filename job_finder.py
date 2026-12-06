@@ -1,3 +1,4 @@
+import json
 #!/usr/bin/env python3
 """
 Job Finder Bot - Damilola Akinbobola
@@ -836,11 +837,12 @@ def fetch_linkedin() -> list[dict]:
 # Countries with a workable sponsored-visa route from Nigeria (Nov 2026):
 # NL Highly Skilled Migrant, DE Blue Card, IE Critical Skills, UK Skilled
 # Worker, UAE employer visa.
-SPONSOR_LOCATIONS = ["Netherlands", "Germany", "Ireland", "United Kingdom",
+SPONSOR_LOCATIONS = ["Finland", "Germany", "Netherlands", "Ireland", "United Kingdom",
                      "United Arab Emirates"]
 SPONSOR_KEYWORDS  = ["AI Engineer visa sponsorship",
                      "AI Automation Engineer relocation",
-                     "LLM Engineer visa sponsorship"]
+                     "LLM Engineer visa sponsorship",
+                     "AI Solutions Engineer relocation"]
 
 def fetch_linkedin_sponsored() -> list[dict]:
     """
@@ -962,6 +964,10 @@ COMPANY_BOARDS = [
     ("Doctolib",    "ashby",      "doctolib"),     # France, health tech
     ("n8n",         "ashby",      "n8n"),          # Germany, automation
     ("Miro",        "ashby",      "miro"),
+    # Finland (Specialist permit route, Dec 2026). Roles here are kept even when
+    # sponsorship is not stated, so Damilola can ask the employer directly.
+    ("Wolt",        "greenhouse", "wolt"),         # Helsinki + Berlin
+    ("Futurice",    "teamtailor", "careers.futurice.com"),  # consultancy, Helsinki + Berlin
     # Remote-first / global
     ("GitLab",      "greenhouse", "gitlab"),
     ("Zapier",      "ashby",      "zapier"),
@@ -970,6 +976,56 @@ COMPANY_BOARDS = [
 ]
 # Checked Nov 2026. Only roles that offer sponsorship or are genuinely global
 # survive classify_remote(), so watching more companies costs no extra scoring.
+
+# Employers in the Finland/Germany relocation plan: their FI/DE roles are kept
+# and flagged "ask about sponsorship" even when the posting does not state it.
+FINLAND_COMPANIES = {"Wolt", "Futurice", "n8n", "Celonis", "DeepL"}
+
+
+def fetch_thehub() -> list[dict]:
+    """TheHub (thehub.io): Nordic startup jobs, English-first. Finland only.
+
+    Listing pages give job ids; each job page carries title and description in
+    its embedded data. Titles are filtered before descriptions are kept.
+    """
+    import html as _html
+    ids = []
+    for q in ["AI", "automation", "machine learning", "python"]:
+        try:
+            r = requests.get("https://thehub.io/jobs", params={"countryCode": "FI", "search": q},
+                             headers=HEADERS, timeout=40)
+            r.raise_for_status()
+            ids += re.findall(r'href="/jobs/([a-f0-9]{24})"', r.text)
+        except Exception as e:
+            print(f"[TheHub] search '{q}' failed: {e}")
+    ids = list(dict.fromkeys(ids))[:60]
+    jobs = []
+    for jid in ids:
+        try:
+            r = requests.get(f"https://thehub.io/jobs/{jid}", headers=HEADERS, timeout=40)
+            r.raise_for_status()
+            t = re.search(r'"title":"((?:[^"\\]|\\.)*)"', r.text)
+            d = re.search(r'"description":"((?:[^"\\]|\\.)*)"', r.text)
+            if not t:
+                continue
+            title = _html.unescape(json.loads('"' + t.group(1) + '"'))
+            if not is_relevant(title):
+                continue
+            desc = json.loads('"' + d.group(1) + '"') if d else ""
+            city = re.search(r"(Helsinki|Espoo|Tampere|Oulu|Turku|Vantaa)", r.text)
+            jobs.append({
+                "title": title, "company": (re.search(r'"name":"([^"]{1,60})"', r.text) or [None, "TheHub startup"])[1],
+                "url": f"https://thehub.io/jobs/{jid}", "apply_url": f"https://thehub.io/jobs/{jid}",
+                "description": clean_html(_html.unescape(desc)),
+                "location": f"{city.group(1) if city else 'Finland'}, Finland",
+                "posted": "", "source": "TheHub", "relocation_market": "Finland",
+            })
+            time.sleep(1)
+        except Exception as e:
+            print(f"[TheHub] job {jid} failed: {e}")
+    print(f"[TheHub] {len(jobs)} AI/automation roles in Finland (from {len(ids)} listings)")
+    return jobs
+
 
 def fetch_company_boards() -> list[dict]:
     """Pull every open role from each watched company's public job board.
@@ -1026,6 +1082,28 @@ def fetch_company_boards() -> list[dict]:
                         "posted": (j.get("publishedAt") or "")[:10],
                         "source": f"Company-{name}",
                     })
+            elif ats == "teamtailor":
+                import xml.etree.ElementTree as ET
+                r = requests.get(f"https://{board}/jobs.rss", headers=HEADERS, timeout=30)
+                r.raise_for_status()
+                ns = {"tt": "https://teamtailor.com/locations"}
+                for it in ET.fromstring(r.content).iter("item"):
+                    locs = [e.text or "" for e in it.iter() if e.tag.endswith("city") or e.tag.endswith("country")]
+                    jobs.append({
+                        "title": it.findtext("title", ""),
+                        "company": name,
+                        "url": it.findtext("link", ""),
+                        "apply_url": it.findtext("link", ""),
+                        "description": clean_html(_html.unescape(it.findtext("description", "") or "")),
+                        "location": ", ".join(dict.fromkeys(x for x in locs if x)),
+                        "posted": "",
+                        "source": f"Company-{name}",
+                    })
+            if name in FINLAND_COMPANIES:
+                for x in jobs:
+                    if x["company"] == name and re.search(r"Finland|Helsinki|Espoo|Tampere|Oulu|Turku|Germany|Berlin|Munich|München|Stuttgart|Hamburg|Cologne|Köln",
+                                                          x["location"], re.I):
+                        x["relocation_market"] = "Finland" if re.search(r"Finland|Helsinki|Espoo|Tampere|Oulu|Turku", x["location"], re.I) else "Germany"
             print(f"[Company boards] {name}: {sum(1 for x in jobs if x['company'] == name)} open roles")
         except Exception as e:
             print(f"[Company boards] {name} ({ats}) failed: {e}")
@@ -1192,7 +1270,7 @@ Company: {job['company']}
 Location: {job['location']}
 Description: {description}
 
-{SPONSORED_GEO_RULE if job.get("remote_verdict") == "sponsored" else ""}Score this job 0-100 based on technical skill match, role fit, remote compatibility, seniority match.
+{SPONSORED_GEO_RULE if job.get("remote_verdict") in ("sponsored", "relocation_ask") else ""}Score this job 0-100 based on technical skill match, role fit, remote compatibility, seniority match.
 Return ONLY a JSON object, no markdown, no explanation outside the JSON:
 {{"score": 85, "reason": "Two sentence max."}}"""
 
@@ -1273,6 +1351,10 @@ def send_digest(jobs: list[dict], health: dict | None = None):
             badge = ('<span style="background:#dbeafe;color:#1e40af;padding:2px 8px;'
                      'border-radius:4px;font-size:11px;font-weight:600;">'
                      f'VISA SPONSORED &middot; {j.get("location","")}</span>')
+        elif verdict == "relocation_ask":
+            badge = ('<span style="background:#ede9fe;color:#5b21b6;padding:2px 8px;'
+                     'border-radius:4px;font-size:11px;font-weight:600;">'
+                     f'{j.get("relocation_market","").upper()} &middot; ASK ABOUT SPONSORSHIP</span>')
         elif verdict == "global":
             badge = ('<span style="background:#dcfce7;color:#166534;padding:2px 8px;'
                      'border-radius:4px;font-size:11px;font-weight:600;">GLOBAL REMOTE</span>')
@@ -1712,6 +1794,15 @@ def classify_remote(job: dict) -> tuple[str, str]:
     desc     = job.get("description", "") or ""
     combined = f"{title} {location} {desc}"
 
+    # 0. Finland / Germany target employers (relocation playbook, Dec 2026).
+    #    Sponsorship is often not stated, but the specialist routes make it
+    #    workable, so keep English roles and flag them to ask the employer.
+    #    Checked before the title rule because "(m/f/d)" is normal in German ads.
+    if job.get("relocation_market") and not _looks_non_english(desc):
+        if offers_sponsorship(desc):
+            return "sponsored", f"visa sponsorship or relocation offered ({location[:30] or 'location n/a'})"
+        return "relocation_ask", f"{job['relocation_market']} role, sponsorship not stated: ask the employer"
+
     # 1. Non-English posting — implies the role is served by a local market
     for pat in NON_ENGLISH_TITLE_PATTERNS:
         if re.search(pat, title, re.IGNORECASE):
@@ -1723,6 +1814,7 @@ def classify_remote(job: dict) -> tuple[str, str]:
     #     stop mattering because the employer will move the candidate there.
     if offers_sponsorship(desc):
         return "sponsored", f"visa sponsorship or relocation offered ({location[:30] or 'location n/a'})"
+
 
     # 2. Structured location field. The curated boards (Himalayas, RemoteOK,
     #    WorkingNomads) return a real value here such as "Portugal", "South
@@ -1841,7 +1933,7 @@ def is_eligible(job: dict) -> bool:
     title = job.get("title", "")
 
     # Sponsored roles are expected to name a country; that is the point.
-    if job.get("remote_verdict") == "sponsored":
+    if job.get("remote_verdict") in ("sponsored", "relocation_ask"):
         return True
 
     # Check explicit exclusions
@@ -1906,7 +1998,7 @@ def main():
     for fetcher in [
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
         fetch_jobicy, fetch_himalayas, fetch_workingnomads,
-        fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards,
+        fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards, fetch_thehub,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
         t0 = time.time()
