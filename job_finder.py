@@ -1778,6 +1778,16 @@ def _looks_non_english(text: str) -> bool:
     return english < 6 and foreign >= 5
 
 
+# Requirements Damilola cannot meet from Nigeria, checked on Finland/Germany
+# relocation roles (Dec 2026): local-language fluency, security clearance,
+# already living in the country.
+RELOCATION_BLOCKERS = re.compile(
+    r"\b(fluen\w*|proficien\w*|native|business[- ]level|C1|C2)\b[^.]{0,60}\b(German|Finnish|Swedish)\b"
+    r"|\b(German|Finnish|Swedish)\b[^.]{0,40}\b(fluen\w*|proficien\w*|native|C1|C2|must|required)\b"
+    r"|security clearance|\b(?-i:NATO)\b|must be based in[- ]country|must (already )?(be based|reside|live) in (Finland|Germany)",
+    re.IGNORECASE)
+
+
 def classify_remote(job: dict) -> tuple[str, str]:
     """
     Classify how confidently a Nigeria-based candidate can take this job.
@@ -1798,6 +1808,8 @@ def classify_remote(job: dict) -> tuple[str, str]:
     #    Sponsorship is often not stated, but the specialist routes make it
     #    workable, so keep English roles and flag them to ask the employer.
     #    Checked before the title rule because "(m/f/d)" is normal in German ads.
+    if job.get("relocation_market") and RELOCATION_BLOCKERS.search(desc):
+        return "region_locked", f"relocation blocker: {RELOCATION_BLOCKERS.search(desc).group(0)[:40]}"
     if job.get("relocation_market") and not _looks_non_english(desc):
         if offers_sponsorship(desc):
             return "sponsored", f"visa sponsorship or relocation offered ({location[:30] or 'location n/a'})"
