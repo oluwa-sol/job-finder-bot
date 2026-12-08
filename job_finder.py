@@ -665,6 +665,7 @@ def fetch_linkedin() -> list[dict]:
             "AI Implementation Specialist", "Forward Deployed Engineer AI"]
     searches = [(k, scopes[0]) for k in keywords_to_try] +                [(k, sc) for sc in scopes[1:] for k in core]
     t_start = time.time()
+    blocked = 0  # consecutive 429s: LinkedIn wants a longer pause, not more requests
     for keyword, scope in searches:
         if time.time() - t_start > 600:
             print("[LinkedIn] Search time budget used up, stopping searches")
@@ -681,8 +682,15 @@ def fetch_linkedin() -> list[dict]:
                 r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code != 200:
                 print(f"[LinkedIn] Status {r.status_code} for '{keyword}' ({scope})")
-                time.sleep(3)
+                blocked = blocked + 1 if r.status_code == 429 else 0
+                if blocked >= 3:  # three in a row: cool down before the next search
+                    print("[LinkedIn] Rate limited 3x in a row, cooling down 90s")
+                    time.sleep(90)
+                    blocked = 0
+                else:
+                    time.sleep(3)
                 continue
+            blocked = 0
             soup = BeautifulSoup(r.text, "lxml")
             cards = soup.find_all("li")
             for card in cards:
@@ -709,7 +717,7 @@ def fetch_linkedin() -> list[dict]:
                     "posted": "",
                     "source": "LinkedIn",
                 })
-            time.sleep(4)
+            time.sleep(6)
         except Exception as e:
             print(f"[LinkedIn] Error for '{keyword}': {e}")
             time.sleep(3)

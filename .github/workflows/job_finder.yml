@@ -2,8 +2,14 @@ name: Job Finder Bot
 
 on:
   schedule:
-    - cron: "0 */4 * * *"   # every 4 hours
+    # GitHub drops many runs scheduled at :00 (busiest minute): 6 slots a day were
+    # giving 1-2 runs. Off-peak minute + 8 slots so enough of them actually fire.
+    - cron: "17 */3 * * *"
   workflow_dispatch:          # manual trigger from GitHub UI
+
+concurrency:
+  group: job-finder
+  cancel-in-progress: false
 
 jobs:
   find-jobs:
