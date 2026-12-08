@@ -2,56 +2,56 @@
   "remotive": {
     "count": 0,
     "status": "empty",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   "wwr": {
-    "count": 31,
+    "count": 21,
     "status": "ok",
-    "seconds": 2.9
+    "seconds": 33.6
   },
   "remoteok": {
-    "count": 5,
+    "count": 7,
     "status": "ok",
-    "seconds": 0.5
+    "seconds": 0.6
   },
   "arbeitnow": {
     "count": 4,
     "status": "ok",
-    "seconds": 0.2
+    "seconds": 0.3
   },
   "jobicy": {
-    "count": 11,
+    "count": 14,
     "status": "ok",
-    "seconds": 5.2
+    "seconds": 4.9
   },
   "himalayas": {
-    "count": 8,
+    "count": 6,
     "status": "ok",
     "seconds": 0.4
   },
   "workingnomads": {
     "count": 4,
     "status": "ok",
-    "seconds": 0.6
+    "seconds": 0.3
   },
   "linkedin": {
-    "count": 17,
+    "count": 5,
     "status": "ok",
-    "seconds": 887.7
+    "seconds": 786.6
   },
   "linkedin_sponsored": {
     "count": 0,
     "status": "empty",
-    "seconds": 78.1
+    "seconds": 52.8
   },
   "company_boards": {
-    "count": 292,
+    "count": 293,
     "status": "ok",
-    "seconds": 5.5
+    "seconds": 5.8
   },
   "thehub": {
     "count": 11,
     "status": "ok",
-    "seconds": 43.8
+    "seconds": 35.5
   }
 }
