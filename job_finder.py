@@ -627,6 +627,11 @@ def fetch_indeed() -> list[dict]:
 
 # ── Source: LinkedIn (guest search) ──────────────────────────────────────────
 
+def run_slot() -> int:
+    """0, 1 or 2, changing every 3 hours (UTC), so consecutive runs share the LinkedIn load."""
+    return (datetime.now(timezone.utc).hour // 3) % 3
+
+
 def fetch_linkedin() -> list[dict]:
     jobs = []
     keywords_to_try = [
@@ -664,6 +669,11 @@ def fetch_linkedin() -> list[dict]:
             "AI Solutions Engineer", "AI Workflow Automation", "Applied AI Engineer",
             "AI Implementation Specialist", "Forward Deployed Engineer AI"]
     searches = [(k, scopes[0]) for k in keywords_to_try] +                [(k, sc) for sc in scopes[1:] for k in core]
+    # Run a third of the searches each run (rotates every 3 hours), so LinkedIn
+    # sees ~13 requests per run instead of ~39. 429s were blocking most searches.
+    slot = run_slot()
+    searches = searches[slot::3]
+    print(f"[LinkedIn] Rotation slot {slot}: {len(searches)} searches this run")
     t_start = time.time()
     blocked = 0  # consecutive 429s: LinkedIn wants a longer pause, not more requests
     for keyword, scope in searches:
@@ -717,7 +727,7 @@ def fetch_linkedin() -> list[dict]:
                     "posted": "",
                     "source": "LinkedIn",
                 })
-            time.sleep(6)
+            time.sleep(10)
         except Exception as e:
             print(f"[LinkedIn] Error for '{keyword}': {e}")
             time.sleep(3)
@@ -858,7 +868,9 @@ def fetch_linkedin_sponsored() -> list[dict]:
     description offers visa sponsorship or relocation (offers_sponsorship).
     """
     jobs, seen_urls = [], set()
-    for loc in SPONSOR_LOCATIONS:
+    locs = SPONSOR_LOCATIONS[run_slot()::3]  # 2 countries per run, all 6 every 9 hours
+    print(f"[LinkedIn-Sponsored] This run: {', '.join(locs)}")
+    for loc in locs:
         per_loc = 0
         for keyword in SPONSOR_KEYWORDS:
             if per_loc >= 8:
@@ -900,7 +912,7 @@ def fetch_linkedin_sponsored() -> list[dict]:
                         "posted": "",
                         "source": "LinkedIn-Sponsored",
                     })
-                time.sleep(1.5)
+                time.sleep(6)
             except Exception as e:
                 print(f"[LinkedIn-Sponsored] Error for '{keyword}' in {loc}: {e}")
                 time.sleep(3)
@@ -911,12 +923,19 @@ def fetch_linkedin_sponsored() -> list[dict]:
     for j in jobs:
         try:
             r = requests.get(j["url"], headers=HEADERS, timeout=8)
-            if r.status_code != 200:
-                continue
-            soup = BeautifulSoup(r.text, "lxml")
-            desc_el = soup.find("div", class_="description__text") or \
-                      soup.find("div", class_="show-more-less-html__markup")
+            if r.status_code == 429:
+                time.sleep(20)
+                r = requests.get(j["url"], headers=HEADERS, timeout=8)
+            soup = BeautifulSoup(r.text, "lxml") if r.status_code == 200 else None
+            desc_el = soup and (soup.find("div", class_="description__text") or
+                                soup.find("div", class_="show-more-less-html__markup"))
             if not desc_el:
+                # LinkedIn blocked the description. Don't drop it unseen: list it
+                # as "sponsorship unverified" so Damilola checks it by hand.
+                j["relocation_market"] = f"{j['location']} (sponsorship unverified)"
+                print(f"  [KEEP unverified, description blocked] {j['title']} at {j['company']}")
+                kept.append(j)
+                time.sleep(3)
                 continue
             j["description"] = clean_html(desc_el.get_text())
             for a in soup.find_all("a", href=True):
@@ -931,7 +950,7 @@ def fetch_linkedin_sponsored() -> list[dict]:
                 kept.append(j)
             else:
                 print(f"  [DROP no sponsorship stated] {j['title']} at {j['company']}")
-            time.sleep(1)
+            time.sleep(3)
         except Exception:
             pass
     print(f"[LinkedIn-Sponsored] {len(kept)} jobs offer sponsorship or relocation")
