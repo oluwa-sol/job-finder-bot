@@ -89,6 +89,21 @@
     "scraped_at": "2026-12-15T16:09:22.918307+00:00"
   },
   {
+    "title": "Job Title: Physical AI Open Source Engineer (f/m/d) for R&I Autonomous & Physical AI Exploration team",
+    "company": "SAP",
+    "url": "https://www.linkedin.com/jobs/view/4500756064",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 72,
+    "reason": "Strong match on applied AI systems engineering, orchestration, RAG, evaluation, and building reliable agentic workflows, which map well to physical AI exploration and prototyping. However, the profile is more automation/productivity-focused than open-source engineering for autonomous/physical AI research, and there is limited evidence of low-level robotics, simulation, or formal research contributions.",
+    "scraped_at": "2026-12-15T21:10:00.927823+00:00"
+  },
+  {
     "title": "Principal AI Engineer",
     "company": "Truvio TMS",
     "url": "https://www.linkedin.com/jobs/view/4501420403",
@@ -117,6 +132,21 @@
     "score": 71,
     "reason": "Strong match on AI orchestration, automation, API integrations, observability-minded workflows, and remote async delivery, especially for agentic systems and production workflows. Fit is limited by lighter evidence of deep backend infrastructure ownership, auth/authorization design, SLOs/on-call operations, and systems-level service scaling compared with the role's infrastructure-heavy focus.",
     "scraped_at": "2026-12-14T14:44:28.947408+00:00"
+  },
+  {
+    "title": "AI & Automation Developer SAP (all genders)",
+    "company": "adesso business consulting AG",
+    "url": "https://www.linkedin.com/jobs/view/4397213691",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 62,
+    "reason": "Strong match on automation, workflow orchestration, API integrations, and client-facing delivery, which aligns well with AI and automation development. However, the SAP-specific stack is not evidenced, so the fit is solid but not direct for this role.",
+    "scraped_at": "2026-12-15T21:10:00.927823+00:00"
   },
   {
     "title": "Tech Lead, Data Mesh and AI Platforms team",
