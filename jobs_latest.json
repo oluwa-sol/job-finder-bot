@@ -1,5 +1,20 @@
 [
   {
+    "title": "AI Systems & Automation Engineer",
+    "company": "Jobgether",
+    "url": "https://www.linkedin.com/jobs/view/4501488013",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 92,
+    "reason": "Strong match for AI systems and automation engineering: Damilola has direct experience building multi-agent LLM workflows, RAG pipelines, orchestration, validation, and production automations with n8n, LangChain, OpenAI, and Claude. Seniority and scope also fit well, with shipped client systems, stakeholder training, and end-to-end automation delivery closely aligned to the role.",
+    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
+  },
+  {
     "title": "Senior AI Engineer (f/m/x)",
     "company": "Otherworldly",
     "url": "https://www.arbeitnow.com/jobs/companies/otherworldly/senior-ai-engineer-berlin-27903",
@@ -12,6 +27,21 @@
     "score": 89,
     "reason": "Strong match on shipped LLM automation systems, multi-agent orchestration, real-time validation, and CRM/outbound tooling that maps closely to Otherworldly’s agentic pitching infrastructure. Seniority is slightly below traditional senior-engineer depth, but the candidate has clear production experience, client-facing ownership, and relevant automation experience for a high-impact startup role.",
     "scraped_at": "2026-12-14T14:44:28.947408+00:00"
+  },
+  {
+    "title": "(Lead) Automation Engineer",
+    "company": "Hyperion Robotics",
+    "url": "https://www.linkedin.com/jobs/view/4459800696",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 88,
+    "reason": "Strong match for a Lead Automation Engineer: Damilola has hands-on experience building complex workflow automations, multi-agent LLM systems, API integrations, and production-grade validation/human-in-the-loop controls. The main gap is that the profile is more AI automation and workflow orchestration than traditional robotics or deeply senior engineering leadership, but the overall technical fit and role level are very strong.",
+    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
   },
   {
     "title": "Technical Project Manager, Agentic AI (m/f/d)",
@@ -27,6 +57,21 @@
     "score": 82,
     "reason": "Strong match for agentic AI delivery, LLM orchestration, multi-agent systems, automation tooling, and client-facing implementation leadership. Slightly less direct fit for a formal Technical Project Manager title since the profile is more hands-on builder/engineer than traditional PM, but the candidate has relevant coordination, documentation, and stakeholder training experience.",
     "scraped_at": "2026-12-15T16:09:22.918307+00:00"
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Workday",
+    "url": "https://www.linkedin.com/jobs/view/4484608128",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 78,
+    "reason": "Strong fit for applied AI automation, LLM orchestration, agentic workflows, RAG, evaluation, and production integrations, which maps well to practical AI engineering work. Slightly below ideal because the profile is more automation/consulting-oriented than a traditional product-focused Applied AI Engineer role at Workday, with less evidence of large-scale software engineering or model development depth.",
+    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -72,6 +117,36 @@
     "score": 71,
     "reason": "Strong match on AI orchestration, automation, API integrations, observability-minded workflows, and remote async delivery, especially for agentic systems and production workflows. Fit is limited by lighter evidence of deep backend infrastructure ownership, auth/authorization design, SLOs/on-call operations, and systems-level service scaling compared with the role's infrastructure-heavy focus.",
     "scraped_at": "2026-12-14T14:44:28.947408+00:00"
+  },
+  {
+    "title": "Tech Lead, Data Mesh and AI Platforms team",
+    "company": "Nordea",
+    "url": "https://www.linkedin.com/jobs/view/4460339575",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 62,
+    "reason": "Strong match on AI platform automation, LLM orchestration, workflow design, APIs, and production client delivery. However, this is a Tech Lead role in a data mesh and AI platforms team, so the fit is limited by lack of explicit large-scale data platform, data mesh, cloud infrastructure, and formal engineering leadership experience.",
+    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
+  },
+  {
+    "title": "AI Full Stack Engineer",
+    "company": "Wyndham Hotels & Resorts",
+    "url": "https://www.linkedin.com/jobs/view/4502659340",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 62,
+    "reason": "Strong match on AI automation, LLM orchestration, API integrations, workflow automation, and building production-grade agentic systems. Fit is weaker on explicit full-stack software engineering, enterprise product development, and likely larger-team/backend/frontend depth expected for an AI Full Stack Engineer at a major hospitality company.",
+    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
   },
   {
     "title": "AI Scientist, Agentic CAD (AI4Engineering)",
