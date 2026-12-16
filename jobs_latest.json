@@ -270,6 +270,35 @@
     "scraped_at": "2026-12-16T00:13:49.488539+00:00"
   },
   {
+    "title": "AI Automation Instructor (Part-Time | Remote )",
+    "company": "TECHNOPACT",
+    "url": "https://www.linkedin.com/jobs/view/4503099725",
+    "description": "Company DescriptionTechnopact is a technology education and training organisation founded in November 2025, dedicated to equipping individuals with practical, industry-relevant technology skills. Through structured training programmes, hands-on projects, and guided instruction, we empower learners to build confidence, apply their knowledge, and succeed in an increasingly digital world.Our approach focuses on practical learning, problem-solving, and developing skills that can be applied in real-world environments. We are committed to creating opportunities for individuals to explore emerging technologies and prepare for the future of work.Role DescriptionTechnopact is seeking a skilled and passionate AI Automation Instructor (Part-Time | Remote) to develop and deliver a practical, beginner-friendly AI Automation training programme.The selected instructor will be responsible for designing the course curriculum, preparing learning materials, and delivering engaging online lessons covering AI tools, automation platforms, workflow development, and real-world applications.Key responsibilities include conducting live virtual classes, guiding students through hands-on projects and assignments, providing constructive feedback, answering technical questions, and monitoring learners' progress throughout the programme.The instructor will collaborate with Technopact to ensure quality training delivery and continuously improve the learning experience.The programme will run for two months and is designed for beginners.Engagement Structure: This is a part-time, remote instructor partnership operating on a 50/50 revenue-sharing arrangement. The instructor will receive 50% of net tuition revenue, while Technopact will retain 50%. Technopact will handle student recruitment, marketing, registration, and administrative coordination.QualificationsDemonstrable practical experience in AI automation and workflow development.Proficiency in AI and automation platforms such as n8n, Make, Zapier, and AI integration tools.Ability to build and demonstrate functional automation workflows.Strong understanding of how AI can be integrated into business processes and everyday tasks.Ability to explain technical concepts in simple, beginner-friendly language.Strong teaching, presentation, and communication skills.Ability to develop structured lessons, practical exercises, and real-world projects.Comfort with online teaching and remote collaboration tools.Good organisational skills and the ability to commit to an agreed teaching schedule.Previous teaching, mentoring, or training experience is an advantage.A portfolio, GitHub profile, or demonstrations of previous automation projects will be an added advantage.Compensation and EngagementThis position operates on a 50/50 revenue-sharing basis, rather than a fixed monthly salary. Revenue sharing will be calculated after applicable payment processing charges and refunds.The successful candidate must be available to commit to the full two-month programme and fulfil the agreed teaching responsibilities. Show more Show less",
+    "location": "Lagos, Lagos State, Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Lagos, Lagos State, Nigeria",
+    "score": 72,
+    "reason": "Biggest gap: this is primarily a teaching/instructor role, so despite strong hands-on automation expertise, the candidate is less directly aligned than a pure builder role. Fit is still solid because Damilola has practical n8n/Make/Zapier/LLM workflow experience, real client projects, and stakeholder coaching experience that map well to beginner-friendly curriculum delivery and live demonstrations.",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
+  },
+  {
+    "title": "Accounting AI Workflow Specialist (On-site in Dubai)",
+    "company": "Puffy",
+    "url": "https://www.linkedin.com/jobs/view/4501157211",
+    "description": "Ready to build AI workflows that make accounting reconciliations more reliable and less manual?Total annual cash compensation: Up to AED 224,400 + comprehensive benefitsBase salary up to AED 17,000/month + monthly performance bonus of up to 10% of baseLocation: Dubai, UAE — On-site, with relocation assistance and visa supportPotential career path: Accounting AI Workflow Specialist → Senior AI Workflow Specialist → AI Automation Lead.Career progression that takes 4-5 years elsewhere can happen in 1-2 years here for high performers.The OpportunityPuffy is a technology-driven e-commerce business with over $1 billion in lifetime sales, powered by analytics, data and artificial intelligence.Our teams bring together software development, quality assurance, machine learning and AI, marketing, design, conversion rate optimization, talent augmentation, HR, operations, legal, finance and customer success.As our Accounting AI Workflow Specialist, you’ll personally build, test and maintain AI-assisted reconciliation workflows for RGG’s accounting team supporting Puffy. Your work will cover source preparation, matching, exception review and handover within agreed priorities.You’ll report to the Accounting Manager in a hands-on individual-contributor role with no direct reports. Accountants retain responsibility for accounting treatment and final reconciliation sign-off.The Problems You’ll OwnReliable reconciliation without repetitive comparison. Accounting teams work with source files in different formats and levels of organization. Build dependable preparation and review workflows that reduce total human effort while preserving accounting judgement.Improvements that keep working after handover. A successful trial needs to become something accountants can understand, repeat on a later cycle and maintain. Make the output traceable and the review decisions clear.What You’ll OwnMap the work: Define the purpose, sources, matching rules, handoffs and review decisions with accountants. Turn them into a testable workflow specification.Build the workflow: Use AI to create and refine reusable data preparation, comparison and exception outputs. Work through differing source structures and ambiguous matches.Test the result: Compare outputs with source records and accountant-reviewed examples. Investigate exceptions and correct errors before recommending use.Make review practical: Separate supported matches from items requiring accountant judgement, with clear references back to source records.Hand over and maintain: Produce operating instructions and test notes, check them with users, monitor subsequent runs and own fixes through resolution.Show the effect: Compare quality and total human effort across comparable runs, including preparation, review, correction and maintenance. Report elapsed turnaround separately.In your first 12 months, you’ll turn selected reconciliations into tested, documented workflows that accountants can use on later cycles. You’ll help shape how accounting improvements are checked, adopted and maintained.What This Can Mean for Your CareerOwn implementation from build to handover. Choose working methods for approved, low-risk analysis and testing, propose matching and exception approaches, and bring working outputs and evidence directly to the Accounting Manager.Develop judgement accountants can rely on. Learn to distinguish a plausible match from a supported one and make exceptions clear enough for others to review.Build work that lasts beyond the first run. Develop the testing, documentation and handover skills that make your workflows repeatable and useful to the team.You’ll work through iterations with accountants and your AI workflow counterpart, taking responsibility for the implementation and the quality of its outputs.What You’ll NeedPersonal AI workflow delivery: Hands-on delivery of reusable AI-assisted or automated business workflows, with personal responsibility for testing and improving outputs.Source comparison and matching: The ability to prepare and compare differently structured spreadsheets or exported data, define matching logic and present exceptions for review.Accounting literacy: Practical understanding of e-commerce reconciliations sufficient to work with accountants on source records, controls and traceability.Validation and judgement: Sound judgement when checking generated outputs, investigating discrepancies and communicating what a workflow can and cannot support.Documentation and adoption: The ability to document a workflow clearly and work with users until they can repeat it.Willingness to work extended hours and weekends as needed.Good to HaveExperience improving recurring e-commerce processes involving multiple data sources.Experience maintaining workflows after handover and measuring quality and total human effort over repeat runs.Familiarity with connecting business data sources through approved workflow tools or simple scripts.The Resources to Build OnPuffy has been AI-first since December 2023. You’ll have company-provided AI tools, including ChatGPT and Claude, AI agents, bots, plugins, AI projects and automations through platforms such as n8n.You’ll also receive relevant department tools, data, assets and specialist support. Use them to build, test and improve accounting workflows while remaining accountable for validation, traceability and outputs accountants can understand and repeat.The Puffy DNAWe’re ambitious, fast-paced and focused on turning ideas into results.Be the Owner: Take responsibility for outcomes and follow work through completion.Execute with Urgency: Make thoughtful decisions quickly and act decisively.Demand Excellence: Solve difficult problems and keep improving your craft.Be AI-First: Use multi-turn AI conversations to challenge assumptions and improve your work.Go All-In: Work together when the mission demands it.✨ Your Total Compensation & Benefits💰 CompensationUp to AED 17,000/month (tax-free) + monthly performance bonus of up to 10% of baseAnnual salary review every JanuaryTax-free incomeAnnual return flight allowance to your home countryParking allowance (up to AED 7,800 annually)🏥 Health & ProtectionPremium worldwide health coverage (AED 1 Million limit)Life insurance & Personal Accident Insurance (24x monthly salary)🌴 Time Off22 working days annual leave + UAE public holidays🌍 Relocation Support (International Hires)UAE work visa sponsorshipInternational flights & airport transfers14-day 4-star hotel accommodation💼 Work EnvironmentAI-First organization with access to AI-native tool stackPremium office environment in Dubai Internet CityUp to $5,000 annual learning budget for courses and certificationsInternational team collaboration, 16+ nationalities in one office. Your assumptions get challenged daily.🏆 Rewards & RecognitionEligibility for selection to the Leaders Club, an elite recognition program featuring premium wellness memberships, exclusive networking with senior leadership, and annual leadership retreatsEligibility for nomination as 'We Are' Champion of the Month, monthly recognition with gift vouchers and company-wide celebration for exceptional contributions✅ Other BenefitsEnd of Service Gratuity per UAE lawPuffy product discount up to 50%Ready to Build Workflows People Rely On?Click “Apply” to submit your application. Show us a workflow you personally built, how you checked its outputs and what improved when people used it. Show more Show less",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Ireland)",
+    "score": 72,
+    "reason": "Biggest gap is that this is an accounting/domain-specific reconciliation role, so Damilola lacks direct finance/accounting operations experience and the work centers on accountant-led judgment rather than pure AI automation. Fit is still solid because the role is hands-on workflow building with AI-assisted data preparation, matching, exception handling, testing, documentation, and maintenance—very aligned with his multi-agent orchestration, n8n, LLM integration, validation, and stakeholder training experience.",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
+  },
+  {
     "title": "TRM Labs: GTM AI Systems, Revenue Ops",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
@@ -464,6 +493,22 @@
     "scraped_at": "2026-12-15T16:09:22.918307+00:00"
   },
   {
+    "title": "AI Agent Engineer, Internal Workflows (Based on-site in Dubai)",
+    "company": "Puffy",
+    "url": "https://www.linkedin.com/jobs/view/4501152329",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: the role has no description, so there is no evidence of the exact stack, workflows, or seniority expectations, which caps confidence at 60. Fit-wise, the title suggests hands-on AI agent/internal workflow building, and Damilola has strong direct experience with LLM orchestration, multi-agent systems, n8n, integrations, validation, and shipping automations end-to-end. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
+  },
+  {
     "title": "AI Engineer",
     "company": "Orbis Group",
     "url": "https://www.linkedin.com/jobs/view/4503227307",
@@ -526,6 +571,22 @@
     "score": 60,
     "reason": "Biggest gap: the role is opaque with no description, so seniority, domain, and day-to-day responsibilities are unknown and this caps confidence even though the title suggests a senior level. Fit-wise, Damilola matches hands-on applied AI building, LLM orchestration, automation, and integration work well, but the lack of details prevents an 80+ score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI Platform Engineer - Integration & HyperAutomation",
+    "company": "The Clorox Company",
+    "url": "https://www.linkedin.com/jobs/view/4479039586",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is the missing job description, which forces a conservative max of 60 and leaves unclear whether the role is centered on Clorox-specific enterprise platforms like SAP/Power Platform/Salesforce or deeper platform engineering beyond his current stack. Fit is solid for hands-on integration and hyperautomation work: he has shipped multi-agent workflows, LLM orchestration, n8n/Make/Zapier automations, API/webhook integrations, validation checkpoints, and client-facing implementations, but this is likely a mid-level rather than senior platform engineering match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
   },
   {
     "title": "Medior AI Engineer",
@@ -622,6 +683,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI Model Optimization Architect - Cork, Ireland",
+    "company": "Qualcomm",
+    "url": "https://www.linkedin.com/jobs/view/4494700023",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that this is an AI Model Optimization Architect role at a senior/architect level, which likely implies model optimization, ML tuning, or research-adjacent work beyond Damilola’s proven LLM automation and orchestration experience. Fit is still moderate because they are a hands-on builder with strong agentic workflows, APIs, RAG, and production automation, but the lack of job description and the likely seniority cap keep this at 55. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
   },
   {
     "title": "AI Engineer at Superpower Hub",
@@ -758,6 +835,21 @@
     "score": 28,
     "reason": "Strong automation, systems orchestration, and workflow engineering background, but the role appears to be for hands-on mechanical/mechatronics/automation engineering or technician work, which is a poor match for his primarily AI/LLM and software automation experience. The candidate is technically capable and adjacent to automation, but seniority and core discipline alignment are limited without clear mechanical, controls, PLC, robotics, or industrial automation experience.",
     "scraped_at": "2026-12-16T06:17:12.547184+00:00"
+  },
+  {
+    "title": "Computational Neuroscientist (AI Training)",
+    "company": "micro1",
+    "url": "https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training",
+    "description": "Opportunity Snapshot Pay: $60–$120 per hour Commitment: 10+ hours per week, flexible schedule Location: Remote You'll need: Recent hands-on research or work in computational neuroscience, with real coding experience (Python or MATLAB). Your tasks: Solve and review real computational neuroscience problems, such as modeling, data analysis, and interpreting results, and explain your decisions. About the project You already know when a model that fits the data is still wrong, and when a clean result is really an artifact. This project pays $60–$120 an hour for that same judgment. micro1 is working with a client that builds and tests AI models on real science and engineering problems. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's. What you'll do Build, check, or critique models of neurons, circuits, and neural dynamics. Analyze neural data (spikes, imaging, EEG, fMRI) and decide whether a result is real. Decide if a method, a statistical test, or a conclusion is correct. Review other experts' solutions and say if they are right or wrong. Write a short explanation of each decision so someone else can follow your reasoning. Deliver work through the project platform within agreed deadlines. What we're looking for Recent hands-on work, ideally in the last 12 months, in computational neuroscience, neural data analysis, or neural modeling. Advanced training in neuroscience or a related field (PhD, PhD candidate, or equivalent research experience). Strong coding experience in Python or MATLAB. Public work we can look at: publications, preprints, or GitHub. This is expected, but not required if other signals are strong. Early-career researchers (0-2 years) with strong public work are welcome. Experience with machine learning or AI tools is a plus. Advanced English. This is not a fit for clinical practice with no computational work, or for machine learning roles with no neuroscience. How it works Apply and answer a few short screening questions about your experience. Complete the computational neuroscience interview with our AI interviewer. It's a voice conversation about your hands-on work, with nothing to write or upload. A completed interview is the fastest way to be reviewed for this project. Get approved after a review of your background, public work, and interview. Start working on tasks through the project platform. Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Wed, 16 Dec 2026 17:18:13 GMT",
+    "source": "Himalayas",
+    "age_days": 0.0,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 20,
+    "reason": "Biggest gap: this role requires recent hands-on computational neuroscience research and coding in that domain, which Damilola does not have. Fit is limited to strong Python/automation and explanation skills, but the neuroscience modeling/data-analysis work, advanced neuroscience training, and relevant public research output are missing.",
+    "scraped_at": "2026-12-16T18:14:38.774764+00:00"
   },
   {
     "title": "AI Scientist - AI4Science (Quantum Physics)",
