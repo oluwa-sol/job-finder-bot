@@ -45,20 +45,6 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
-    "title": "Senior AI Engineer (f/m/x)",
-    "company": "Otherworldly",
-    "url": "https://www.arbeitnow.com/jobs/companies/otherworldly/senior-ai-engineer-berlin-27903",
-    "description": "We're looking for a ( Senior) AI Engineer to help us build Otherworldly into the default way artists get booked. Who we are 👪 We believe live music is one of the best things humans do, and that far more artists deserve to make a living from it than currently can. That's the opportunity we're building for. The industry still runs on cold emails and who-knows-who, and it's about to be rebuilt. AI now lets small teams achieve incredible things, and we intend to be the team that rebuilds this one. Otherworldly is an AI-native talent management and booking company. We run an actual roster, meaning real tours, real riders, real settlements, and we're turning everything we've learned into agentic infrastructure. That means a database of 250,000+ bookers worldwide and algorithmic pitching systems that get the right artist in front of the right promoter at scale. It's working. We closed our seed round with roster and revenue traction already built. Between us, we've managed No.1 artists and Grammy nominees, led strategy for household-name brands, and founded YC-backed companies. Requirements You'll thrive here if **🚢 You've shipped LLM systems that real people depend on. **Not demos, not prototypes, but enterprise-scale systems handling real conversations with real consequences. **🧑‍💻You think about the customer, the product, and the technology simultaneously. **We're building at the bleeding edge of AI, but we're not academics. Impact is what matters. **📈 You hold yourself to a high bar. **You've shown ambition and excellence somewhere in your life - professionally, academically, or otherwise - and you want your work to matter. 🎵 You love music, or want to work for people who do. Everything we build exists to get artists booked, paid, and heard. Strong plus ✅ Experience with outbound sales automation, CRM systems, or B2B communication tooling - our pitching infrastructure is, at its core, outbound automation done right Familiarity with fine-tuning workflows (LoRA, PEFT, instruction tuning) Background in NLP, information extraction, or dialogue systems Benefits Founding-level equity and genuine ownership of the core agentic architecture Direct influence on the product roadmap from day one A front-row seat to an industry being rebuilt, working from Berlin, one of the world's great music cities Access to one of the most exciting sectors on earth, working with musicians, venues, brands, and talent agents. Company laptop Health insurance Sports club memberships 5 days/week in our Berlin office, working side-by-side with the whole team Blue Card EU Visa sponsorship if required Find Jobs in Germany on Arbeitnow",
-    "location": "Berlin",
-    "posted": 1797251460,
-    "source": "Arbeitnow",
-    "remote_verdict": "sponsored",
-    "remote_note": "visa sponsorship or relocation offered (Berlin)",
-    "score": 89,
-    "reason": "Strong match on shipped LLM automation systems, multi-agent orchestration, real-time validation, and CRM/outbound tooling that maps closely to Otherworldly’s agentic pitching infrastructure. Seniority is slightly below traditional senior-engineer depth, but the candidate has clear production experience, client-facing ownership, and relevant automation experience for a high-impact startup role.",
-    "scraped_at": "2026-12-14T14:44:28.947408+00:00"
-  },
-  {
     "title": "AI Quality & Evaluation Engineer",
     "company": "Wärtsilä",
     "url": "https://www.linkedin.com/jobs/view/4502702729",
@@ -374,21 +360,6 @@
     "scraped_at": "2026-12-16T09:13:15.115557+00:00"
   },
   {
-    "title": "Software Engineer - AI Tooling Infrastructure",
-    "company": "Supabase",
-    "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a Software Engineer, AI Tooling Infrastructure to join our AI Tooling team and help build and run the backend services behind Supabase’s AI products. The Supabase MCP server is one example of what the team runs in production, alongside the services that support agent skills and the dashboard assistant. You’ll work closely with the Platform, SRE, Auth, Billing and Edge Functions teams, and with the engineers on the AI Tooling team who build the product surfaces. The AI Tooling team runs its own services in production and carries its own on-call. Traffic from AI clients and agents behaves differently from traffic from people: hundreds of calls a minute, retry loops, and no reading of deprecation warnings. This role makes sure the services they use are reliable, correctly authorized and observable. It is a systems and infrastructure role rather than a product AI role, and it is not an SRE role. You will build and operate these systems, not only advise on them. This role is ideal for someone who thrives in async, fast-paced environments, owns what they ship in production, and is excited about building developer tools that scale to millions. What You’ll Be Responsible For In this role, you’ll: Build and operate the production backend services behind Supabase’s AI products, including the MCP server: deployment, scaling, configuration and release. Take ownership of how those services are structured, including splitting or reshaping a service when that makes it safer to run and easier to change. Define, measure and meet reliability targets for the services the team runs. Set SLOs with the SRE team, track error budgets, and use them to decide what to fix first. Participate in the AI Tooling team on-call rotation, and be a first responder for incidents in those services. Investigate, fix, coordinate with other teams during incidents, and write the follow-ups and runbooks. Work the AI Tooling team support queue alongside on-call, and turn recurring issues into fixes rather than repeated manual answers. Own authentication and authorization for AI and agent clients: OAuth apps, scoped tokens, and permissions that make sense for agents as well as humans, including how we change or deprecate a permission without breaking existing integrations. Own observability for the services the team runs: metrics, traces, logs, dashboards and alerts, so we find problems before customers do. Handle capacity and abuse for agent traffic: rate limits, cost and safety controls, and behavior under load or when a dependency degrades. Improve the architecture of the services the team owns as they grow, including splitting or reshaping a service when that makes it safer to run and easier to change. Work with the Platform team on shared code, review ownership and release process, and with the SRE team on infrastructure, alerting and incident practice. Contribute to the code of the AI Tooling team’s tools, such as the MCP server, where it affects reliability and security, in partnership with the engineers who own the product surface. You Might Be a Good Fit If You Must have: Have 5+ years of experience building and running backend services in production, and have carried on-call for them. Write strong TypeScript or Go, and are comfortable working in the other. Have designed and operated APIs with real consumers: versioning, error handling, rate limiting, and backwards-compatible change. Know OAuth , OIDC, JWT and API authorization well enough to debug them in production and to explain where implementations commonly deviate from the spec. Have a good understanding of PostgreSQL and relational databases. Are comfortable with CI/CD, Docker and containerized deployments, and with infrastructure as code. Any tool is fine. Can debug across services: follow a slow or failing request through several systems using metrics, traces and logs. Communicate clearly in writing, work with a wide range of stakeholders, and thrive in async, globally distributed teams. Are comfortable navigating ambiguity and moving quickly. Pick your centre of gravity. We expect you to be deep in at least one of these, and to tell us which: APIs and auth: You have designed permission models, token scopes or OAuth flows for third-party or machine clients, and you have migrated them without breaking users. Operations: You have run production services yourself: carried the pager, written alerts and runbooks, used SLOs or similar to decide what to fix, and made shared systems less risky over time. Gateways and distributed systems: You have built or run proxies or gateways, or debugged hard failures across services (retries, partial failures, upstream outages, fail-open vs fail-closed decisions), and you can reason about load and degradation. Nice to have: Experience with agent tooling (MCP or similar), or serving traffic from AI agents and LLM clients. Experience moving a service out of a larger codebase while keeping existing clients working. Experience with Grafana, OpenTelemetry, Logflare or a similar observability stack, and real SLO work. Open-source contributions, especially to Node.js, Go, TypeScript or API tooling. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. About the Team Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. ~400 team members 60+ countries 20+ languages spoken Over $1B raised (including our $500M Series F) 540,000+ community members We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-    "location": "Anywhere",
-    "posted": "2026-12-14T08:26:54+00:00",
-    "source": "Jobicy",
-    "age_days": 0.3,
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: Anywhere",
-    "score": 71,
-    "reason": "Strong match on AI orchestration, automation, API integrations, observability-minded workflows, and remote async delivery, especially for agentic systems and production workflows. Fit is limited by lighter evidence of deep backend infrastructure ownership, auth/authorization design, SLOs/on-call operations, and systems-level service scaling compared with the role's infrastructure-heavy focus.",
-    "scraped_at": "2026-12-14T14:44:28.947408+00:00"
-  },
-  {
     "title": "AI Application Development Engineer Graduate (Corporate Service System - Procurement) - 2027 Start",
     "company": "ByteDance",
     "url": "https://www.linkedin.com/jobs/view/4478511512",
@@ -510,6 +481,54 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "Forward Deployed AI Engineer",
+    "company": "Lumora Solutions",
+    "url": "https://www.linkedin.com/jobs/view/4503066971",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so the real stack, scope, and seniority are unknown, which limits confidence and triggers a max 60 cap. Fit-wise, Damilola is a hands-on builder with strong LLM automation, agent orchestration, and integrations experience, so he could likely handle a forward-deployed AI engineering role if it centers on client-facing implementation. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+  },
+  {
+    "title": "ServiceNow GenAI Engineer – (Relocation Provided)",
+    "company": "Wypoon Technologies",
+    "url": "https://www.linkedin.com/jobs/view/4497400760",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this role has no description, so the actual ServiceNow GenAI scope, required ServiceNow platform depth, and whether it is a hands-on build role are unknown, which caps confidence and score. Fit-wise, Damilola is a strong match for LLM orchestration, agentic automation, integrations, and workflow automation, but without evidence of ServiceNow-specific experience the role remains only a partial fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Devleaps",
+    "url": "https://www.linkedin.com/jobs/view/4501156311",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown and this must be capped at 60. Fit is otherwise plausible for hands-on AI automation and LLM integration work, since Damilola has shipped multi-agent systems, RAG pipelines, and API-driven automations at a practical builder level. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+  },
+  {
     "title": "Senior AI Platform Engineer",
     "company": "MRJ Recruitment",
     "url": "https://www.linkedin.com/jobs/view/4500795199",
@@ -540,6 +559,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Veldsink Groep",
+    "url": "https://www.linkedin.com/jobs/view/4502684760",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role has no description, so there is insufficient evidence it is an LLM-automation/building role and the score is capped at 60. Fit-wise, Damilola is a strong hands-on AI automation builder with agent orchestration, RAG, integrations, and production workflow experience, which should transfer well if the job is infrastructure/automation focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
   },
   {
     "title": "SEO Specialist – AI SEO, Link Building & Community Engagement",
