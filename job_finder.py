@@ -933,6 +933,7 @@ def fetch_linkedin_sponsored() -> list[dict]:
                 # LinkedIn blocked the description. Don't drop it unseen: list it
                 # as "sponsorship unverified" so Damilola checks it by hand.
                 j["relocation_market"] = f"{j['location']} (sponsorship unverified)"
+                j["desc_missing"] = True
                 print(f"  [KEEP unverified, description blocked] {j['title']} at {j['company']}")
                 kept.append(j)
                 time.sleep(3)
@@ -1284,6 +1285,33 @@ SPONSORED_GEO_RULE = (
     "fit and seniority only.\n"
 )
 
+# Title gate, applied before scoring. Dec 2026 digests were full of Principal,
+# Scientist, Project Manager and technician roles that the scorer rated 70+.
+TITLE_BLOCK = re.compile(
+    r"\b(principal|staff|lead|head|director|vp|chief|manager|programme|program manager|"
+    r"consultant|scientist|research|researcher|robotics?|physical ai|mechanical|"
+    r"mechatronics?|technician|graduate|intern(ship)?|sap|copilot|underwriter|"
+    r"phd|professor|lecturer|microscopy|hardware|embedded|plc)\b", re.I)
+TITLE_REQUIRE = re.compile(
+    r"\b(ai|a\.i\.|artificial intelligence|automation|automations|llm|agent|agents|agentic|workflow|"
+    r"integration|integrations|solutions|genai|gen ai|machine learning engineer|n8n|"
+    r"prompt|conversational|chatbot)\b", re.I)
+
+def title_fits(title: str) -> bool:
+    return bool(TITLE_REQUIRE.search(title)) and not TITLE_BLOCK.search(title)
+
+
+SCORE_CAPS = """HARD CAPS (apply the lowest that matches, these override everything else):
+- Job requires 7+ years experience, or is Principal/Staff/Lead/Head level: max 55.
+- Core daily tools are ones the candidate has not used (SAP, Copilot Studio, Power Platform, Salesforce dev, UiPath, Snowflake-heavy data engineering): max 55.
+- Not a hands-on building role (project/programme/product manager, consultant, sales, trainer/annotator): max 50.
+- ML research, model training, robotics, computer vision, hardware or a science domain the candidate lacks: max 30.
+- Description says 'No description available': max 60.
+Be sceptical. Only score 80+ when the job is mainly building LLM agents, automations or integrations at a level the candidate can do now.
+In the reason, state the biggest gap FIRST, then the fit. Never open with "Strong match".
+
+"""
+
 def score_job(job: dict) -> dict:
     description = job["description"][:3000] if job["description"] else "No description available."
     prompt = f"""Evaluate this job for Damilola Akinbobola.
@@ -1297,7 +1325,7 @@ Company: {job['company']}
 Location: {job['location']}
 Description: {description}
 
-{SPONSORED_GEO_RULE if job.get("remote_verdict") in ("sponsored", "relocation_ask") else ""}Score this job 0-100 based on technical skill match, role fit, remote compatibility, seniority match.
+{SPONSORED_GEO_RULE if job.get("remote_verdict") in ("sponsored", "relocation_ask") else ""}{SCORE_CAPS}Score this job 0-100 based on technical skill match, role fit, remote compatibility, seniority match.
 Return ONLY a JSON object, no markdown, no explanation outside the JSON:
 {{"score": 85, "reason": "Two sentence max."}}"""
 
@@ -1311,7 +1339,8 @@ Return ONLY a JSON object, no markdown, no explanation outside the JSON:
             result = json.loads(match.group())
             job["score"] = int(result.get("score", 0))
             job["reason"] = result.get("reason", "")
-            if job.get("desc_missing"):
+            if job.get("desc_missing") or not job.get("description"):
+                job["score"] = min(job["score"], 60)
                 job["reason"] += " (Scored on title only: LinkedIn description not checked, open the link to confirm.)"
         else:
             job["score"] = 0
@@ -2076,6 +2105,9 @@ def main():
 
     # Filter 3: location eligibility (explicit country/region restrictions)
     eligible_jobs = [j for j in remote_jobs if is_eligible(j)]
+    before = len(eligible_jobs)
+    eligible_jobs = [j for j in eligible_jobs if title_fits(j.get("title", ""))]
+    print(f"Title filter dropped {before - len(eligible_jobs)} off-profile titles")
     print(f"Eligible jobs (no location block): {len(eligible_jobs)}")
 
     # Deduplicate
