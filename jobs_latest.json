@@ -29,6 +29,21 @@
     "scraped_at": "2026-12-14T14:44:28.947408+00:00"
   },
   {
+    "title": "AI Quality & Evaluation Engineer",
+    "company": "Wärtsilä",
+    "url": "https://www.linkedin.com/jobs/view/4502702729",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 88,
+    "reason": "Strong match for AI quality and evaluation work: Damilola has hands-on experience with hallucination detection, model evaluation, human-in-the-loop checkpoints, output validation, and LLM orchestration. Seniority and scope are a good fit for an engineer working on AI system reliability, though the profile is more automation/product-integration oriented than deeply specialized in formal evaluation research.",
+    "scraped_at": "2026-12-16T00:13:49.488539+00:00"
+  },
+  {
     "title": "(Lead) Automation Engineer",
     "company": "Hyperion Robotics",
     "url": "https://www.linkedin.com/jobs/view/4459800696",
@@ -59,6 +74,36 @@
     "scraped_at": "2026-12-15T16:09:22.918307+00:00"
   },
   {
+    "title": "Principal AI Engineer",
+    "company": "FIS",
+    "url": "https://www.linkedin.com/jobs/view/4493696246",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 78,
+    "reason": "Strong match on AI automation, LLM orchestration, multi-agent systems, RAG, validation, and production workflow automation, which aligns well with applied AI engineering. Seniority is somewhat below a Principal level and there is limited evidence of large-scale enterprise architecture or deep financial services experience.",
+    "scraped_at": "2026-12-16T00:13:49.488539+00:00"
+  },
+  {
+    "title": "AI Adoption Specialist – Copilot Studio",
+    "company": "Archer Recruitment",
+    "url": "https://www.linkedin.com/jobs/view/4502719833",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 78,
+    "reason": "Strong fit for AI workflow automation, LLM orchestration, process design, and stakeholder training, which align well with adoption-focused Copilot Studio work. Main gap is direct Copilot Studio/Microsoft Power Platform experience not shown, so this is a solid but not perfect match.",
+    "scraped_at": "2026-12-16T00:13:49.488539+00:00"
+  },
+  {
     "title": "Applied AI Engineer",
     "company": "Workday",
     "url": "https://www.linkedin.com/jobs/view/4484608128",
@@ -87,6 +132,21 @@
     "score": 78,
     "reason": "Strong match on LLM orchestration, multi-agent systems, automation, RAG, and production AI workflows, which align well with senior AI engineering work. Slightly below ideal seniority for a Senior AI Engineer title due to limited evidence of deep software engineering ownership, large-scale ML infrastructure, or formal team नेतृत्व.",
     "scraped_at": "2026-12-15T16:09:22.918307+00:00"
+  },
+  {
+    "title": "AI Workflow Delivery Lead",
+    "company": "Wärtsilä",
+    "url": "https://www.linkedin.com/jobs/view/4502711240",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 74,
+    "reason": "Strong match on AI workflow automation, multi-agent orchestration, integrations, validation, and client-facing delivery, which align well with workflow leadership. Slightly less direct fit for a lead role at a large industrial company due to limited evidence of formal team leadership, enterprise-scale delivery, or deep domain-specific experience.",
+    "scraped_at": "2026-12-16T00:13:49.488539+00:00"
   },
   {
     "title": "Job Title: Physical AI Open Source Engineer (f/m/d) for R&I Autonomous & Physical AI Exploration team",
