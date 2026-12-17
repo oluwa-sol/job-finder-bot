@@ -1133,7 +1133,7 @@ def fetch_company_boards() -> list[dict]:
                         "apply_url": j.get("absolute_url", ""),
                         "description": clean_html(_html.unescape(j.get("content", "") or "")),
                         "location": (j.get("location") or {}).get("name", ""),
-                        "posted": (j.get("updated_at") or "")[:10],
+                        "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
                         "source": f"Company-{name}",
                     })
             elif ats == "lever":
@@ -1148,7 +1148,7 @@ def fetch_company_boards() -> list[dict]:
                         "apply_url": j.get("applyUrl") or j.get("hostedUrl", ""),
                         "description": clean_html(j.get("descriptionPlain") or j.get("description", "") or ""),
                         "location": (j.get("categories") or {}).get("location", ""),
-                        "posted": "",
+                        "posted": (datetime.fromtimestamp(j["createdAt"]/1000, timezone.utc).strftime("%Y-%m-%d") if j.get("createdAt") else ""),
                         "source": f"Company-{name}",
                     })
             elif ats == "ashby":
@@ -1354,6 +1354,21 @@ TITLE_REQUIRE = re.compile(
     r"integration|integrations|solutions|genai|gen ai|machine learning engineer|n8n|"
     r"prompt|conversational|chatbot)\b", re.I)
 
+MAX_AGE_DAYS = 7
+FRESHNESS_SOURCES = ("HN-", "Company-")  # sources that list old postings alongside new ones
+
+def recent_enough(job: dict) -> bool:
+    """Drop HN and company-board posts older than MAX_AGE_DAYS. Jobs with no
+    parseable date pass, other sources already only return recent listings."""
+    if not job.get("source", "").startswith(FRESHNESS_SOURCES):
+        return True
+    try:
+        posted = datetime.fromisoformat(str(job.get("posted", ""))[:10]).replace(tzinfo=timezone.utc)
+    except ValueError:
+        return True
+    return datetime.now(timezone.utc) - posted <= timedelta(days=MAX_AGE_DAYS)
+
+
 def title_fits(title: str) -> bool:
     return bool(TITLE_REQUIRE.search(title)) and not TITLE_BLOCK.search(title)
 
@@ -1549,7 +1564,7 @@ def parse_posted_date(date_str: str) -> datetime | None:
     except Exception:
         pass
     # Try ISO 8601 (Remotive, LinkedIn)
-    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M:%S.%f%z"):
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%d"):
         try:
             dt = datetime.strptime(date_str[:26], fmt)
             if dt.tzinfo is None:
@@ -2163,6 +2178,9 @@ def main():
 
     # Filter 3: location eligibility (explicit country/region restrictions)
     eligible_jobs = [j for j in remote_jobs if is_eligible(j)]
+    before = len(eligible_jobs)
+    eligible_jobs = [j for j in eligible_jobs if recent_enough(j)]
+    print(f"Freshness filter dropped {before - len(eligible_jobs)} jobs older than {MAX_AGE_DAYS} days")
     before = len(eligible_jobs)
     eligible_jobs = [j for j in eligible_jobs if title_fits(j.get("title", ""))]
     print(f"Title filter dropped {before - len(eligible_jobs)} off-profile titles")
