@@ -646,6 +646,22 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "Senior AI Engineer (Forward Deployed Engineering)",
+    "company": "Adyen",
+    "url": "https://www.linkedin.com/jobs/view/4494726764",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior AI Engineer / Forward Deployed Engineering role at Adyen with no description available, so the true scope could include deeper platform, product, or enterprise engineering work beyond his current automation-focused experience. Fit-wise, Damilola is a strong hands-on builder for LLM orchestration, agents, RAG, integrations, and stakeholder-facing delivery, so he matches the implementation side well, but the seniority and ambiguity keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T15:16:11.110026+00:00"
+  },
+  {
     "title": "AI Data Engineer",
     "company": "Accenture Nordics",
     "url": "https://www.linkedin.com/jobs/view/4502313136",
@@ -866,6 +882,54 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI Agent Engineer",
+    "company": "Sopra Steria",
+    "url": "https://www.linkedin.com/jobs/view/4496381068",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that there is no job description, so the actual stack, seniority, and hands-on expectations are unknown and the score is capped at 60. Fit-wise, the title suggests an AI agent builder role that aligns well with Damilola’s LLM orchestration, multi-agent systems, and automation delivery experience, but the lack of detail makes this only a moderate-confidence match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T15:16:11.110026+00:00"
+  },
+  {
+    "title": "Senior AI Engineer",
+    "company": "EDGE",
+    "url": "https://www.linkedin.com/jobs/view/4495021627",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role is only labeled \"Senior AI Engineer\" with no description, so seniority, scope, and whether it is a hands-on LLM/building role are unknown; per the cap, this cannot score above 60. Fit-wise, Damilola is a strong match for practical AI automation and agentic systems work, with direct experience in LLM orchestration, multi-agent pipelines, integrations, and production automations that align well if the role is implementation-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T15:16:11.110026+00:00"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Emirates NBD",
+    "url": "https://www.linkedin.com/jobs/view/4502369654",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a generic Machine Learning Engineer role with no description, so the core work may involve model training, ML engineering, or a banking-specific stack that is not evidenced in Damilola’s background. Fit-wise, he is strong on hands-on automation, LLM orchestration, RAG, integrations, and production workflows, so he could contribute if the role is mainly applied AI/LLM building rather than traditional ML. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T15:16:11.110026+00:00"
   },
   {
     "title": "Senior AI Solutions Architect - London",
@@ -1103,6 +1167,20 @@
     "scraped_at": "2026-12-16T09:13:15.115557+00:00"
   },
   {
+    "title": "Applied AI Engineer",
+    "company": "TALENTMATE",
+    "url": "https://www.linkedin.com/jobs/view/4503496647",
+    "description": "Job DescriptionAbout MistralMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.About The JobMistral AI is seeking a Senior Forward Deployed Machine Learning Engineer to drive the adoption of our AI technologies among enterprise customers and help them solve complex technical and business challenges.Our Applied AI Engineering team works directly with customers across the entire deployment lifecycle, from technical discovery and pre-sales to implementation and production, delivering AI solutions with measurable business impact.As a Senior Forward Deployed Machine Learning Engineer, you will independently own complex technical engagements, combining deep machine learning expertise, strong software engineering capabilities and customer-facing skills.You will operate with the mindset of a startup CTO: comfortable navigating ambiguity, making pragmatic technical decisions and taking ownership of outcomes. You will bridge the gap between frontier AI research and real-world enterprise applications, building solutions that are reliable, scalable and impactful.What You Will DoTake end-to-end technical ownership of complex enterprise AI deployments, from initial discovery and solution design through to production.Design, build and deploy state-of-the-art generative AI applications across a wide range of industries, delivering measurable business impact.Make architectural decisions and navigate technical trade-offs across model performance, scalability, reliability, security, latency and cost.Tackle complex machine learning challenges, including LLM fine-tuning, advanced retrieval-augmented generation (RAG), agentic systems and model evaluation.Act as a trusted technical partner to customers, challenging assumptions, identifying opportunities and guiding them towards effective AI solutions.Participate in technical pre-sales engagements, assessing feasibility, shaping solutions and communicating the capabilities of Mistrals technologies.Collaborate closely with our Research, Product and Engineering teams to solve complex customer challenges and inform the evolution of our models and products.Contribute to our open-source ecosystem, reusable technical assets and engineering best practices.Support the development of fellow engineers through technical guidance, knowledge sharing and code reviews.About YouYou are fluent in English.You have 6+ years of experience as a technical individual contributor in data science, machine learning or software engineering, working on AI-based products.You have a proven track record of independently designing, implementing and deploying AI or machine learning products into production, including APIs, back-end and front-end interfaces.You have substantial hands-on experience with LLM fine-tuning, advanced RAG and/or agentic use cases.You have a deep understanding of the mathematical and algorithmic foundations of machine learning and LLMs.You have excellent Python coding skills and strong software engineering fundamentals.You demonstrate sound technical and architectural judgement, with the ability to navigate trade-offs and solve complex problems independently.You have excellent communication skills, enabling you to influence technical decisions and explain complex concepts to technical and non-technical audiences.Ideally, you haveOpen-source contributions, particularly within the LLM ecosystem.Previous experience in a customer-facing technical role, such as Customer Engineer, Forward Deployed Engineer, Sales Engineer, Solutions Architect or Technical Product Manager.Experience using PyTorch for deep learning.Why join us?You will work at the intersection of frontier AI research, engineering and real-world business challenges, helping some of the worlds most ambitious organisations transform how they operate through AI.You will have the opportunity to work alongside world-class researchers and engineers, take meaningful ownership of complex technical challenges and directly influence how Mistrals technologies evolve through real-world customer deployments.Join us to be part of a pioneering company shaping the future of AI. Together, we can make a meaningful impact. See more about our culture on https://mistral.ai/careers.What We OfferWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.For the most up-to-date details on benefits available in your location, please refer to our Benefits page.Privacy PolicyYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy.Job DetailsRole Level: Mid-Level Work Type: Full-Time Country: United Arab Emirates City: Abu Dhabi Company Website: https://mistral.ai Job Function: Engineering Company Industry/Sector: Technology Information and InternetWhat We OfferAbout The CompanySearching, interviewing and hiring are all part of the professional life. The TALENTMATE Portal idea is to fill and help professionals doing one of them by bringing together the requisites under One Roof. Whether you're hunting for your Next Job Opportunity or Looking for Potential Employers, we're here to lend you a Helping Hand.ReportDisclaimer: talentmate.com is only a platform to bring jobseekers & employers together. Applicants are advised to research the bonafides of the prospective employer independently. We do NOT endorse any requests for money payments and strictly advice against sharing personal or bank related information. We also recommend you visit Security Advice for more information. If you suspect any fraud or malpractice, email us at abuse@talentmate.com. Show more Show less",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (United Arab Emirates)",
+    "score": 45,
+    "reason": "Biggest gap: this is a Senior/6+ years forward-deployed ML engineer role with enterprise deployment, technical pre-sales, and deeper ML/model evaluation ownership than Damilola has demonstrated, so seniority is the main constraint. Fit is otherwise solid for the hands-on applied AI/automation side—LLM orchestration, RAG, agentic systems, integrations, validation, and customer-facing delivery are closely aligned.",
+    "scraped_at": "2026-12-17T15:16:11.110026+00:00"
+  },
+  {
     "title": "AI-Developer - Public & Infrastructure (w/m/d)",
     "company": "PwC Deutschland",
     "url": "https://www.linkedin.com/jobs/view/4487911381",
@@ -1148,20 +1226,6 @@
     "score": 42,
     "reason": "Strong fit for automation, AI orchestration, workflow design, and stakeholder enablement, which could support microscopy data pipelines or lab process automation. However, there is no direct evidence of light microscopy, image analysis, scientific instrumentation, or life-science research experience, so the role match is only moderate.",
     "scraped_at": "2026-12-16T03:12:32.612645+00:00"
-  },
-  {
-    "title": "Full Stack Software Engineer - Sovereign AI Platform",
-    "company": "Palantir",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/full-stack-software-engineer-sovereign-ai-platform-london-united-kingdom-45084",
-    "description": "A World-Changing Company &nbsp; Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role &nbsp; As a Full Stack Software Engineer on the Sovereign AI Platform team, you’ll build the infrastructure and user-facing tools that power the next generation of enterprise AI. You’ll shape how developers and administrators integrate, secure, and monitor AI models and agents; working across a variety of data and UX modalities with images, audio, maps, live video, and satellite imagery. You’ll design robust APIs and reusable platform components that perform at scale and partner with teams across Palantir to deliver major platform initiatives. We’re looking for engineers with strong coding fundamentals and experience with AI systems. If you like to learn quickly, communicate clearly, and enjoy working with others to solve real-world problems for end users and developers we’d like to hear from you. What We Value Passion for improving user workflows and building user interfaces that enable users to tackle their problems, while still maintaining engineering quality. Ability to work collaboratively in teams of technical and non-technical individuals and understand how technical decisions impact the people who will use what you're building. Skill and comfort working in a constantly evolving environment with dynamic objectives and iteration with users. Experience and curiosity about how AI systems work in production, especially agentic systems that use tools, retrieve context, and interact with real workflows. Experience brainstorming and iterating with product designers. Experience building high-quality software in a fast-paced CI/CD development environment. Proven ability to learn continuously, work independently, and make decisions with minimal supervision. What We Require 2+ years of frontend software engineering experience. Experience crafting complex user experiences (UX) with a strong intuition for good design and usability. Experience with leveraging AI tools to power rapid iteration and application development. Strong frontend coding skills used to write clean, effective code, regardless of framework, and existing proficiency in JavaScript and understanding of how web technologies work. Experience working with design systems such as Blueprint, Material-UI, or similar. Familiarity with data structures, loading patterns, frontend frameworks, and other technical tools and concepts. Strong written and verbal communication skills. Salary &nbsp; The estimated salary range for this position is estimated to be $145,000 - $200,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual’s relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives. Our benefits aim to promote health and wellbeing across all areas of Palantirians’ lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies. &nbsp; Benefits &nbsp; • &nbsp;Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance • &nbsp;Employees are automatically covered by Palantir’s basic life, AD&amp;D and disability insurance • &nbsp;Commuter benefits • &nbsp;Relocation assistance • &nbsp;Take what you need paid time off, not accrual based • &nbsp;2 weeks paid time off built into the end of each year (subject to team and business needs) • &nbsp;10 paid holidays throughout the calendar year • &nbsp;Supportive leave of absence program including time off for military service and medical events • &nbsp;Paid leave for new parents and subsidized back-up care for all parents • &nbsp;Fertility and family building benefits including but not limited to adoption, surrogacy, and preservation • &nbsp;Stipend to help with expenses that come with a new child • &nbsp;Employees can enroll in Palantir’s 401k plan &nbsp; Life at Palantir &nbsp; We want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at Life at Palantir and note that our offerings may vary by region. &nbsp; In keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the state in which you are employed. If the posting is specified as Onsite, you are required to work from an office. &nbsp; If you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are proud to be an Equal Opportunity Employer for all, including but not limited to Veterans and those with disabilities. Palantir is committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process , please and let us know how we can help. &nbsp; Please note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US FBI Internet Crime Complaint Center (IC3) . If you would like to understand more about how your personal data will be processed by Palantir, please see our Privacy Policy . Find more English Speaking Jobs in United Kingdom on Arbeitnow",
-    "location": "London, United Kingdom",
-    "posted": 1797305172,
-    "source": "Arbeitnow",
-    "remote_verdict": "sponsored",
-    "remote_note": "visa sponsorship or relocation offered (London, United Kingdom)",
-    "score": 42,
-    "reason": "Strong fit for AI systems, automation, workflow orchestration, and stakeholder-facing delivery, with clear experience shipping production agentic/LLM solutions and using JavaScript/Node.js. However, the role is explicitly a full stack software engineering position with 2+ years of frontend engineering and strong UX/design-system experience, which are not well demonstrated in the profile.",
-    "scraped_at": "2026-12-15T12:23:54.864689+00:00"
   },
   {
     "title": "AI Scientist, Robotics",
