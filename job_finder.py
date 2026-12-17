@@ -2159,7 +2159,7 @@ def main():
 
     # Save results. Keep the previous runs' jobs from the last 48 hours as well,
     # so a quiet run never wipes a good batch before /reviewjobs sees it.
-    keep = scored
+    keep = list(scored)  # copy: appending old jobs must not leak them into the digest
     try:
         cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
         urls = {j["url"] for j in scored}
