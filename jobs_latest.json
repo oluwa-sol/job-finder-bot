@@ -15,21 +15,6 @@
     "scraped_at": "2026-12-16T09:13:15.115557+00:00"
   },
   {
-    "title": "AI Systems & Automation Engineer",
-    "company": "Jobgether",
-    "url": "https://www.linkedin.com/jobs/view/4501488013",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 92,
-    "reason": "Strong match for AI systems and automation engineering: Damilola has direct experience building multi-agent LLM workflows, RAG pipelines, orchestration, validation, and production automations with n8n, LangChain, OpenAI, and Claude. Seniority and scope also fit well, with shipped client systems, stakeholder training, and end-to-end automation delivery closely aligned to the role.",
-    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
-  },
-  {
     "title": "Machine Learning Engineer | $25/hr Remote",
     "company": "Crossing Hurdles",
     "url": "https://www.linkedin.com/jobs/view/4486063022",
@@ -58,21 +43,6 @@
     "score": 88,
     "reason": "Strong match for AI quality and evaluation work: Damilola has hands-on experience with hallucination detection, model evaluation, human-in-the-loop checkpoints, output validation, and LLM orchestration. Seniority and scope are a good fit for an engineer working on AI system reliability, though the profile is more automation/product-integration oriented than deeply specialized in formal evaluation research.",
     "scraped_at": "2026-12-16T00:13:49.488539+00:00"
-  },
-  {
-    "title": "(Lead) Automation Engineer",
-    "company": "Hyperion Robotics",
-    "url": "https://www.linkedin.com/jobs/view/4459800696",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 88,
-    "reason": "Strong match for a Lead Automation Engineer: Damilola has hands-on experience building complex workflow automations, multi-agent LLM systems, API integrations, and production-grade validation/human-in-the-loop controls. The main gap is that the profile is more AI automation and workflow orchestration than traditional robotics or deeply senior engineering leadership, but the overall technical fit and role level are very strong.",
-    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
   },
   {
     "title": "Founding Backend Engineer (Go), Founding AI Engineer",
@@ -253,21 +223,6 @@
     "scraped_at": "2026-12-16T00:13:49.488539+00:00"
   },
   {
-    "title": "Applied AI Engineer",
-    "company": "Workday",
-    "url": "https://www.linkedin.com/jobs/view/4484608128",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 78,
-    "reason": "Strong fit for applied AI automation, LLM orchestration, agentic workflows, RAG, evaluation, and production integrations, which maps well to practical AI engineering work. Slightly below ideal because the profile is more automation/consulting-oriented than a traditional product-focused Applied AI Engineer role at Workday, with less evidence of large-scale software engineering or model development depth.",
-    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
-  },
-  {
     "title": "AI Workflow Delivery Lead",
     "company": "Wärtsilä",
     "url": "https://www.linkedin.com/jobs/view/4502711240",
@@ -371,21 +326,6 @@
     "scraped_at": "2026-12-16T03:12:32.612645+00:00"
   },
   {
-    "title": "Job Title: Physical AI Open Source Engineer (f/m/d) for R&I Autonomous & Physical AI Exploration team",
-    "company": "SAP",
-    "url": "https://www.linkedin.com/jobs/view/4500756064",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 72,
-    "reason": "Strong match on applied AI systems engineering, orchestration, RAG, evaluation, and building reliable agentic workflows, which map well to physical AI exploration and prototyping. However, the profile is more automation/productivity-focused than open-source engineering for autonomous/physical AI research, and there is limited evidence of low-level robotics, simulation, or formal research contributions.",
-    "scraped_at": "2026-12-15T21:10:00.927823+00:00"
-  },
-  {
     "title": "AI & Business Insight Consultant",
     "company": "Futurice",
     "url": "https://careers.futurice.com/jobs/8892459-ai-business-insight-consultant",
@@ -462,49 +402,20 @@
     "scraped_at": "2026-12-16T03:12:32.612645+00:00"
   },
   {
-    "title": "AI & Automation Developer SAP (all genders)",
-    "company": "adesso business consulting AG",
-    "url": "https://www.linkedin.com/jobs/view/4397213691",
+    "title": "AI Engineer / LLMOps Engineer (m/w/d)",
+    "company": "ENERTRAG",
+    "url": "https://www.linkedin.com/jobs/view/4502376389",
     "description": "",
     "location": "Germany",
     "posted": "",
     "source": "LinkedIn-Sponsored",
     "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 62,
-    "reason": "Strong match on automation, workflow orchestration, API integrations, and client-facing delivery, which aligns well with AI and automation development. However, the SAP-specific stack is not evidenced, so the fit is solid but not direct for this role.",
-    "scraped_at": "2026-12-15T21:10:00.927823+00:00"
-  },
-  {
-    "title": "Tech Lead, Data Mesh and AI Platforms team",
-    "company": "Nordea",
-    "url": "https://www.linkedin.com/jobs/view/4460339575",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 62,
-    "reason": "Strong match on AI platform automation, LLM orchestration, workflow design, APIs, and production client delivery. However, this is a Tech Lead role in a data mesh and AI platforms team, so the fit is limited by lack of explicit large-scale data platform, data mesh, cloud infrastructure, and formal engineering leadership experience.",
-    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
-  },
-  {
-    "title": "AI Full Stack Engineer",
-    "company": "Wyndham Hotels & Resorts",
-    "url": "https://www.linkedin.com/jobs/view/4502659340",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 62,
-    "reason": "Strong match on AI automation, LLM orchestration, API integrations, workflow automation, and building production-grade agentic systems. Fit is weaker on explicit full-stack software engineering, enterprise product development, and likely larger-team/backend/frontend depth expected for an AI Full Stack Engineer at a major hospitality company.",
-    "scraped_at": "2026-12-15T18:13:53.808297+00:00"
+    "score": 60,
+    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown and must be capped at 60. Fit-wise, Damilola is a strong hands-on AI automation builder with agentic workflows, LLM orchestration, integrations, and production automations, which aligns well if this role is mainly building LLMOps/agent systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T21:13:54.049555+00:00"
   },
   {
     "title": "AI Agent Engineer, Internal Workflows (Based on-site in Dubai)",
@@ -871,6 +782,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "Senior Agentic AI Engineer (human)",
+    "company": "NEURA Robotics",
+    "url": "https://www.linkedin.com/jobs/view/4422961379",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior-level role at NEURA Robotics, and the posting has no description, so there’s no evidence it’s a hands-on LLM automation/building job rather than robotics, ML, or higher-seniority systems work. Fit is moderate only because Damilola is strong in agentic AI, orchestration, integrations, and automation delivery, but the sparse role details and senior title cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T21:13:54.049555+00:00"
   },
   {
     "title": "FIMM-EMBL Group Leaders in Molecular Medicine and AI/Data Science for Health",
