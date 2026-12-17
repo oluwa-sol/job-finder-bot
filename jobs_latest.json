@@ -498,6 +498,22 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "AI Applied Engineer",
+    "company": "Arrows",
+    "url": "https://www.linkedin.com/jobs/view/4502425676",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day scope are unknown, which caps confidence and keeps the score below a strong-match level. That said, Damilola is a solid fit for an AI applied engineer building LLM orchestration, automations, RAG, and API integrations, and the role’s likely hands-on engineering nature aligns well with his current client work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T22:27:49.511784+00:00"
+  },
+  {
     "title": "AI/ML Engineer",
     "company": "Supercell",
     "url": "https://www.linkedin.com/jobs/view/4476653724",
@@ -782,6 +798,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "Software, Data & AI Engineer (f/m/d)",
+    "company": "Allianz Global Investors",
+    "url": "https://www.linkedin.com/jobs/view/4503747817",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role has no description, so its actual stack, seniority, and day-to-day work are unknown, which caps confidence and fit. That said, Damilola is a strong hands-on builder in AI automation, orchestration, integrations, and LLM workflows, so the profile is directionally relevant if this role is centered on applied engineering rather than heavy enterprise data or ML research. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T22:27:49.511784+00:00"
   },
   {
     "title": "Senior Agentic AI Engineer (human)",
