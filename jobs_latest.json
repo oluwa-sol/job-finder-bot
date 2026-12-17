@@ -588,6 +588,22 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "AI Data Engineer",
+    "company": "Accenture Nordics",
+    "url": "https://www.linkedin.com/jobs/view/4502313136",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role is titled AI Data Engineer but has no description, so there is no evidence it is focused on LLM agents/automations rather than broader data engineering or enterprise platforms that may not match Damilola’s current stack. Fit-wise, he is a strong hands-on builder for AI orchestration, RAG, integrations, and workflow automation, and the role/location do not reduce the score given the sponsorship note. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T10:13:44.894952+00:00"
+  },
+  {
     "title": "Applied AI Engineer",
     "company": "Mistral",
     "url": "https://www.linkedin.com/jobs/view/4503420762",
