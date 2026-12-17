@@ -588,6 +588,36 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "Applied AI Engineer",
+    "company": "Mistral",
+    "url": "https://www.linkedin.com/jobs/view/4503420762",
+    "description": "About MistralMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.About The JobMistral AI is seeking a Senior Forward Deployed Machine Learning Engineer to drive the adoption of our AI technologies among enterprise customers and help them solve complex technical and business challenges.Our Applied AI Engineering team works directly with customers across the entire deployment lifecycle, from technical discovery and pre-sales to implementation and production, delivering AI solutions with measurable business impact.As a Senior Forward Deployed Machine Learning Engineer, you will independently own complex technical engagements, combining deep machine learning expertise, strong software engineering capabilities and customer-facing skills.You will operate with the mindset of a startup CTO: comfortable navigating ambiguity, making pragmatic technical decisions and taking ownership of outcomes. You will bridge the gap between frontier AI research and real-world enterprise applications, building solutions that are reliable, scalable and impactful.What you will doTake end-to-end technical ownership of complex enterprise AI deployments, from initial discovery and solution design through to production. Design, build and deploy state-of-the-art generative AI applications across a wide range of industries, delivering measurable business impact. Make architectural decisions and navigate technical trade-offs across model performance, scalability, reliability, security, latency and cost. Tackle complex machine learning challenges, including LLM fine-tuning, advanced retrieval-augmented generation (RAG), agentic systems and model evaluation. Act as a trusted technical partner to customers, challenging assumptions, identifying opportunities and guiding them towards effective AI solutions. Participate in technical pre-sales engagements, assessing feasibility, shaping solutions and communicating the capabilities of Mistral's technologies. Collaborate closely with our Research, Product and Engineering teams to solve complex customer challenges and inform the evolution of our models and products. Contribute to our open-source ecosystem, reusable technical assets and engineering best practices. Support the development of fellow engineers through technical guidance, knowledge sharing and code reviews. About youYou are fluent in English. You have 6+ years of experience as a technical individual contributor in data science, machine learning or software engineering, working on AI-based products. You have a proven track record of independently designing, implementing and deploying AI or machine learning products into production, including APIs, back-end and front-end interfaces. You have substantial hands-on experience with LLM fine-tuning, advanced RAG and/or agentic use cases. You have a deep understanding of the mathematical and algorithmic foundations of machine learning and LLMs. You have excellent Python coding skills and strong software engineering fundamentals. You demonstrate sound technical and architectural judgement, with the ability to navigate trade-offs and solve complex problems independently. You have excellent communication skills, enabling you to influence technical decisions and explain complex concepts to technical and non-technical audiences. Ideally, you haveOpen-source contributions, particularly within the LLM ecosystem. Previous experience in a customer-facing technical role, such as Customer Engineer, Forward Deployed Engineer, Sales Engineer, Solutions Architect or Technical Product Manager. Experience using PyTorch for deep learning. Why join us?You will work at the intersection of frontier AI research, engineering and real-world business challenges, helping some of the world's most ambitious organisations transform how they operate through AI.You will have the opportunity to work alongside world-class researchers and engineers, take meaningful ownership of complex technical challenges and directly influence how Mistral's technologies evolve through real-world customer deployments.Join us to be part of a pioneering company shaping the future of AI. Together, we can make a meaningful impact. See more about our culture on https://mistral.ai/careers.What we offerWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.For the most up-to-date details on benefits available in your location, please refer to our Benefits page.Privacy PolicyYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy. Show more Show less",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (United Arab Emirates)",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior/6+ years forward-deployed ML engineer role with broader enterprise deployment, model evaluation, and likely deeper ML/production engineering ownership than Damilola’s current automation-builder experience clearly demonstrates. Fit is still solid for LLM orchestration, RAG, agentic systems, integrations, and customer-facing delivery, but the seniority and breadth cap the score.",
+    "scraped_at": "2026-12-17T06:13:15.030004+00:00"
+  },
+  {
+    "title": "AI Forward Deployment Engineer",
+    "company": "SKLD Manpower Services",
+    "url": "https://www.linkedin.com/jobs/view/4502338337",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM/automation build role rather than a broader AI deployment or consulting position, which caps confidence and fit. On the positive side, Damilola is a strong match for AI agent orchestration, workflow automation, integrations, and client-facing implementation, and the sponsored relocation removes geography concerns. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T06:13:15.030004+00:00"
+  },
+  {
     "title": "Sr AI Developer",
     "company": "OpenText",
     "url": "https://www.linkedin.com/jobs/view/4493051445",
@@ -762,6 +792,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI/ML Computational Science Specialist",
+    "company": "Accenture Middle East",
+    "url": "https://www.linkedin.com/jobs/view/4502334443",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this role is an AI/ML Computational Science Specialist at a likely specialist/research-heavy level, and the posting has no description, so there is no evidence it is a hands-on LLM automation/building role Damilola can clearly map to. The fit is limited to general AI tooling and orchestration experience; his agentic automation, RAG, and integration work is relevant, but the title, seniority ambiguity, and absence of duties keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T06:13:15.030004+00:00"
   },
   {
     "title": "AI Engineer",
