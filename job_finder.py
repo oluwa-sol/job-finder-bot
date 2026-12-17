@@ -1001,6 +1001,28 @@ COMPANY_BOARDS = [
     ("Zapier",      "ashby",      "zapier"),
     ("Stripe",      "greenhouse", "stripe"),
     ("Cohere",      "ashby",      "cohere"),
+    # AI agent / automation companies, added 17 Dec 2026 (endpoints verified)
+    ("Supabase",    "ashby",      "supabase"),
+    ("Relevance AI","ashby",      "relevanceai"),
+    ("Attio",       "ashby",      "attio"),
+    ("Dust",        "ashby",      "dust"),
+    ("Decagon",     "ashby",      "decagon"),
+    ("LangChain",   "ashby",      "langchain"),
+    ("Linear",      "ashby",      "linear"),
+    ("Replit",      "ashby",      "replit"),
+    ("Modal",       "ashby",      "modal"),
+    ("Writer",      "ashby",      "writer"),
+    ("Parloa",      "ashby",      "parloa"),
+    ("Hex",         "ashby",      "hex"),
+    ("Lovable",     "ashby",      "lovable"),
+    ("PostHog",     "ashby",      "posthog"),
+    ("Apollo.io",   "ashby",      "apollo"),
+    ("Vercel",      "greenhouse", "vercel"),
+    ("Grafana Labs","greenhouse", "grafanalabs"),
+    ("Twilio",      "greenhouse", "twilio"),
+    ("Workato",     "greenhouse", "workato"),
+    ("Elastic",     "greenhouse", "elastic"),
+    ("Airtable",    "greenhouse", "airtable"),
 ]
 # Checked Nov 2026. Only roles that offer sponsorship or are genuinely global
 # survive classify_remote(), so watching more companies costs no extra scoring.
@@ -1052,6 +1074,40 @@ def fetch_thehub() -> list[dict]:
         except Exception as e:
             print(f"[TheHub] job {jid} failed: {e}")
     print(f"[TheHub] {len(jobs)} AI/automation roles in Finland (from {len(ids)} listings)")
+    return jobs
+
+
+def fetch_hn_hiring() -> list[dict]:
+    """Latest monthly 'Ask HN: Who is hiring?' thread via the public Algolia API.
+
+    Keeps top-level posts that mention remote work and AI/LLM/automation; the
+    usual geography and title filters run on them afterwards like any source.
+    """
+    import html as _html
+    r = requests.get("https://hn.algolia.com/api/v1/search_by_date",
+                     params={"tags": "story,author_whoishiring", "query": "who is hiring"}, timeout=20)
+    r.raise_for_status()
+    story = next(h for h in r.json()["hits"] if "who is hiring" in h["title"].lower())
+    item = requests.get(f"https://hn.algolia.com/api/v1/items/{story['objectID']}", timeout=60).json()
+    jobs = []
+    for k in item.get("children", []):
+        text = _html.unescape(re.sub(r"<p>", "\n", k.get("text") or ""))
+        text = re.sub(r"<[^>]+>", " ", text).strip()
+        low = text.lower()
+        if "remote" not in low or not re.search(
+                r"\b(llm|llms|ai agents?|agentic|automation|genai|applied ai|ai engineer|machine learning)\b", low):
+            continue
+        parts = [x.strip() for x in text.split("\n", 1)[0].split("|")]
+        jobs.append({
+            "title": parts[1] if len(parts) > 1 else parts[0][:80],
+            "company": parts[0][:60],
+            "url": f"https://news.ycombinator.com/item?id={k['id']}",
+            "description": text[:5000],
+            "location": parts[2] if len(parts) > 2 else "Remote",
+            "posted": (k.get("created_at") or "")[:10],
+            "source": "HN-WhoIsHiring",
+        })
+    print(f"[HN] {story['title']}: {len(jobs)} remote AI posts")
     return jobs
 
 
@@ -1291,7 +1347,8 @@ TITLE_BLOCK = re.compile(
     r"\b(principal|staff|lead|head|director|vp|chief|manager|programme|program manager|"
     r"consultant|scientist|research|researcher|robotics?|physical ai|mechanical|"
     r"mechatronics?|technician|graduate|intern(ship)?|sap|copilot|underwriter|"
-    r"phd|professor|lecturer|microscopy|hardware|embedded|plc)\b", re.I)
+    r"phd|professor|lecturer|microscopy|hardware|embedded|plc|sales|account executive|"
+    r"recruiter|marketing|designer|security|inference|infrastructure|devops|sre)\b", re.I)
 TITLE_REQUIRE = re.compile(
     r"\b(ai|a\.i\.|artificial intelligence|automation|automations|llm|agent|agents|agentic|workflow|"
     r"integration|integrations|solutions|genai|gen ai|machine learning engineer|n8n|"
@@ -2067,6 +2124,7 @@ def main():
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
         fetch_jobicy, fetch_himalayas, fetch_workingnomads,
         fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards, fetch_thehub,
+        fetch_hn_hiring,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
         t0 = time.time()
