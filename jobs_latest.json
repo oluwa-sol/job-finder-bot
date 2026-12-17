@@ -75,6 +75,21 @@
     "scraped_at": "2026-12-15T18:13:53.808297+00:00"
   },
   {
+    "title": "AI & Automation Specialist",
+    "company": "NeatMetric",
+    "url": "https://www.linkedin.com/jobs/view/4502141982",
+    "description": "AI & Automation Specialist (n8n) Neatmetric Inc. · Remote (Outside the US & Canada) · Full-time · US Eastern Time hoursNeatmetric is a US digital marketing agency helping local service businesses grow through QuickRank local SEO, paid media, and website development. We're hiring a hands-on AI & Automation Specialist to work alongside our Head of Automations and build the workflows that keep Sales, Operations, and Client Success running every day.Quick reality check: This is a hands-on agency operations automation role (n8n, CRMs, webhooks, APIs, Slack, ClickUp), not an ML/RAG or custom software engineering role. If you love wiring tools together, debugging messy webhook payloads, and shipping reliable automations teams rely on daily, this is for you.What you'll doBuild and maintain agency workflows in n8n: Route incoming ad leads to the right sales rep, deliver paid media leads to client Slack channels and inboxes, turn sales call transcripts into fulfillment briefs, and automate client onboarding, follow-ups, and reporting.Own builds end-to-end: Clarify requirements with Sales, Ops, and Client Success, track tasks and dependencies in ClickUp, ship clean working builds, and hand them over with clear docs.Use AI practically inside workflows: Classify leads, summarize calls, and extract action items with LLMs. Use deterministic rules where code is better, validate outputs against real data, and route uncertain items or client-facing messages to a human for approval.Keep live workflows reliable: Prevent duplicate leads and double-sends, test normal and edge cases on copies before touching live data, monitor failures and alerts, and document how to pause or roll back safely.Help teams actually use what you build: Walk teammates through new workflows, make alerts clear and actionable, and tighten rough edges based on real usage.Must haveHands-on n8n or similar experience (daily driver): You've built and maintained multi-step workflows in n8n/zapier/make that real teams rely on (webhooks, sub-workflows, error workflows, retries, deduplication). Strong Make or Zapier experience counts only if you're comfortable working inside n8n every day and have solid JavaScript skills.Practical JavaScript​: You can read, debug, and edit JavaScript inside n8n Code nodes (shaping JSON, dates/time zones, regex/validation, formatting Slack/email payloads) without guessing.APIs and webhooks: You can read API docs, make REST calls, manage API keys and OAuth safely, and handle pagination and rate limits.Smart AI-assisted workflow: Using AI tools (Claude, ChatGPT, Cursor) to move faster is welcome, as long as you actually read, verify, and can explain and fix everything it writes.LLMs in automations: You've integrated OpenAI/Anthropic APIs into real workflows (structured outputs, prompt testing, cost awareness, human review gates).Strong troubleshooting habits: You read execution logs, trace failures to root cause, test changes safely before publishing, and catch edge cases before clients do.Clear English & Eastern Time availability: Clear written and spoken English (most work happens in Slack and short Looms/calls) and ability to work US Eastern Time business hours (Mon-Fri), with reliable internet and power.Nice to haveExperience with GoHighLevel, Quickbase, ClickUp, Manychat, or Google Workspace APIs.Experience building Slack bots/apps (Block Kit, interactive buttons).Digital marketing agency or lead-gen experience (Google/Meta ad attribution, glcid/fbclid, local SEO, CRM lead routing).Python or SQL basicsIn the \"Link to work you built\" field, share a link to 1 or 2 real automations you personally built that a team actually used (a short Loom walkthrough, redacted workflow screenshots, or a doc explaining the problem, what you built, and how you tested it). Show more Show less",
+    "location": "South Africa",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: South Africa",
+    "score": 82,
+    "reason": "Biggest gap is the timezone and agency-ops focus: the role is US Eastern Time hours and centers on n8n-driven sales/ops workflows rather than deeper multi-agent/RAG work, so daily collaboration and context are slightly different from his current independent build profile. Fit is still strong because he has directly relevant hands-on n8n, JavaScript, APIs/webhooks, LLM-in-workflow, debugging, and client-handover experience shipping reliable automations for sales, lead routing, onboarding, and reporting.",
+    "scraped_at": "2026-12-17T00:12:33.287638+00:00"
+  },
+  {
     "title": "Senior Engineer - Artificial Intelligence",
     "company": "Presight",
     "url": "https://www.linkedin.com/jobs/view/4500781620",
@@ -573,6 +588,22 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "Sr AI Developer",
+    "company": "OpenText",
+    "url": "https://www.linkedin.com/jobs/view/4493051445",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: there is no job description, so the actual stack, scope, and whether this is a hands-on LLM/build role versus a broader enterprise AI role are unknown, which caps confidence and fit. The title suggests senior-level AI development, and Damilola is a strong match for hands-on automation, LLM orchestration, agent workflows, and integrations, but the lack of detail prevents a higher score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T00:12:33.287638+00:00"
+  },
+  {
     "title": "(Senior) Agentic AI Algorithm Engineer (w/m/d)",
     "company": "CARIAD",
     "url": "https://www.linkedin.com/jobs/view/4493028602",
@@ -731,6 +762,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "Senior AI Solutions Engineer",
+    "company": "Fidelity International",
+    "url": "https://www.linkedin.com/jobs/view/4503234914",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that the role has no description, so the true scope, seniority, and whether it is a hands-on LLM/automation build role are unknown; that uncertainty caps the fit. On the positive side, Damilola is a strong match for building AI automations, agentic workflows, LLM orchestration, and integrations, but the missing JD means this can only be a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-17T00:12:33.287638+00:00"
   },
   {
     "title": "Senior Software Engineer - AI/ML",
