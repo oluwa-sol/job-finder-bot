@@ -515,9 +515,9 @@
     "scraped_at": "2026-12-16T17:36:24.951095+00:00"
   },
   {
-    "title": "Forward Deployed AI Engineer",
-    "company": "Lumora Solutions",
-    "url": "https://www.linkedin.com/jobs/view/4503066971",
+    "title": "Machine Learning Engineer",
+    "company": "ASN Bank",
+    "url": "https://www.linkedin.com/jobs/view/4503950050",
     "description": "",
     "location": "Netherlands",
     "posted": "",
@@ -526,14 +526,14 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the role has no description, so the real stack, scope, and seniority are unknown, which limits confidence and triggers a max 60 cap. Fit-wise, Damilola is a hands-on builder with strong LLM automation, agent orchestration, and integrations experience, so he could likely handle a forward-deployed AI engineering role if it centers on client-facing implementation. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+    "score": 55,
+    "reason": "Biggest gap: this is a generic Machine Learning Engineer role with no description available, so there is no evidence it is focused on the LLM automation/integration work Damilola does today; that caps the score at 60. Fit is otherwise moderate because he has hands-on experience with AI workflows, orchestration, RAG, APIs, validation, and production automations, but the seniority and actual ML engineering scope are unclear. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T15:13:40.999784+00:00"
   },
   {
-    "title": "ServiceNow GenAI Engineer – (Relocation Provided)",
-    "company": "Wypoon Technologies",
-    "url": "https://www.linkedin.com/jobs/view/4497400760",
+    "title": "Software/AI Engineer",
+    "company": "Harnham",
+    "url": "https://www.linkedin.com/jobs/view/4498122856",
     "description": "",
     "location": "Netherlands",
     "posted": "",
@@ -542,25 +542,25 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: this role has no description, so the actual ServiceNow GenAI scope, required ServiceNow platform depth, and whether it is a hands-on build role are unknown, which caps confidence and score. Fit-wise, Damilola is a strong match for LLM orchestration, agentic automation, integrations, and workflow automation, but without evidence of ServiceNow-specific experience the role remains only a partial fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+    "score": 55,
+    "reason": "Biggest gap: the role has no description, so seniority, stack, and day-to-day responsibilities are unknown, which caps confidence and fit. Fit-wise, Damilola is strong for hands-on software/AI automation, LLM orchestration, integrations, and agentic workflows, but the uncertainty prevents a higher score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T15:13:40.999784+00:00"
   },
   {
-    "title": "AI Engineer",
-    "company": "Devleaps",
-    "url": "https://www.linkedin.com/jobs/view/4501156311",
+    "title": "AI Transformation Specialist",
+    "company": "myAlfred",
+    "url": "https://www.linkedin.com/jobs/view/4502519701",
     "description": "",
-    "location": "Netherlands",
+    "location": "United Arab Emirates",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown and this must be capped at 60. Fit is otherwise plausible for hands-on AI automation and LLM integration work, since Damilola has shipped multi-agent systems, RAG pipelines, and API-driven automations at a practical builder level. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the empty job description, so the scope, tools, and whether this is truly a hands-on build role are unclear, which caps confidence and fit. On the positive side, Damilola is a strong match for AI automation, LLM orchestration, and integration work, but the lack of detail and unknown seniority keep this to a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T15:13:40.999784+00:00"
   },
   {
     "title": "Forward Deployed AI Engineer, Germany & Austria - BCG X",
@@ -962,22 +962,6 @@
     "scraped_at": "2026-12-16T17:36:24.951095+00:00"
   },
   {
-    "title": "AI Engineer",
-    "company": "Veldsink Groep",
-    "url": "https://www.linkedin.com/jobs/view/4502684760",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role has no description, so there is insufficient evidence it is an LLM-automation/building role and the score is capped at 60. Fit-wise, Damilola is a strong hands-on AI automation builder with agent orchestration, RAG, integrations, and production workflow experience, which should transfer well if the job is infrastructure/automation focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-16T15:11:42.276656+00:00"
-  },
-  {
     "title": "AI Forward Deployed Engineer",
     "company": "Avanade",
     "url": "https://www.linkedin.com/jobs/view/4479082020",
@@ -992,6 +976,22 @@
     "score": 53,
     "reason": "Biggest gap: the role is a black box with no description available, so there is no evidence it is a hands-on LLM/automation building position; under the stated cap that limits the score. Fit-wise, Damilola’s experience with multi-agent systems, LLM orchestration, n8n, APIs, and client-facing automation delivery aligns well with an AI forward-deployed engineer profile, but the seniority and exact toolchain cannot be verified. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-18T05:47:08.326169+00:00"
+  },
+  {
+    "title": "Software Engineer- AI Platform Tooling",
+    "company": "Mendix",
+    "url": "https://www.linkedin.com/jobs/view/4440439861",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 52,
+    "reason": "Biggest gap: the role lacks any description, so there is no evidence it is mainly an LLM agents/automation/integration build role, and the title suggests platform tooling rather than the client-facing automation work Damilola has shipped. Fit is still decent because he has strong hands-on experience with AI orchestration, APIs, workflows, validation, and integrations, but the empty spec keeps confidence and seniority alignment moderate. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T15:13:40.999784+00:00"
   },
   {
     "title": "Senior Technical Architect & Developer – Marketing Automation",
