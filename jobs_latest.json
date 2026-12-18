@@ -498,6 +498,22 @@
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
   },
   {
+    "title": "Artificial Intelligence Engineer",
+    "company": "Anson McCade",
+    "url": "https://www.linkedin.com/jobs/view/4501694069",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: there is no job description, so seniority, day-to-day responsibilities, and whether this is a hands-on LLM/automation build role are unclear, which caps confidence and fit. That said, the title and company context could align with Damilola’s agentic automation, LLM orchestration, and integration work, but without details this stays a moderate match rather than a strong one. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T00:13:01.148382+00:00"
+  },
+  {
     "title": "AI Applied Engineer",
     "company": "Arrows",
     "url": "https://www.linkedin.com/jobs/view/4502425676",
@@ -798,6 +814,22 @@
     "score": 57,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM automation/integration role versus broader senior AI/ML work, and the role title suggests a more senior ML engineering scope than Damilola’s current independent client-focused builder experience. Fit is still solid on practical automation, LLM orchestration, RAG, APIs, and multi-agent systems, so if the job is mainly production GenAI/agent building he could contribute well now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-16T12:17:00.072356+00:00"
+  },
+  {
+    "title": "AI Tech Product Owner",
+    "company": "Sandvik",
+    "url": "https://www.linkedin.com/jobs/view/4497424768",
+    "description": "",
+    "location": "Finland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Finland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that Sandvik’s AI Tech Product Owner role is likely broader product ownership than Damilola’s current hands-on automation/building profile, and the posting has no description so the real scope is unclear. Fit is decent for AI workflow automation, LLM orchestration, integrations, and stakeholder-facing delivery, but the role appears more senior/product-oriented than a direct build role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-18T00:13:01.148382+00:00"
   },
   {
     "title": "Software, Data & AI Engineer (f/m/d)",
