@@ -136,6 +136,22 @@
     "scraped_at": "2026-12-17T21:13:54.049555+00:00"
   },
   {
+    "title": "Senior Machine Learning Engineer",
+    "company": "SiriusXM",
+    "url": "https://www.linkedin.com/jobs/view/4477002879",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role with no description, so the actual focus could be on model training, classical ML engineering, or senior ML depth beyond Damilola’s current agentic automation and LLM integration experience. Fit-wise, he is a strong hands-on builder for LLM orchestration, RAG, workflow automation, APIs, and validation, so he could transfer well if the role is product-facing applied ML/LLM infrastructure, but seniority and true ML scope are uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-19T00:47:56.540463+00:00"
+  },
+  {
     "title": "LLM Engineer — Post-Training (Remote - Ireland)",
     "company": "EverAI",
     "url": "https://www.linkedin.com/jobs/view/4504194201",
@@ -789,22 +805,6 @@
     "scraped_at": "2026-12-17T06:13:15.030004+00:00"
   },
   {
-    "title": "AI Engineer",
-    "company": "Nordea",
-    "url": "https://www.linkedin.com/jobs/view/4503062461",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: Nordea provides no job description, so the actual scope could involve banking-specific AI work, data governance, or enterprise ML tooling that isn’t visible here; under the no-description cap, this cannot score above 60. Fit-wise, Damilola is a strong hands-on AI automation builder with real experience shipping LLM orchestration, multi-agent systems, RAG, and integrations, which aligns well if this is an applied AI engineering role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-17T00:31:33.258144+00:00"
-  },
-  {
     "title": "AI Forward Deployed Engineer",
     "company": "Avanade",
     "url": "https://www.linkedin.com/jobs/view/4479082020",
@@ -849,22 +849,6 @@
     "score": 52,
     "reason": "Biggest gap: this role is centered on Salesforce Marketing Cloud, AMPscript/SSJS/WSProxy, and marketing-data architecture, which Damilola has not used and which caps the score given the heavy platform-specific, enterprise marketing stack focus. Fit: he is strong in automations, API integrations, data pipelines, LLM orchestration, and custom workflow building, so he could contribute to the broader systems/integration side, but the seniority and daily tool mismatch make this only a partial fit.",
     "scraped_at": "2026-12-17T03:13:08.363788+00:00"
-  },
-  {
-    "title": "AI Gateway Engineer, Data Mesh and AI Platforms team",
-    "company": "Nordea",
-    "url": "https://www.linkedin.com/jobs/view/4460340582",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 52,
-    "reason": "Biggest gap: the role is an AI Gateway Engineer on a Data Mesh and AI Platforms team, and with no description available it reads as more platform/infrastructure-oriented and potentially tied to senior-level platform engineering rather than the hands-on LLM automation work he has done. Fit: Damilola is strong on LLM orchestration, agentic workflows, APIs, RAG, and automation integrations, so he could contribute to AI gateway/integration work, but the exact stack, data-platform depth, and seniority expectations are unclear. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-17T00:31:33.258144+00:00"
   },
   {
     "title": "Forward Deployed Engineer vauhdittamaan asiakkaidemme AI-muutosta",
@@ -957,22 +941,6 @@
     "score": 38,
     "reason": "Biggest gap: the role requires native German fluency plus active real-world Gmail/Google Workspace usage in German, including mailbox activity verification, which is not evidenced in the profile. Fit-wise, the work is simple QA/evaluation of AI outputs rather than building automations, so Damilola's LLM and workflow skills are only loosely relevant despite the strong remote/part-time compatibility.",
     "scraped_at": "2026-12-17T18:13:07.539024+00:00"
-  },
-  {
-    "title": "Senior Machine Learning Engineer, C++",
-    "company": "Varjo",
-    "url": "https://www.linkedin.com/jobs/view/4503225572",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 30,
-    "reason": "Biggest gap: this is a Senior Machine Learning Engineer, C++ role in a likely CV/hardware-heavy domain, and the candidate does not show C++, ML model training, computer vision, or robotics experience. There is some transferable automation and LLM orchestration ability, but with no job description and a senior ML title, the fit is limited. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-17T00:31:33.258144+00:00"
   },
   {
     "title": "Italian Workspace Evaluator: Gmail and Google Workspace AI Review",
