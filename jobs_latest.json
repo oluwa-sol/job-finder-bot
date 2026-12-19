@@ -107,9 +107,9 @@
     "scraped_at": "2026-12-18T06:17:25.663197+00:00"
   },
   {
-    "title": "AI Engineer / LLMOps Engineer (m/w/d)",
-    "company": "ENERTRAG",
-    "url": "https://www.linkedin.com/jobs/view/4502376389",
+    "title": "AI Engineer (m/w/x)",
+    "company": "ZEISS Group",
+    "url": "https://www.linkedin.com/jobs/view/4502574581",
     "description": "",
     "location": "Germany",
     "posted": "",
@@ -118,9 +118,9 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown and must be capped at 60. Fit-wise, Damilola is a strong hands-on AI automation builder with agentic workflows, LLM orchestration, integrations, and production automations, which aligns well if this role is mainly building LLMOps/agent systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-17T21:13:54.049555+00:00"
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM automation/building role; by rule this caps the score at 60 and limits confidence. Fit-wise, Damilola is a strong builder of AI automations, agent orchestration, and integrations, so if ZEISS needs applied AI engineering with LLM workflows he could contribute quickly. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-19T21:35:03.726833+00:00"
   },
   {
     "title": "Founding Product Engineer (Agents) (up to £170k)",
@@ -601,22 +601,6 @@
     "score": 55,
     "reason": "Biggest gap: the role has no description, so its actual stack, seniority, and day-to-day work are unknown, which caps confidence and fit. That said, Damilola is a strong hands-on builder in AI automation, orchestration, integrations, and LLM workflows, so the profile is directionally relevant if this role is centered on applied engineering rather than heavy enterprise data or ML research. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-17T22:27:49.511784+00:00"
-  },
-  {
-    "title": "Senior Agentic AI Engineer (human)",
-    "company": "NEURA Robotics",
-    "url": "https://www.linkedin.com/jobs/view/4422961379",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Senior-level role at NEURA Robotics, and the posting has no description, so there’s no evidence it’s a hands-on LLM automation/building job rather than robotics, ML, or higher-seniority systems work. Fit is moderate only because Damilola is strong in agentic AI, orchestration, integrations, and automation delivery, but the sparse role details and senior title cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-17T21:13:54.049555+00:00"
   },
   {
     "title": "AI Forward Deployed Engineer",

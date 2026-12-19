@@ -7,7 +7,7 @@
   "wwr": {
     "count": 29,
     "status": "ok",
-    "seconds": 1.8
+    "seconds": 1.0
   },
   "remoteok": {
     "count": 12,
@@ -22,41 +22,41 @@
   "jobicy": {
     "count": 8,
     "status": "ok",
-    "seconds": 4.9
+    "seconds": 5.1
   },
   "himalayas": {
-    "count": 7,
+    "count": 3,
     "status": "ok",
-    "seconds": 0.5
+    "seconds": 0.4
   },
   "workingnomads": {
     "count": 5,
     "status": "ok",
-    "seconds": 0.2
+    "seconds": 0.6
   },
   "linkedin": {
-    "count": 20,
+    "count": 25,
     "status": "ok",
-    "seconds": 317.2
+    "seconds": 249.7
   },
   "linkedin_sponsored": {
-    "count": 2,
+    "count": 3,
     "status": "ok",
-    "seconds": 137.5
+    "seconds": 136.3
   },
   "company_boards": {
     "count": 412,
     "status": "ok",
-    "seconds": 8.0
+    "seconds": 9.3
   },
   "thehub": {
     "count": 10,
     "status": "ok",
-    "seconds": 34.1
+    "seconds": 40.8
   },
   "hn_hiring": {
     "count": 54,
     "status": "ok",
-    "seconds": 1.0
+    "seconds": 0.8
   }
 }
