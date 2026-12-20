@@ -855,7 +855,7 @@ def fetch_linkedin() -> list[dict]:
 # Countries with a workable sponsored-visa route from Nigeria (Nov 2026):
 # NL Highly Skilled Migrant, DE Blue Card, IE Critical Skills, UK Skilled
 # Worker, UAE employer visa.
-SPONSOR_LOCATIONS = ["Finland", "Germany", "Netherlands", "Ireland", "United Kingdom",
+SPONSOR_LOCATIONS = ["United Kingdom", "Germany", "Netherlands", "Ireland",
                      "United Arab Emirates"]
 SPONSOR_KEYWORDS  = ["AI Engineer visa sponsorship",
                      "AI Automation Engineer relocation",
@@ -992,10 +992,9 @@ COMPANY_BOARDS = [
     ("Doctolib",    "ashby",      "doctolib"),     # France, health tech
     ("n8n",         "ashby",      "n8n"),          # Germany, automation
     ("Miro",        "ashby",      "miro"),
-    # Finland (Specialist permit route, Dec 2026). Roles here are kept even when
-    # sponsorship is not stated, so Damilola can ask the employer directly.
-    ("Wolt",        "greenhouse", "wolt"),         # Helsinki + Berlin
-    ("Futurice",    "teamtailor", "careers.futurice.com"),  # consultancy, Helsinki + Berlin
+    # Germany relocation employers (Berlin offices). Finland dropped 20 Dec 2026.
+    ("Wolt",        "greenhouse", "wolt"),         # Berlin
+    ("Futurice",    "teamtailor", "careers.futurice.com"),  # consultancy, Berlin
     # Remote-first / global
     ("GitLab",      "greenhouse", "gitlab"),
     ("Zapier",      "ashby",      "zapier"),
@@ -1027,9 +1026,9 @@ COMPANY_BOARDS = [
 # Checked Nov 2026. Only roles that offer sponsorship or are genuinely global
 # survive classify_remote(), so watching more companies costs no extra scoring.
 
-# Employers in the Finland/Germany relocation plan: their FI/DE roles are kept
+# Employers in the Germany relocation plan: their DE roles are kept
 # and flagged "ask about sponsorship" even when the posting does not state it.
-FINLAND_COMPANIES = {"Wolt", "Futurice", "n8n", "Celonis", "DeepL"}
+RELOCATION_COMPANIES = {"Wolt", "Futurice", "n8n", "Celonis", "DeepL"}
 
 
 def fetch_thehub() -> list[dict]:
@@ -1183,11 +1182,11 @@ def fetch_company_boards() -> list[dict]:
                         "posted": "",
                         "source": f"Company-{name}",
                     })
-            if name in FINLAND_COMPANIES:
+            if name in RELOCATION_COMPANIES:
                 for x in jobs:
-                    if x["company"] == name and re.search(r"Finland|Helsinki|Espoo|Tampere|Oulu|Turku|Germany|Berlin|Munich|München|Stuttgart|Hamburg|Cologne|Köln",
+                    if x["company"] == name and re.search(r"Germany|Berlin|Munich|München|Stuttgart|Hamburg|Cologne|Köln",
                                                           x["location"], re.I):
-                        x["relocation_market"] = "Finland" if re.search(r"Finland|Helsinki|Espoo|Tampere|Oulu|Turku", x["location"], re.I) else "Germany"
+                        x["relocation_market"] = "Germany"
             print(f"[Company boards] {name}: {sum(1 for x in jobs if x['company'] == name)} open roles")
         except Exception as e:
             print(f"[Company boards] {name} ({ats}) failed: {e}")
@@ -1932,7 +1931,7 @@ def classify_remote(job: dict) -> tuple[str, str]:
     desc     = job.get("description", "") or ""
     combined = f"{title} {location} {desc}"
 
-    # 0. Finland / Germany target employers (relocation playbook, Dec 2026).
+    # 0. Germany target employers (relocation playbook, Dec 2026).
     #    Sponsorship is often not stated, but the specialist routes make it
     #    workable, so keep English roles and flag them to ask the employer.
     #    Checked before the title rule because "(m/f/d)" is normal in German ads.
@@ -2138,7 +2137,7 @@ def main():
     for fetcher in [
         fetch_remotive, fetch_wwr, fetch_remoteok, fetch_arbeitnow,
         fetch_jobicy, fetch_himalayas, fetch_workingnomads,
-        fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards, fetch_thehub,
+        fetch_linkedin, fetch_linkedin_sponsored, fetch_company_boards,  # fetch_thehub dropped with Finland, 20 Dec 2026
         fetch_hn_hiring,
     ]:
         label = fetcher.__name__.replace("fetch_", "")
