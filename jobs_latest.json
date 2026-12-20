@@ -218,6 +218,22 @@
     "scraped_at": "2026-12-18T13:10:04.532386+00:00"
   },
   {
+    "title": "AI / KI Solution Engineer (m/w/d)",
+    "company": "CGI",
+    "url": "https://www.linkedin.com/jobs/view/4474530200",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that CGI’s role is unspecified and may rely on enterprise platform work the candidate hasn’t shown, while the posting has no description so the fit is hard to verify. On the positive side, Damilola is a strong hands-on builder for AI automations, agent orchestration, LLM pipelines, and integrations, which aligns well with a solution-engineering role if it is implementation-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-20T12:09:25.939112+00:00"
+  },
+  {
     "title": "Senior Machine Learning Engineer",
     "company": "Picnic Technologies",
     "url": "https://www.linkedin.com/jobs/view/4284413550",
