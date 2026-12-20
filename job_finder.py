@@ -1022,7 +1022,38 @@ COMPANY_BOARDS = [
     ("Workato",     "greenhouse", "workato"),
     ("Elastic",     "greenhouse", "elastic"),
     ("Airtable",    "greenhouse", "airtable"),
+    # Verified visa sponsors in the ops/finance niche, added 20 Dec 2026
+    # (UK register / Dutch IND register; UAE employers sponsor by default)
+    ("Tide",        "greenhouse", "tide"),         # UK, SME banking
+    ("Zopa",        "lever",      "zopa"),         # UK, bank
+    ("Funding Circle","ashby",    "fundingcircle"),# UK, SME lending
+    ("Thought Machine","ashby",   "thought-machine"), # UK, core banking
+    ("Quantexa",    "ashby",      "quantexa"),     # UK, decision intelligence
+    ("Cognism",     "greenhouse", "cognism"),      # UK, sales data ops
+    ("Ocado",       "greenhouse", "ocadogroup"),   # UK, logistics automation
+    ("Thoughtworks","ashby",      "thoughtworks"), # UK, consultancy
+    ("Finom",       "greenhouse", "finom"),        # NL, SME banking + invoicing
+    ("Flexport",    "greenhouse", "flexport"),     # NL, freight forwarding
+    ("Uber Freight","greenhouse", "uberfreight"),  # NL, freight
+    ("Bol.com",     "greenhouse", "bolcom"),       # NL, e-commerce ops
+    ("Careem",      "greenhouse", "careem"),       # UAE
+    ("Ziina",       "ashby",      "ziina"),        # UAE, payments
+    ("Ankar",       "ashby",      "ankar"),        # UAE
 ]
+
+# Companies confirmed as visa sponsors (UK Home Office register, 18 Dec 2026;
+# Dutch IND recognised sponsors, 20 Dec 2026). Their roles in that country are
+# kept even when the advert does not mention sponsorship, flagged "ask".
+UK_CITIES = r"United Kingdom|\bUK\b|England|Scotland|London|Manchester|Edinburgh|Belfast|Birmingham|Leeds|Bristol|Cambridge|Newcastle|Milton Keynes|Hatfield|Harrogate|Glasgow"
+NL_CITIES = r"Netherlands|Amsterdam|Rotterdam|Utrecht|Eindhoven|Delft|Groningen|The Hague|Den Haag|Breda"
+UAE_CITIES = r"United Arab Emirates|\bUAE\b|Dubai|Abu Dhabi|Sharjah"
+SPONSOR_VERIFIED = {
+    **{n: ("UK", UK_CITIES) for n in ["Monzo", "Wise", "GoCardless", "Cleo", "Deliveroo", "Intercom", "PolyAI", "Form3",
+        "Synthesia", "ElevenLabs", "Faculty", "Multiverse", "Wayve", "Marshmallow", "Paddle", "TrueLayer", "Tractable",
+        "Tide", "Zopa", "Funding Circle", "Thought Machine", "Quantexa", "Cognism", "Ocado", "Thoughtworks"]},
+    **{n: ("Netherlands", NL_CITIES) for n in ["Adyen", "Mollie", "Celonis", "Finom", "Flexport", "Uber Freight", "Bol.com"]},
+    **{n: ("UAE", UAE_CITIES) for n in ["Careem", "Ziina", "Ankar"]},
+}
 # Checked Nov 2026. Only roles that offer sponsorship or are genuinely global
 # survive classify_remote(), so watching more companies costs no extra scoring.
 
@@ -1187,6 +1218,12 @@ def fetch_company_boards() -> list[dict]:
                     if x["company"] == name and re.search(r"Germany|Berlin|Munich|München|Stuttgart|Hamburg|Cologne|Köln",
                                                           x["location"], re.I):
                         x["relocation_market"] = "Germany"
+            if name in SPONSOR_VERIFIED:
+                market, pat = SPONSOR_VERIFIED[name]
+                for x in jobs:
+                    if x["company"] == name and not x.get("relocation_market") and re.search(pat, x["location"], re.I):
+                        x["relocation_market"] = market
+                        x["licensed_sponsor"] = True
             print(f"[Company boards] {name}: {sum(1 for x in jobs if x['company'] == name)} open roles")
         except Exception as e:
             print(f"[Company boards] {name} ({ats}) failed: {e}")
@@ -1909,8 +1946,8 @@ def _looks_non_english(text: str) -> bool:
 # relocation roles (Dec 2026): local-language fluency, security clearance,
 # already living in the country.
 RELOCATION_BLOCKERS = re.compile(
-    r"\b(fluen\w*|proficien\w*|native|business[- ]level|C1|C2)\b[^.]{0,60}\b(German|Finnish|Swedish)\b"
-    r"|\b(German|Finnish|Swedish)\b[^.]{0,40}\b(fluen\w*|proficien\w*|native|C1|C2|must|required)\b"
+    r"\b(fluen\w*|proficien\w*|native|business[- ]level|C1|C2)\b[^.]{0,60}\b(German|Dutch|Arabic)\b"
+    r"|\b(German|Dutch|Arabic)\b[^.]{0,40}\b(fluen\w*|proficien\w*|native|C1|C2|must|required)\b"
     r"|security clearance|\b(?-i:NATO)\b|must be based in[- ]country|must (already )?(be based|reside|live) in (Finland|Germany)",
     re.IGNORECASE)
 
@@ -1940,6 +1977,8 @@ def classify_remote(job: dict) -> tuple[str, str]:
     if job.get("relocation_market") and not _looks_non_english(desc):
         if offers_sponsorship(desc):
             return "sponsored", f"visa sponsorship or relocation offered ({location[:30] or 'location n/a'})"
+        if job.get("licensed_sponsor"):
+            return "relocation_ask", f"{job['relocation_market']} role at a verified visa sponsor, not stated in ad: ask the employer"
         return "relocation_ask", f"{job['relocation_market']} role, sponsorship not stated: ask the employer"
 
     # 1. Non-English posting — implies the role is served by a local market
