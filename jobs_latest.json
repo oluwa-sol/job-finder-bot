@@ -29,21 +29,6 @@
     "scraped_at": "2026-12-20T03:10:00.794477+00:00"
   },
   {
-    "title": "AI/ML Software Engineer",
-    "company": "JOS",
-    "url": "https://www.linkedin.com/jobs/view/4504358450",
-    "description": "Responsibilities:1. AI/ML Development: Design, develop, integrate, and maintain AI and machine learning features, including intelligent automation, prediction, recommendation, classification, or other AI-driven functionality required by the product.2. AI Model Integration: Integrate machine learning models and AI services into production applications, ensuring models can communicate reliably with backend systems and mobile applications.3. Machine Learning Pipelines: Work with data preparation, preprocessing, model training, evaluation, deployment, and monitoring to build reliable machine learning systems that can improve as more data becomes available.4. Mobile Application Development: Build and maintain cross-platform mobile applications using React Native or similar technologies, ensuring responsive interfaces, reliable functionality, and consistent performance across iOS and Android.5. AI-Powered Mobile Features: Implement AI/ML capabilities directly into mobile applications where appropriate, including intelligent recommendations, computer vision, natural language features, personalization, automation, or on-device AI functionality.6. Backend & API Development: Develop and integrate backend services and APIs using technologies such as Node.js, enabling communication between mobile applications, AI/ML systems, databases, and third-party services.7. Data & Model Performance: Analyze data and model performance, identify weaknesses, improve accuracy and efficiency, and ensure AI systems produce reliable results in real-world use cases.8. Testing & Debugging: Test, debug, and troubleshoot AI models, mobile features, APIs, and backend services, identifying technical issues and implementing reliable solutions.9. Performance & Optimization: Optimize AI inference, application performance, API response times, memory usage, and resource consumption, particularly where AI features need to operate efficiently on mobile devices.10. Technical Ownership: Contribute to system architecture, AI/ML strategy, technology selection, development standards, and technical decisions while taking ownership of important engineering projects as an early member of the team. Show more Show less",
-    "location": "Lagos, Lagos State, Nigeria",
-    "posted": "",
-    "source": "LinkedIn",
-    "_linkedin_work_type": "UNKNOWN",
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: Lagos, Lagos State, Nigeria",
-    "score": 68,
-    "reason": "Biggest gap: this role includes React Native mobile app development and broader hands-on AI/ML engineering, including model pipelines and production model integration, which Damilola has not clearly demonstrated beyond automation and LLM orchestration. Fit is still solid for the backend/API, AI integration, intelligent automation, and Node.js pieces, and the remote/UTC+1 setup and full-time/contract openness align well.",
-    "scraped_at": "2026-12-19T15:08:50.674785+00:00"
-  },
-  {
     "title": "Data & AI Solutions Architect",
     "company": "Keyrus",
     "url": "https://www.linkedin.com/jobs/view/4480368104",
@@ -106,6 +91,22 @@
     "score": 58,
     "reason": "Biggest gap is the seniority/founding scope: this is a Founding Product Engineer role, which likely expects stronger product ownership and broader startup-stage engineering judgment than the candidate has demonstrated so far. Fit is still solid on the core work itself—Damilola has hands-on experience building agentic automations, LLM orchestration, RAG, integrations, and production workflows, so they could contribute well if the role is primarily execution-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-19T21:09:41.602163+00:00"
+  },
+  {
+    "title": "Senior AI Engineer",
+    "company": "adesso Netherlands",
+    "url": "https://www.linkedin.com/jobs/view/4487006740",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 56,
+    "reason": "Biggest gap: the role has no description, so there is too little evidence that it is a hands-on LLM automation/integration build role rather than a broader senior AI engineering position, which caps confidence. Fit: Damilola matches the practical agentic/LLM orchestration stack very well and has shipped real automation systems, but the 'Senior AI Engineer' title and missing details make seniority and day-to-day scope uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T15:09:08.277733+00:00"
   },
   {
     "title": "Senior AI Engineer – Build & Deploy AI Systems in Production - €100,000",
@@ -222,22 +223,6 @@
     "scraped_at": "2026-12-19T18:08:54.652100+00:00"
   },
   {
-    "title": "Generatieve AI Specialist",
-    "company": "Coolblue",
-    "url": "https://www.linkedin.com/jobs/view/4504318181",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that the posting has no description, so the actual scope, seniority, and required stack are unknown, which caps confidence and keeps the match from going higher. Fit-wise, Damilola is well aligned to hands-on generative AI automation, LLM orchestration, and integrations, so if this role is building-focused it could be a good technical match despite the ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T15:08:50.674785+00:00"
-  },
-  {
     "title": "Forward Deployed AI Engineer",
     "company": "Jobgether",
     "url": "https://www.linkedin.com/jobs/view/4503633431",
@@ -251,21 +236,6 @@
     "score": 54,
     "reason": "Biggest gap: this role requires 7+ years of professional software engineering plus platform/DevOps ownership across C#/.NET, TypeScript, CI/CD, deployment controls, and incident workflows, which is beyond Damilola’s current experience as an independent automation builder since late 2023. The fit is still decent for the AI automation and agentic workflow parts, with strong hands-on experience in LLM orchestration, n8n, integrations, human-in-the-loop controls, and business process automation in a fully remote setup.",
     "scraped_at": "2026-12-21T03:07:43.685134+00:00"
-  },
-  {
-    "title": "EverAI: LLM Engineer — Post-Training (Remote - Turkey)",
-    "company": "",
-    "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Turkey Our Vision &amp; Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product is the world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is safe, ethical, and human-first . And we’re only just getting started! Our Team We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. Alexis Soulopoulos [CEO] • 10+ years in Tech Executive Leadership • Co-Founder Mad Paws Holdings (from 0 to IPO) • Forbes 30 under 30 + Deloitte TechFast50 ’22 &amp; ‘23 Michael Monin [Co-founder &amp; CTO] • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM • Serial-entrepreneur: MTK Digital (exited / 0-&gt;$20m revenue) and Zipchat (AI Chatbot for E-commerce brands) Thomas Lacroix [Co-founder &amp; CMO] • 8+ years in Customer Acquisition &amp; E-commerce Growth • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0-&gt;$20m revenue) Maruša Fasano [CFO/Legal] • 25+ years in Finance, Strategy, M&amp;A • Ex-CFO/M&amp;A @Curatible (exited to Blackstone) • Ex-President of the Board @SotremoSA (exited) • Co-founder/CFO @SoftOne (exited) Your Role Most LLM roles stop at experimentation. Here, the models you improve power experiences for 50M+ users. Most of our traffic runs on self-hosted, fine-tuned open-weight models . On our internal roleplay evals, our smaller fine-tuned models can outperform much larger off-the-shelf models. Your job is to make them better. You’ll join a small AI team led by Marco, our LLM Tech Lead , working closely with our CTO, Product, Web and DevOps teams. You’ll work across data, post-training, evals, and model behavior, taking ideas from failure analysis to production. The problems are real: personalization, character consistency, long conversations, better evals, multilingual behavior, and faster training cycles. If you want to shape model behavior at consumer scale, this is the role. Key Responsibilities Fine-tune open-weight LLMs using SFT, LoRA/QLoRA and post-training methods such as DPO and GRPO Diagnose model failures and turn them into experiments. Decide whether the answer is better data, post-training, prompting or classifiers Build training data and evals that directly shape what gets trained next Improve model behavior across personalization, consistency, tone, multilingual and group interactions Ship to production and use real user behavior to guide the next iteration Speed up the training loop so experiments are faster, easier to compare, and more reproducible Your Qualifications You’ve personally post-trained open-weight LLMs for a user-facing product and shipped them to production You’ve worked where AI was core to the product or business , not an experimental side feature Fine-tuning is core to your experience Strong Python, PyTorch and Hugging Face , with hands-on GPU training and debugging You build data and evals yourself and make decisions from evidence You can take work beyond notebooks into production You use AI tools daily in your own engineering work You are fully comfortable working with uncensored models and explicit NSFW content , including harmful material when developing and evaluating moderation system Bonus points Experience with conversational AI, roleplay products, or highly personalized consumer AI Multilingual LLMs Moderation, safety, or adversarial testing Multimodal models Open-source LLM / post-training contributions Why EverAI? 📈 Exponential Growth : From 60M users in 3 years, to 100M next — and 500M beyond 🚀 Track Record of Category-Creating Innovation : We consistently launch world-first AI applications — setting the pace, not following it 🌍 Global Impact : Top-tier user growth, real-world adoption, and cultural relevance 🧠 Proven Leadership : A senior team that’s launched, scaled, and exited &amp; IPO’d multiple scale ups — now fully focused on reshaping AI companionship 👥 Elite Remote Team : 100% remote and built to win — world-class talent from Tier 1 tech companies , with a culture of ownership, velocity, and radical creativity 🛡️ Ethical Core : Our AI ecosystem is governed by EverGuard, our proprietary AI moderation technology , ensuring responsible development at scale What We Offer ✍️ Contract Type: We prefer B2B, but we’re flexible, what matters is long-term commitment and impact 📍 Work From Anywhere: Fully remote. Choose the environment where you do your best work 🏝️ Paid Time Off: 20 working days of PTO per year to recharge and reset 👨‍👩‍👧‍👦 Annual Gathering: A yearly in-person meetup to connect, brainstorm, and celebrate wins together ❤️‍🩹 Health &amp; Wellness Support: Monthly allowance of 100 USD for health insurance expenses &amp; access to unlimited 1:1 sessions with psychologists and lifestyle experts through OpenUp (also available to up to three of your family members) 🏢 Co-Working Space Budget: Work from a co-working space up to twice per month (35 EUR / 40 USD per visit) to stay inspired and connected 📚 Learning Budget: Dedicated funds to support your professional growth: courses, books, conferences, events, or certifications 💻 Company Laptop &amp; Equipment: Laptop provided + monitor budget up to 250 USD + keyboard/mouse/mic/headphones budget up to 150 USD ⚡ AI Tools Access: Premium access to ChatGPT, Hugging Face, Claude Code, and any other tool needed to excel at your job, power your ideas and workflows 🎯 Top Tier Talent Is Our Multiplier We’re a fully remote group of A-players from Tier 1 tech , led by an exec team who’ve launched, scaled, and exited multiple companies . We move fast, and care deeply about what we build — and who we build it with. We’re looking for exceptional talent ready to ship &amp; distribute world-first AI products at scale, fast, and co-create with us this category-defining business. If that’s you — reach out and apply! To learn how we collect and use your personal data during the recruitment process, please read our Applicant Privacy Notice . To apply: https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-    "location": "Remote",
-    "posted": "Sat, 19 Dec 2026 11:40:07 +0000",
-    "source": "WeWorkRemotely",
-    "age_days": 0.0,
-    "remote_verdict": "global",
-    "remote_note": "explicit global hiring",
-    "score": 52,
-    "reason": "Biggest gap: this role is centered on post-training open-weight LLM work (SFT, LoRA/QLoRA, DPO/GRPO), training data design, evals, and model behavior at production scale, while Damilola’s background is stronger in LLM orchestration, automation, and integration than hands-on model training. Fit-wise, the role is remote and the candidate aligns with failure analysis, eval thinking, and production automation, but the seniority and deep ML training requirements make it a partial rather than strong match.",
-    "scraped_at": "2026-12-19T12:09:43.586717+00:00"
   },
   {
     "title": "Machine Learning Engineer",
