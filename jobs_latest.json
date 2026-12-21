@@ -60,20 +60,20 @@
     "scraped_at": "2026-12-20T09:10:53.202186+00:00"
   },
   {
-    "title": "Senior AI & Automation Engineer (Agentic AI) -Investment Banking -  £130k + Great Package - London Hybrid",
-    "company": "Hawksworth",
-    "url": "https://www.linkedin.com/jobs/view/4502928192",
+    "title": "Software Engineer (AI Training)",
+    "company": "Alignerr",
+    "url": "https://www.linkedin.com/jobs/view/4504546783",
     "description": "",
-    "location": "United Kingdom",
+    "location": "United Arab Emirates",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is that the role is senior/lead-level in investment banking with no job description, so the true stack, scope, and required banking domain depth are unknown; that limits confidence and caps the score. Fit is still solid for hands-on agentic AI and automation delivery because Damilola has direct experience with multi-agent systems, LLM orchestration, integrations, and client-facing implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T03:11:51.758465+00:00"
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that this role is titled AI Training and has no description, so it may lean toward model training/data-labeling work rather than the hands-on LLM automation/integration building Damilola does best. Fit is still decent because they have strong LLM orchestration, agent design, evaluation, and output validation experience, but the vague scope and possible training emphasis cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
   },
   {
     "title": "AI Engineer (m/w/x)",
@@ -106,6 +106,38 @@
     "score": 58,
     "reason": "Biggest gap is the seniority/founding scope: this is a Founding Product Engineer role, which likely expects stronger product ownership and broader startup-stage engineering judgment than the candidate has demonstrated so far. Fit is still solid on the core work itself—Damilola has hands-on experience building agentic automations, LLM orchestration, RAG, integrations, and production workflows, so they could contribute well if the role is primarily execution-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-19T21:09:41.602163+00:00"
+  },
+  {
+    "title": "Senior AI Engineer – Build & Deploy AI Systems in Production - €100,000",
+    "company": "Findr",
+    "url": "https://www.linkedin.com/jobs/view/4504574595",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the posting has no description, so the true scope is unclear and I can’t confirm it’s a hands-on LLM/automation build role; that also triggers the cap at 60. Fit-wise, Damilola is well aligned with production AI systems, multi-agent orchestration, RAG, integrations, and deployment work, but the seniority level is only partially evidenced for a €100k senior role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
+  },
+  {
+    "title": "Senior AI Quality Engineer - UAE",
+    "company": "ImpactQA",
+    "url": "https://www.linkedin.com/jobs/view/4504573382",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior AI Quality Engineer role with no description, so the actual daily work and toolchain are unknown and the title suggests QA/process quality more than the hands-on LLM automation building Damilola has done. Fit: he has strong experience in LLM orchestration, validation, human-in-the-loop checkpoints, and output quality controls, so he could contribute well if the role is focused on AI testing and evaluation, but the seniority and ambiguity cap this at a moderate match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
   },
   {
     "title": "AI / KI Solution Engineer (m/w/d)",
@@ -204,22 +236,6 @@
     "score": 55,
     "reason": "Biggest gap is that the posting has no description, so the actual scope, seniority, and required stack are unknown, which caps confidence and keeps the match from going higher. Fit-wise, Damilola is well aligned to hands-on generative AI automation, LLM orchestration, and integrations, so if this role is building-focused it could be a good technical match despite the ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-19T15:08:50.674785+00:00"
-  },
-  {
-    "title": "Senior Gen AI Engineer",
-    "company": "Marsh",
-    "url": "https://www.linkedin.com/jobs/view/4503991184",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that this is a Senior Gen AI Engineer role with no description available, so the actual stack and scope are unknown and the role may demand broader senior-level experience than shown. Fit is still solid for hands-on LLM orchestration, multi-agent systems, RAG, automations, and integrations, which aligns closely with Damilola's shipped client work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T09:32:45.868756+00:00"
   },
   {
     "title": "Forward Deployed AI Engineer",
