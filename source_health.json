@@ -7,51 +7,51 @@
   "wwr": {
     "count": 32,
     "status": "ok",
-    "seconds": 1.1
+    "seconds": 1.5
   },
   "remoteok": {
     "count": 11,
     "status": "ok",
-    "seconds": 0.6
+    "seconds": 0.5
   },
   "arbeitnow": {
     "count": 3,
     "status": "ok",
-    "seconds": 0.3
+    "seconds": 0.2
   },
   "jobicy": {
-    "count": 14,
+    "count": 16,
     "status": "ok",
-    "seconds": 5.0
+    "seconds": 5.1
   },
   "himalayas": {
-    "count": 4,
+    "count": 1,
     "status": "ok",
-    "seconds": 0.3
+    "seconds": 0.4
   },
   "workingnomads": {
     "count": 5,
     "status": "ok",
-    "seconds": 0.4
+    "seconds": 0.5
   },
   "linkedin": {
-    "count": 24,
+    "count": 14,
     "status": "ok",
-    "seconds": 307.7
+    "seconds": 426.3
   },
   "linkedin_sponsored": {
-    "count": 3,
-    "status": "ok",
-    "seconds": 61.2
+    "count": 0,
+    "status": "empty",
+    "seconds": 102.5
   },
   "company_boards": {
     "count": 437,
     "status": "ok",
-    "seconds": 12.3
+    "seconds": 9.1
   },
   "hn_hiring": {
     "count": 54,
     "status": "ok",
-    "seconds": 0.8
+    "seconds": 5.9
   }
 }
