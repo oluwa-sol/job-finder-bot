@@ -45,6 +45,22 @@
     "scraped_at": "2026-12-20T09:10:53.202186+00:00"
   },
   {
+    "title": "Applied AI Engineer",
+    "company": "Jobgether",
+    "url": "https://www.linkedin.com/jobs/view/4502972965",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown, which caps confidence and limits the fit to a cautious estimate. That said, Damilola is a strong hands-on AI automation builder with exactly the kind of LLM orchestration, agentic workflows, and integrations this role likely needs, but the lack of detail keeps the score under the no-description cap. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T18:12:53.509231+00:00"
+  },
+  {
     "title": "Software Engineer (AI Training)",
     "company": "Alignerr",
     "url": "https://www.linkedin.com/jobs/view/4504546783",
@@ -107,6 +123,22 @@
     "score": 56,
     "reason": "Biggest gap: the role has no description, so there is too little evidence that it is a hands-on LLM automation/integration build role rather than a broader senior AI engineering position, which caps confidence. Fit: Damilola matches the practical agentic/LLM orchestration stack very well and has shipped real automation systems, but the 'Senior AI Engineer' title and missing details make seniority and day-to-day scope uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T15:09:08.277733+00:00"
+  },
+  {
+    "title": "Senior Machine Learning Engineer",
+    "company": "2K",
+    "url": "https://www.linkedin.com/jobs/view/4454089990",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role with no description, so the actual work could involve deeper ML model training, experimentation, or engineering scope beyond Damilola’s current LLM automation and orchestration profile. Fit-wise, he has strong hands-on building experience with LLM systems, agents, RAG, APIs, and automation, but the seniority and ambiguous ML depth cap the match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T18:12:53.509231+00:00"
   },
   {
     "title": "Senior AI Engineer – Build & Deploy AI Systems in Production - €100,000",
@@ -205,22 +237,6 @@
     "score": 55,
     "reason": "Biggest gap: this is a Senior ML Engineer role in a high-rigor AI safety environment that likely expects deep ML engineering breadth, production ML infrastructure, and frontier-model evaluation beyond agentic automation. Fit is still solid on the hands-on LLM side: Damilola has relevant experience with multi-agent systems, LLM orchestration, RAG, validation, and client-facing delivery, but the seniority and core ML/research depth look below this bar.",
     "scraped_at": "2026-12-20T05:22:50.136355+00:00"
-  },
-  {
-    "title": "(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki",
-    "company": "OP Pohjola",
-    "url": "https://www.linkedin.com/jobs/view/4495837403",
-    "description": "",
-    "location": "Finland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Finland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Finland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is seniority and role ambiguity: this is a Senior AI Engineer role at a large enterprise, but the posting has no description and may expect deeper production ML/analytics engineering than shown here. Fit is decent on hands-on automation and LLM orchestration, with relevant experience in API integrations, agentic workflows, RAG, validation, and shipping client systems, but the lack of detail and likely enterprise data/ML stack limits confidence. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T18:08:54.652100+00:00"
   },
   {
     "title": "Forward Deployed AI Engineer",
