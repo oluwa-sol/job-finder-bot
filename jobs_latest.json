@@ -1,19 +1,5 @@
 [
   {
-    "title": "Senior Python Engineer, New Agentic Product",
-    "company": "Manychat",
-    "url": "https://www.arbeitnow.nl/jobs/companies/manychat/senior-python-engineer-new-agentic-product-amsterdam-netherlands-228149",
-    "description": "WHO WE ARE 🌍 Creating content that resonates is great — turning that attention into growth is even better. That's what Manychat does. Our AI-powered automations help creators and brands engage with audiences across Instagram, Messenger, WhatsApp, and TikTok — at the right moment, with the right message, minus the manual work. We're 400+ people across three continents behind the leading platform for conversational growth, with AI skills shaping how we build, how we work, and how we grow. WHO WE'RE LOOKING FOR 🌟 Some engineers stop at \"it works.\" You keep going until it makes sense for the people using it. That's exactly what we need as we build a new product that will change the way creators use AI in their work. You'll work on an AI assistant for creators: a team of AI agents, each owning part of a creator's work, from developing ideas to engaging their audience. And agents are only as good as the backend they run on. As a Senior Python Engineer, you'll build that backend: async services that keep the agents fast and reliable under high load, clean contracts between them and core Manychat systems, and the architecture the whole system grows on. You know Python inside out and you've built systems that hold up under real traffic. You make architectural calls and can explain the trade-offs behind them. And you bring a product view to every technical decision: if something won't help customers, you say so. Here, your decisions reach creators within days. Where would you start? YOUR FUTURE TEAMMATES 👋 Meet the Engineering team: We keep Manychat running smoothly under high load every single day and make sure it’s ready to scale even further. We do it by combining strong engineering foundations with AI tools that let us move faster without cutting corners. And we're the ones who shape and own what gets built. AI accelerates. Humans own the thinking. WHAT YOU'LL DO 🚀 Own your features from technical discovery and system design to production, monitoring, and iteration with creators in our beta. Build the agents behind the new product and decide how they work together: how they share context, hand off work, and use what Manychat knows about each creator. Make the architectural calls for a multi-agent system and set the patterns other engineers will follow. Build async Python services for high-load, latency-sensitive workflows: LLM calls, tool calls, and agents that keep working in the background. Solve hard backend problems: data consistency, caching, retries, idempotency, rate limits, and safe failure handling when a model call fails or returns something unexpected. Make thoughtful trade-offs between speed, reliability, cost, and long-term maintainability. Shape the testing, evaluation, CI/CD, and rollout practices your team runs on. Bring product thinking: understand how creators work, question what the product should do, and suggest solutions that go beyond the code. Share what you know and help raise the technical bar for your team. TO SHINE IN THIS ROLE 💥 You'll need: 6+ years of commercial Python development in production, with Python as your primary language and recent hands-on work. Experience designing systems end to end and making architectural decisions on your own. Strong expertise in modern Python frameworks (FastAPI preferred; Django or Flask are fine). Solid experience designing and integrating APIs, including third-party services. Strong understanding of async programming and concurrency (AsyncIO, non-blocking I/O). Experience with PostgreSQL and large datasets. Strong unit and integration testing skills in Python (pytest preferred). Experience deploying Docker containers to Kubernetes through CI/CD pipelines. A product mindset: you want to understand the domain you work in, not only the code. Hands-on experience with AI tools in your engineering work. It would be great if you have: Experience building products on top of LLMs in production: agents, tool calling, structured outputs, evaluation. Experience building and maintaining backend systems under production load. Experience building a new product or service from scratch. Experience at a fast-growing product company. Experience with queues, NoSQL, or analytical systems. Deep database experience, such as replication, partitioning, sharding, or PL/pgSQL. WHAT WE OFFER 🤗 We care deeply about your growth, well-being, and comfort: 🌍 Hybrid onboarding to start work remotely and relocation support for you and your family. 💙 Comprehensive health insurance for both you and your family. 📚 Professional development budget for conference tickets, online courses, and other relevant resources to help you grow. 🫶 Flexible benefits package: no one-size-fits-all perks here. You get a budget and you decide where it goes, from health and wellbeing to family and setting up your home office. 🪴 Hybrid work and generous, flexible time off — planned with your team, not rationed by a rigid quota. 🍽️ In-office perks, including free meals and snacks. 🤝 Company-funded sport activities, annual offsites and team-building events. 🤖 AI isn't a perk here — it's how we work. Claude, OpenAI, and more are on by default from day one, and we back teams in adopting whatever makes them faster. Manychat is an Equal Opportunity Employer. We’re committed to building a diverse and inclusive team. We do not discriminate against qualified employees or applicants because of race, color, religion, gender identity, sex, sexual preference, sexual identity, pregnancy, national origin, ancestry, citizenship, age, marital status, physical disability, mental disability, medical condition, military status, or any other characteristic protected by local law or ordinance. This commitment is also reflected through our candidate experience. If you have individual needs that may require an accommodation during the interview process, please indicate this in your application. We will do our best to provide assistance throughout your interview process to ensure you’re set up for success. By submitting my application I acknowledge that I have read and understood the company’s Candidate Privacy Statement available at Candidate Privacy Statement Find more English Speaking Jobs in Netherlands on Arbeitnow",
-    "location": "Amsterdam, Netherlands",
-    "posted": 1797705619,
-    "source": "Arbeitnow",
-    "remote_verdict": "sponsored",
-    "remote_note": "visa sponsorship or relocation offered (Amsterdam, Netherlands)",
-    "score": 82,
-    "reason": "Biggest gap is that this is a senior backend role centered on Python services, async architecture, and production-grade system ownership, while Damilola’s experience is strongest in no-code/low-code automation orchestration rather than deep Python backend engineering. Still, the fit is strong because the role is explicitly about multi-agent LLM systems, integrations, reliability patterns, and product-facing automation—the exact areas where they’ve shipped real agentic workflows, RAG pipelines, and high-impact automations.",
-    "scraped_at": "2026-12-19T21:09:41.602163+00:00"
-  },
-  {
     "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
     "company": "Elvoro",
     "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
@@ -91,22 +77,6 @@
     "score": 58,
     "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM automation/building role; by rule this caps the score at 60 and limits confidence. Fit-wise, Damilola is a strong builder of AI automations, agent orchestration, and integrations, so if ZEISS needs applied AI engineering with LLM workflows he could contribute quickly. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-19T21:35:03.726833+00:00"
-  },
-  {
-    "title": "Founding Product Engineer (Agents) (up to £170k)",
-    "company": "Dex",
-    "url": "https://www.linkedin.com/jobs/view/4503336553",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is the seniority/founding scope: this is a Founding Product Engineer role, which likely expects stronger product ownership and broader startup-stage engineering judgment than the candidate has demonstrated so far. Fit is still solid on the core work itself—Damilola has hands-on experience building agentic automations, LLM orchestration, RAG, integrations, and production workflows, so they could contribute well if the role is primarily execution-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T21:09:41.602163+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -252,6 +222,22 @@
     "score": 54,
     "reason": "Biggest gap: this role requires 7+ years of professional software engineering plus platform/DevOps ownership across C#/.NET, TypeScript, CI/CD, deployment controls, and incident workflows, which is beyond Damilola’s current experience as an independent automation builder since late 2023. The fit is still decent for the AI automation and agentic workflow parts, with strong hands-on experience in LLM orchestration, n8n, integrations, human-in-the-loop controls, and business process automation in a fully remote setup.",
     "scraped_at": "2026-12-21T03:07:43.685134+00:00"
+  },
+  {
+    "title": "Agentic AI Software Engineer",
+    "company": "Machine Learning Reply GmbH",
+    "url": "https://www.linkedin.com/jobs/view/4504808725",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 52,
+    "reason": "Biggest gap is that there is no job description, so the seniority, stack, and day-to-day scope are unknown; that triggers the stated cap and makes this a cautious fit. Even so, the title suggests agentic AI engineering, which aligns well with Damilola’s hands-on experience building multi-agent systems, LLM orchestration, RAG pipelines, and automation workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-21T21:18:11.797729+00:00"
   },
   {
     "title": "Machine Learning Engineer",
