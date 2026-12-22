@@ -15,6 +15,22 @@
     "scraped_at": "2026-12-22T06:05:34.739936+00:00"
   },
   {
+    "title": "Innovation Studios - Applied AI Architect - CSS",
+    "company": "Oracle",
+    "url": "https://www.linkedin.com/jobs/view/4503152758",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is the lack of any job description, so the scope, seniority, and daily tools are unknown and this is capped at 60. Fit-wise, Damilola is strong for hands-on AI automation, LLM orchestration, multi-agent systems, and integrations, which aligns well with an applied AI architect role if it is implementation-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T21:12:03.674276+00:00"
+  },
+  {
     "title": "(Senior) Agentic AI Engineer (m/w/d)",
     "company": "Reply",
     "url": "https://www.linkedin.com/jobs/view/4492384947",
@@ -124,6 +140,22 @@
     "score": 56,
     "reason": "Biggest gap: the role has no description, so there is too little evidence that it is a hands-on LLM automation/integration build role rather than a broader senior AI engineering position, which caps confidence. Fit: Damilola matches the practical agentic/LLM orchestration stack very well and has shipped real automation systems, but the 'Senior AI Engineer' title and missing details make seniority and day-to-day scope uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T15:09:08.277733+00:00"
+  },
+  {
+    "title": "(Senior) AI Engineer (w/d/m)",
+    "company": "WE BUILD AI",
+    "url": "https://www.linkedin.com/jobs/view/4503536399",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that there is no job description, so the scope, daily stack, and seniority bar are unknown and the role is capped at 60 by policy. That said, the title suggests a hands-on AI engineering role and Damilola has strong direct fit in LLM agents, orchestration, automations, integrations, and shipped client-facing systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T21:12:03.674276+00:00"
   },
   {
     "title": "Founding AI Engineer - Python, LLM's, Model Fine-Tuning & Evaluation | DeepTech × Enterprise SaaS Start-up | Circa £150k Base, 1-2% equity | London, Hybrid (Flexible)",
