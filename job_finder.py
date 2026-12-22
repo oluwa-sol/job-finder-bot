@@ -80,6 +80,16 @@ SEARCH_KEYWORDS = [
     "Conversational AI Engineer",
     "Prompt Engineer",
     "AI Tooling Engineer",
+    # Ops + finance niche (added 22 Dec 2026, target_roles.md)
+    "RevOps Automation Engineer",
+    "Revenue Operations Engineer",
+    "Business Systems Engineer",
+    "Business Systems Analyst Automation",
+    "Finance Automation Engineer",
+    "Finance Systems Engineer",
+    "Accounting Automation",
+    "Operations Automation Engineer",
+    "Internal Tools Engineer",
 ]
 
 PROFILE_SUMMARY = """
@@ -658,6 +668,13 @@ def fetch_linkedin() -> list[dict]:
         "Automation Engineer",
         "GTM Engineer",
         "Claude Code",
+        # Ops + finance niche (22 Dec 2026)
+        "AI Operations Engineer",
+        "RevOps Automation",
+        "Business Systems Engineer",
+        "Finance Automation",
+        "Operations Automation Engineer",
+        "Internal Tools Engineer",
     ]
     # Nigeria alone returned 1-3 jobs a day. Worldwide and EMEA searches add the
     # global-remote roles; the real-location check later drops country-locked ones.
@@ -1332,6 +1349,7 @@ RELEVANT_TERMS_SUBSTR = [
     "ai engineer", "ai specialist", "ai consultant", "ai developer",
     "ai trainer", "ai evaluator", "ai implementation",
     "gohighlevel", "ghl", "mcp", "voice ai", "ai product",
+    "revops", "revenue operations", "business systems", "finance systems", "internal tools",
 ]
 
 # Job titles that pass the keyword check but are completely off-profile
@@ -1388,7 +1406,7 @@ TITLE_BLOCK = re.compile(
 TITLE_REQUIRE = re.compile(
     r"\b(ai|a\.i\.|artificial intelligence|automation|automations|llm|agent|agents|agentic|workflow|"
     r"integration|integrations|solutions|genai|gen ai|machine learning engineer|n8n|"
-    r"prompt|conversational|chatbot)\b", re.I)
+    r"prompt|conversational|chatbot|revops|revenue operations|business systems|finance systems|internal tools)\b", re.I)
 
 MAX_AGE_DAYS = 7
 FRESHNESS_SOURCES = ("HN-", "Company-")  # sources that list old postings alongside new ones
