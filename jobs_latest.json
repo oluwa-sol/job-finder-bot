@@ -31,6 +31,22 @@
     "scraped_at": "2026-12-22T03:08:25.736620+00:00"
   },
   {
+    "title": "Senior Engineer, Global Technical Support Tools and AI Solutions",
+    "company": "Bentley Systems",
+    "url": "https://www.linkedin.com/jobs/view/4492520084",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role is titled Senior Engineer and likely implies broader enterprise support/tooling ownership than Damilola has demonstrated, and the posting has no description so the exact stack and daily responsibilities are unclear. Fit-wise, he is a strong hands-on builder for AI automations, LLM orchestration, integrations, and workflow systems, so the technical overlap is good but the seniority/role ambiguity keeps this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
+  },
+  {
     "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -110,6 +126,38 @@
     "scraped_at": "2026-12-21T15:09:08.277733+00:00"
   },
   {
+    "title": "Founding AI Engineer - Python, LLM's, Model Fine-Tuning & Evaluation | DeepTech × Enterprise SaaS Start-up | Circa £150k Base, 1-2% equity | London, Hybrid (Flexible)",
+    "company": "Owen Thomas | B Corp™",
+    "url": "https://www.linkedin.com/jobs/view/4505167409",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is that this is a Founding AI Engineer role with model fine-tuning/evaluation expectations, while Damilola’s background is strongest in AI automation, orchestration, and integrations rather than hands-on ML research or training. Fit is still solid for building LLM workflows, agent systems, RAG, and production automations in Python/Node, but the no-description posting limits confidence and the likely seniority stretch keeps it capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
+  },
+  {
+    "title": "Forward Deployed Engineer, Enterprise AI (EMEA)",
+    "company": "Meta",
+    "url": "https://www.linkedin.com/jobs/view/4494841211",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Meta forward-deployed enterprise role with no description, so the seniority and day-to-day scope are unclear and could exceed Damilola’s current independent builder profile. Fit is still solid for hands-on AI automation and integration work—he has direct experience shipping multi-agent LLM systems, orchestration, RAG, validation, and client-facing deployments—but the lack of detail and likely enterprise complexity cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
+  },
+  {
     "title": "Senior AI/ML Engineer (C9B87C1)",
     "company": "Referment",
     "url": "https://www.linkedin.com/jobs/view/4505149896",
@@ -172,22 +220,6 @@
     "score": 55,
     "reason": "Biggest gap: this is a Senior AI Quality Engineer role with no description, so the actual daily work and toolchain are unknown and the title suggests QA/process quality more than the hands-on LLM automation building Damilola has done. Fit: he has strong experience in LLM orchestration, validation, human-in-the-loop checkpoints, and output quality controls, so he could contribute well if the role is focused on AI testing and evaluation, but the seniority and ambiguity cap this at a moderate match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T12:08:53.874910+00:00"
-  },
-  {
-    "title": "AI / KI Solution Engineer (m/w/d)",
-    "company": "CGI",
-    "url": "https://www.linkedin.com/jobs/view/4474530200",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that CGI’s role is unspecified and may rely on enterprise platform work the candidate hasn’t shown, while the posting has no description so the fit is hard to verify. On the positive side, Damilola is a strong hands-on builder for AI automations, agent orchestration, LLM pipelines, and integrations, which aligns well with a solution-engineering role if it is implementation-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-20T12:09:25.939112+00:00"
   },
   {
     "title": "Forward Deployed AI Engineer",
