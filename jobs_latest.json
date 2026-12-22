@@ -15,6 +15,22 @@
     "scraped_at": "2026-12-20T03:10:00.794477+00:00"
   },
   {
+    "title": "(Senior) Agentic AI Engineer (m/w/d)",
+    "company": "Reply",
+    "url": "https://www.linkedin.com/jobs/view/4492384947",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: the posting has no description, so there is no evidence of the exact stack, seniority expectations, or whether it is a true hands-on agent-building role, which caps confidence. Fit-wise, Damilola is well aligned to agentic AI engineering, LLM orchestration, automations, RAG, integrations, and client-facing delivery, so this is a plausible technical match for a build-heavy role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T03:08:25.736620+00:00"
+  },
+  {
     "title": "Data & AI Solutions Architect",
     "company": "Keyrus",
     "url": "https://www.linkedin.com/jobs/view/4480368104",
