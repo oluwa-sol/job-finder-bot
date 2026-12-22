@@ -31,22 +31,6 @@
     "scraped_at": "2026-12-22T03:08:25.736620+00:00"
   },
   {
-    "title": "Data & AI Solutions Architect",
-    "company": "Keyrus",
-    "url": "https://www.linkedin.com/jobs/view/4480368104",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is the role is unspecified, so there is no evidence it is a hands-on LLM/automation building position rather than broader architecture/consulting, which caps confidence and fit. On the plus side, Damilola is a strong match for data/AI automation work with multi-agent orchestration, LLM pipelines, integrations, and stakeholder training, and the sponsored UK location is not a drawback. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-20T09:10:53.202186+00:00"
-  },
-  {
     "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -126,6 +110,22 @@
     "scraped_at": "2026-12-21T15:09:08.277733+00:00"
   },
   {
+    "title": "Senior AI/ML Engineer (C9B87C1)",
+    "company": "Referment",
+    "url": "https://www.linkedin.com/jobs/view/4505149896",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role is titled Senior AI/ML Engineer but there is no description, so the actual scope, seniority, and whether it is hands-on LLM/automation building vs. broader ML work are unknown; per the posting, the score is capped at 60. Fit-wise, Damilola is strong on LLM orchestration, multi-agent systems, RAG, automation, and API/integration work, which aligns well if the job is mainly applied agentic engineering, but the seniority signal is limited and the absence of details prevents a higher score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T10:36:37.690592+00:00"
+  },
+  {
     "title": "Senior Machine Learning Engineer",
     "company": "2K",
     "url": "https://www.linkedin.com/jobs/view/4454089990",
@@ -190,38 +190,6 @@
     "scraped_at": "2026-12-20T12:09:25.939112+00:00"
   },
   {
-    "title": "Senior Machine Learning Engineer",
-    "company": "Picnic Technologies",
-    "url": "https://www.linkedin.com/jobs/view/4284413550",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role with no description, so the actual work may involve model training, ML infrastructure, or deeper ML engineering beyond Damilola’s proven LLM automation and agent orchestration focus. Fit is still decent because he has hands-on experience building AI workflows with OpenAI/Claude, LangChain, RAG, Python/Node.js, APIs, and production automations, but the title and seniority make the match only moderate. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-20T06:08:23.526505+00:00"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Axians NL",
-    "url": "https://www.linkedin.com/jobs/view/4480345878",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that the posting has no description, so the real stack, scope, and seniority are unknown and the score is capped at 60. Fit is still decent because Damilola is a hands-on AI automation builder with LLM orchestration, agents, integrations, and workflow automation that aligns with a practical AI Engineer role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-20T06:08:23.526505+00:00"
-  },
-  {
     "title": "Forward Deployed AI Engineer",
     "company": "Jobgether",
     "url": "https://www.linkedin.com/jobs/view/4503633431",
@@ -251,5 +219,21 @@
     "score": 52,
     "reason": "Biggest gap is that there is no job description, so the seniority, stack, and day-to-day scope are unknown; that triggers the stated cap and makes this a cautious fit. Even so, the title suggests agentic AI engineering, which aligns well with Damilola’s hands-on experience building multi-agent systems, LLM orchestration, RAG pipelines, and automation workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T21:18:11.797729+00:00"
+  },
+  {
+    "title": "AI IP Engineer",
+    "company": "Version 1",
+    "url": "https://www.linkedin.com/jobs/view/4494574537",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 45,
+    "reason": "Biggest gap is that the role is essentially opaque ('No description available'), so the true hands-on scope, seniority, and tech stack are unknown; that uncertainty caps confidence and makes fit hard to validate. On the positive side, Damilola has strong experience building AI automations, LLM orchestration, multi-agent workflows, and API-driven integrations, which would translate well if the role is about practical AI engineering rather than enterprise platform work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T10:36:37.690592+00:00"
   }
 ]
