@@ -31,6 +31,22 @@
     "scraped_at": "2026-12-20T09:10:53.202186+00:00"
   },
   {
+    "title": "AI & Software Delivery Automation Engineer",
+    "company": "SMBC Group",
+    "url": "https://www.linkedin.com/jobs/view/4480958269",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so the actual daily tools, scope, and seniority are unknown, which caps confidence and prevents an 80+ score. Fit-wise, Damilola is a strong hands-on automation builder with LLM orchestration, integrations, and workflow delivery experience that aligns well with an AI/software delivery automation role, and sponsorship removes the location barrier. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-22T00:12:26.258076+00:00"
+  },
+  {
     "title": "Applied AI Engineer",
     "company": "Jobgether",
     "url": "https://www.linkedin.com/jobs/view/4502972965",
@@ -61,22 +77,6 @@
     "score": 58,
     "reason": "Biggest gap is that this role is titled AI Training and has no description, so it may lean toward model training/data-labeling work rather than the hands-on LLM automation/integration building Damilola does best. Fit is still decent because they have strong LLM orchestration, agent design, evaluation, and output validation experience, but the vague scope and possible training emphasis cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T12:08:53.874910+00:00"
-  },
-  {
-    "title": "AI Engineer (m/w/x)",
-    "company": "ZEISS Group",
-    "url": "https://www.linkedin.com/jobs/view/4502574581",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM automation/building role; by rule this caps the score at 60 and limits confidence. Fit-wise, Damilola is a strong builder of AI automations, agent orchestration, and integrations, so if ZEISS needs applied AI engineering with LLM workflows he could contribute quickly. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-19T21:35:03.726833+00:00"
   },
   {
     "title": "Senior AI Engineer",
