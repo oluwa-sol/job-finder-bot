@@ -1,5 +1,20 @@
 [
   {
+    "title": "Junior Agentic AI Engineer",
+    "company": "Smarterise",
+    "url": "https://www.linkedin.com/jobs/view/4505917805",
+    "description": "We’re Hiring: Junior Agentic AI Engineer Location: Lekki, Lagos, NigeriaWork Mode: HybridEmployment Type: Full-timeExperience Level: Entry-level (0–2 years)We are looking for an ideal candidate who is passionate about Artificial Intelligence and interested in developing practical solutions to real-world business challenges. We need someone proactive, innovative, detail-oriented and comfortable working under the guidance of a Senior AI Engineer while contributing to the development of AI-driven solutions.Key ResponsibilitiesAssist the Senior AI Engineer in designing, developing and implementing AI-powered solutions and intelligent agents.Support the development and maintenance of AI assistants that help employees perform their daily tasks more efficiently.Identify opportunities to integrate AI and automation into existing business processes.Assist in testing, deploying and monitoring AI agents and automated workflows.Support the integration of AI solutions with existing company applications and systems.Troubleshoot technical issues and contribute to improving the performance of AI solutions.Collaborate with different departments to understand their operational needs and identify opportunities for AI implementation.Research emerging AI technologies, tools and frameworks to improve the organisation's operations.Maintain technical documentation relating to AI systems, workflows and development processes.Qualifications and ExperienceBachelor's degree in Computer Science, Software Engineering, Artificial Intelligence, Information Technology or a related field.0–2 years of relevant experience in AI development, software engineering or automation.Relevant personal projects, internships or practical experience in AI development will be an added advantage.Basic to intermediate knowledge of Python programming.Understanding of Artificial Intelligence, Machine Learning and Large Language Models (LLMs).Basic understanding of Agentic AI and intelligent AI agents.Knowledge of APIs and software integration.Familiarity with prompt engineering and Generative AI tools.Understanding workflow automation and process optimisation.Basic knowledge of Git and GitHub.Strong analytical, critical-thinking and problem-solving skills.Good communication and teamwork abilities.Willingness to learn, adapt and work collaboratively.Additional SkillsFamiliarity with AI frameworks such as LangChain, LangGraph or CrewAI.Exposure to OpenAI API, Anthropic Claude API or other LLM platforms.Experience developing AI assistants, chatbots or automated workflows.Basic knowledge of databases and cloud technologies.Practical experience through internships, personal projects or relevant certifications.📩 HOW TO APPLY Interested candidates should send their CVs to reach@smarterise.com Show more Show less",
+    "location": "Lekki, Lagos State, Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Lekki, Lagos State, Nigeria",
+    "score": 84,
+    "reason": "Biggest gap is the hybrid Lekki, Lagos requirement, since the candidate is UTC+1 remote-first and the role is entry-level but local on-site presence may matter. Otherwise the fit is very strong: this is a hands-on building role centered on AI assistants, agentic workflows, APIs, LangChain/OpenAI/Claude, automation, testing, deployment, and documentation—all directly aligned with Damilola’s shipped multi-agent and workflow automation work.",
+    "scraped_at": "2026-12-23T12:09:57.602929+00:00"
+  },
+  {
     "title": "Finance AI & Automation Analyst",
     "company": "Experiencegift",
     "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
@@ -94,6 +109,22 @@
     "scraped_at": "2026-12-22T03:08:25.736620+00:00"
   },
   {
+    "title": "Senior QA / Test Automation Engineer (m/f/d)",
+    "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
+    "url": "https://www.linkedin.com/jobs/view/4502159005",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior QA / Test Automation role, and Damilola’s background is in AI automation and LLM orchestration rather than hands-on QA frameworks, test design, or enterprise test automation stacks. Fit is limited by the missing job description and likely seniority expectations, but his workflow automation, validation, and output-checking experience could translate partially to testing and quality assurance tasks. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-23T12:09:57.602929+00:00"
+  },
+  {
     "title": "Senior Engineer, Global Technical Support Tools and AI Solutions",
     "company": "Bentley Systems",
     "url": "https://www.linkedin.com/jobs/view/4492520084",
@@ -155,22 +186,6 @@
     "score": 58,
     "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown, which caps confidence and limits the fit to a cautious estimate. That said, Damilola is a strong hands-on AI automation builder with exactly the kind of LLM orchestration, agentic workflows, and integrations this role likely needs, but the lack of detail keeps the score under the no-description cap. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T18:12:53.509231+00:00"
-  },
-  {
-    "title": "Software Engineer (AI Training)",
-    "company": "Alignerr",
-    "url": "https://www.linkedin.com/jobs/view/4504546783",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that this role is titled AI Training and has no description, so it may lean toward model training/data-labeling work rather than the hands-on LLM automation/integration building Damilola does best. Fit is still decent because they have strong LLM orchestration, agent design, evaluation, and output validation experience, but the vague scope and possible training emphasis cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -283,38 +298,6 @@
     "score": 55,
     "reason": "Biggest gap: this is a Senior Machine Learning Engineer role with no description, so the actual work could involve deeper ML model training, experimentation, or engineering scope beyond Damilola’s current LLM automation and orchestration profile. Fit-wise, he has strong hands-on building experience with LLM systems, agents, RAG, APIs, and automation, but the seniority and ambiguous ML depth cap the match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-21T18:12:53.509231+00:00"
-  },
-  {
-    "title": "Senior AI Engineer – Build & Deploy AI Systems in Production - €100,000",
-    "company": "Findr",
-    "url": "https://www.linkedin.com/jobs/view/4504574595",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the posting has no description, so the true scope is unclear and I can’t confirm it’s a hands-on LLM/automation build role; that also triggers the cap at 60. Fit-wise, Damilola is well aligned with production AI systems, multi-agent orchestration, RAG, integrations, and deployment work, but the seniority level is only partially evidenced for a €100k senior role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
-  },
-  {
-    "title": "Senior AI Quality Engineer - UAE",
-    "company": "ImpactQA",
-    "url": "https://www.linkedin.com/jobs/view/4504573382",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Senior AI Quality Engineer role with no description, so the actual daily work and toolchain are unknown and the title suggests QA/process quality more than the hands-on LLM automation building Damilola has done. Fit: he has strong experience in LLM orchestration, validation, human-in-the-loop checkpoints, and output quality controls, so he could contribute well if the role is focused on AI testing and evaluation, but the seniority and ambiguity cap this at a moderate match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T12:08:53.874910+00:00"
   },
   {
     "title": "Agentic AI Software Engineer",
