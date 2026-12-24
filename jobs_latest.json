@@ -78,6 +78,22 @@
     "scraped_at": "2026-12-22T21:12:03.674276+00:00"
   },
   {
+    "title": "Senior AI Engineer",
+    "company": "Lawrence Harvey",
+    "url": "https://www.linkedin.com/jobs/view/4479128675",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this role has no description, so seniority, scope, and daily build expectations are unclear, which caps confidence and score. Fit-wise, Damilola is strong for hands-on AI automation, LLM orchestration, agentic workflows, and integrations, but without evidence this is specifically an LLM/build role rather than broader senior engineering, I’d keep it in the mid range. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T10:43:42.704544+00:00"
+  },
+  {
     "title": "Senior QA / Test Automation Engineer (m/f/d)",
     "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
     "url": "https://www.linkedin.com/jobs/view/4502159005",
@@ -208,22 +224,6 @@
     "scraped_at": "2026-12-22T18:10:01.669141+00:00"
   },
   {
-    "title": "Senior AI/ML Engineer (C9B87C1)",
-    "company": "Referment",
-    "url": "https://www.linkedin.com/jobs/view/4505149896",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role is titled Senior AI/ML Engineer but there is no description, so the actual scope, seniority, and whether it is hands-on LLM/automation building vs. broader ML work are unknown; per the posting, the score is capped at 60. Fit-wise, Damilola is strong on LLM orchestration, multi-agent systems, RAG, automation, and API/integration work, which aligns well if the job is mainly applied agentic engineering, but the seniority signal is limited and the absence of details prevents a higher score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T10:36:37.690592+00:00"
-  },
-  {
     "title": "Percheron LLC: Mineral Title Agent",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -237,22 +237,6 @@
     "score": 52,
     "reason": "Biggest gap: this role is mineral title research in oil & gas, requiring deep domain knowledge of mineral/surface title, chain of title, plats, deed plots, probate/district clerk records, and CityVerse workflows that are not reflected in Damilola’s background. Fit-wise, it is remote and detail-heavy, but his experience is centered on LLM automation and workflow systems rather than legal/title research, so this is a weak role match.",
     "scraped_at": "2026-12-23T15:08:17.117460+00:00"
-  },
-  {
-    "title": "AI IP Engineer",
-    "company": "Version 1",
-    "url": "https://www.linkedin.com/jobs/view/4494574537",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 45,
-    "reason": "Biggest gap is that the role is essentially opaque ('No description available'), so the true hands-on scope, seniority, and tech stack are unknown; that uncertainty caps confidence and makes fit hard to validate. On the positive side, Damilola has strong experience building AI automations, LLM orchestration, multi-agent workflows, and API-driven integrations, which would translate well if the role is about practical AI engineering rather than enterprise platform work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T10:36:37.690592+00:00"
   },
   {
     "title": "Percheron LLC: Mineral Title Agent (WV)",
