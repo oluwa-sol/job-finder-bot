@@ -44,21 +44,6 @@
     "scraped_at": "2026-12-23T03:09:36.125687+00:00"
   },
   {
-    "title": "Deployment Strategist, Enterprise AI – Remote (Worldwide)",
-    "company": "RemoteJobsOne",
-    "url": "https://www.linkedin.com/jobs/view/4504411515",
-    "description": "IMPORTANT: after you apply, please check your email. We send you a link to complete your application — it is not considered until that last step is done. If you do not see it, check your spam folder.This is a fully remote position, open to candidates based in 55 countries, including Nigeria, United States, United Kingdom, Canada, Germany, India, France, Netherlands.Pay: $240,000–$360,000/yrJob Title: Deployment Strategist, Enterprise AIJob Type: Full-timeLocation: RemoteThe RoleWe’re looking for a Deployment Strategist to join Cortex, our lab for real-world enterprise data and evaluations for improving and optimizing AI agents.You will operate at the intersection of commercial strategy, technical execution, and customer delivery, partnering with Fortune 1000 enterprises to translate complex AI workflows into actionable evaluation and optimization initiatives.You will own the end-to-end customer execution lifecycle, from initial scoping and calibration through 4–6-week diagnostic and build pilots, executive readouts, and long-term account expansion.What You’ll Be DoingPartner with Commercial and Forward Deployed Engineering teams to translate enterprise customer needs into clearly defined AI workflows, evaluation objectives, and Statements of Work (SOWs).Scope diagnostic pilots, defining failure scenarios, verification mechanisms, deliverables, and success criteria.Identify gaps in enterprise workflow context across internal systems, communications, and documentation, developing alternative execution strategies using synthetic data when necessary.Lead customer kickoffs and calibration sessions, aligning Product, Engineering, and business stakeholders on evaluation rubrics, pass/fail criteria, and expected outcomes.Own customer relationships throughout delivery, driving weekly execution cadences, resolving dependencies, managing scope, and ensuring alignment across technical and operational teams.Analyze agent traces, verifier scores, and failure diagnostics to translate technical findings into actionable recommendations and measurable business value.Lead executive readouts alongside technical stakeholders, communicating diagnostic findings, business impact, and opportunities for AI agent optimization.Identify and scope account expansion opportunities across evaluation harnesses, expert-generated data, and post-training initiatives.Manage 3–5 concurrent enterprise engagements while maintaining delivery quality, execution velocity, and customer satisfaction.What We’re Looking ForExperience in Deployment Strategy, Forward Deployed Product Management, Technical Product Management, Strategy Consulting, or a similar customer-facing technical role.Proven track record of delivering complex enterprise AI, data, or technology initiatives from initial discovery through execution.Strong technical understanding of AI agents, LLM-powered workflows, evaluation methodologies, and failure analysis.Ability to interpret agent traces, evaluation rubrics, verification results, and technical diagnostics.Strong commercial acumen with the ability to translate ambiguous business problems into structured, technically actionable engagements.Exceptional stakeholder management and executive communication skills, with experience engaging both technical and non-technical audiences.Strong ownership, structured problem-solving, and the ability to manage multiple complex engagements in a fast-paced, ambiguous environment.Preferred QualificationsExperience at a leading strategy consulting firm (McKinsey, BCG, or Bain), or a forward-deployed enterprise AI organization.Experience working directly with Fortune 1000 customers.Experience with AI agent evaluations, evaluation harnesses, human-generated data, synthetic data, or post-training workflows.Experience scoping enterprise pilots, developing SOWs, and driving customer expansion through technical delivery.Background in Computer Science, Engineering, Data Science, or a related technical discipline.Compensation & Benefits NoticeThe national pay range for this full-time position is base salary of $150,000 –$220,000. All employees are eligible for equity compensation, and employees may also receive performance-based bonuses, dependent on role and subject to company policies. The company provides a comprehensive benefits package, including up to 100% reimbursement for health-insurance premiums, paid time off, a 401(K) plan with a company match, and additional benefits designed to support a high-performing, remote-first workforce.the company is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance and/or a reasonable accommodation during the application process, reach out to us by replying to our email.Our hiring process utilizes artificial intelligence tools to assist in candidate screening and assessment. Our AI tools are designed to complement, not replace, human decision-making.How To ApplyApply here with your profile. We will then email you a link to complete your application on the hiring platform — your application is only considered once that final step is done. Show more Show less",
-    "location": "Lagos, Lagos State, Nigeria",
-    "posted": "",
-    "source": "LinkedIn",
-    "_linkedin_work_type": "UNKNOWN",
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: Lagos, Lagos State, Nigeria",
-    "score": 74,
-    "reason": "Biggest gap: this is a customer-facing deployment/strategy role with enterprise scoping, executive readouts, and account expansion, so it is less hands-on building than Damilola’s current automation-engineering work. Fit is still strong because the role centers on LLM agents, evaluation, failure analysis, workflow design, and client delivery—areas directly aligned with his multi-agent systems, RAG, orchestration, validation, and stakeholder coaching experience.",
-    "scraped_at": "2026-12-22T06:05:34.739936+00:00"
-  },
-  {
     "title": "Merchant Support Agent - UKIE",
     "company": "Deliveroo",
     "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8506783",
@@ -93,22 +78,6 @@
     "scraped_at": "2026-12-22T21:12:03.674276+00:00"
   },
   {
-    "title": "(Senior) Agentic AI Engineer (m/w/d)",
-    "company": "Reply",
-    "url": "https://www.linkedin.com/jobs/view/4492384947",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap: the posting has no description, so there is no evidence of the exact stack, seniority expectations, or whether it is a true hands-on agent-building role, which caps confidence. Fit-wise, Damilola is well aligned to agentic AI engineering, LLM orchestration, automations, RAG, integrations, and client-facing delivery, so this is a plausible technical match for a build-heavy role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T03:08:25.736620+00:00"
-  },
-  {
     "title": "Senior QA / Test Automation Engineer (m/f/d)",
     "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
     "url": "https://www.linkedin.com/jobs/view/4502159005",
@@ -141,51 +110,20 @@
     "scraped_at": "2026-12-22T18:10:01.669141+00:00"
   },
   {
-    "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
-    "company": "",
-    "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "description": "Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. The role You will maintain and extend Rastro: fixing bugs, building new features, and keeping our marketplace and carrier connections working. You work directly with our lead developer and the owner. You will mostly work on your own, so you need to be able to take a task, ask the right questions and finish it without being chased. We work with AI every day, and so should you. We want someone who uses tools like Claude Code to read unfamiliar code fast, write tests and ship clean changes, and who checks the AI's work instead of trusting it. What you'll work on Plain PHP (no framework) with mysqli, on Linux and Apache MariaDB, about 500 tables, with real business data in them JSON and REST integrations: Shopify, Amazon, eBay (including the move to eBay's new Listing API), FedEx and UPS JavaScript, HTML and CSS on the front end Cron jobs, scripts and database migrations GitHub for code, Taiga for tasks You have Five or more years of professional PHP and SQL Experience working in a large codebase someone else wrote, and you like learning it Hands-on use of AI coding tools on real projects, with examples you can talk about Good habits around security, backups and testing before anything goes live Clear written English Hours and time zone We want coverage close to around the clock, so European hours are welcome, as are the Americas. You set fixed working hours, keep to them, and reply to messages within 2 hours while you're working. How we work About 20 hours a week, paid hourly, as an independent contractor Every task gets a ticket stating what it must do, how we'll know it works, and the expected hours Work is tracked in GitHub, Taiga and Rastro, and we review it daily Short written updates each day and a Friday summary How we hire A short screen, then an interview about code you're allowed to share. Then a paid test task of up to 8 hours on a real problem, followed by two references we speak with directly. The first 90 days are a trial. To apply Email mike@networktigers.com and include: a link to code you're allowed to share one example from the last few months where an AI tool helped you on code you didn't write, and what you had to fix after it your hourly rate in US dollars your time zone and the hours you'd work Applications without these four things won't be read. To apply: https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-    "location": "Remote",
-    "posted": "Tue, 22 Dec 2026 04:09:26 +0000",
-    "source": "WeWorkRemotely",
-    "age_days": 0.1,
-    "remote_verdict": "unverified",
-    "remote_note": "remote work confirmed, hiring geography not stated",
-    "score": 58,
-    "reason": "Biggest gap: this is a senior PHP role centered on maintaining a large legacy plain-PHP/mysqli codebase with marketplace, shipping, and accounting integrations, and Damilola’s background is primarily AI automation/orchestration rather than hands-on PHP maintenance at this depth. Fit is partial: he does have strong integration, API, testing/validation, and remote independent-work experience with AI tools, so he could contribute to automation and API work, but the PHP/SQL legacy codebase requirement and seniority expectations make this a weaker match.",
-    "scraped_at": "2026-12-22T06:05:34.739936+00:00"
-  },
-  {
-    "title": "AI & Software Delivery Automation Engineer",
-    "company": "SMBC Group",
-    "url": "https://www.linkedin.com/jobs/view/4480958269",
+    "title": "Senior Automation Engineer",
+    "company": "Digital Waffle",
+    "url": "https://www.linkedin.com/jobs/view/4504681776",
     "description": "",
-    "location": "Ireland",
+    "location": "United Kingdom",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the role has no description, so the actual daily tools, scope, and seniority are unknown, which caps confidence and prevents an 80+ score. Fit-wise, Damilola is a strong hands-on automation builder with LLM orchestration, integrations, and workflow delivery experience that aligns well with an AI/software delivery automation role, and sponsorship removes the location barrier. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T00:12:26.258076+00:00"
-  },
-  {
-    "title": "Applied AI Engineer",
-    "company": "Jobgether",
-    "url": "https://www.linkedin.com/jobs/view/4502972965",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the posting has no description, so the actual scope, stack, and seniority are unknown, which caps confidence and limits the fit to a cautious estimate. That said, Damilola is a strong hands-on AI automation builder with exactly the kind of LLM orchestration, agentic workflows, and integrations this role likely needs, but the lack of detail keeps the score under the no-description cap. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T18:12:53.509231+00:00"
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the missing job description, so the real stack, scope, and seniority are unknown and this caps confidence and fit. Still, the title suggests a hands-on automation build role, which aligns well with Damilola’s LLM orchestration, n8n, APIs, integrations, and client-shipped automation systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T09:11:53.271019+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -286,22 +224,6 @@
     "scraped_at": "2026-12-22T10:36:37.690592+00:00"
   },
   {
-    "title": "Senior Machine Learning Engineer",
-    "company": "2K",
-    "url": "https://www.linkedin.com/jobs/view/4454089990",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role with no description, so the actual work could involve deeper ML model training, experimentation, or engineering scope beyond Damilola’s current LLM automation and orchestration profile. Fit-wise, he has strong hands-on building experience with LLM systems, agents, RAG, APIs, and automation, but the seniority and ambiguous ML depth cap the match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T18:12:53.509231+00:00"
-  },
-  {
     "title": "Percheron LLC: Mineral Title Agent",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -315,22 +237,6 @@
     "score": 52,
     "reason": "Biggest gap: this role is mineral title research in oil & gas, requiring deep domain knowledge of mineral/surface title, chain of title, plats, deed plots, probate/district clerk records, and CityVerse workflows that are not reflected in Damilola’s background. Fit-wise, it is remote and detail-heavy, but his experience is centered on LLM automation and workflow systems rather than legal/title research, so this is a weak role match.",
     "scraped_at": "2026-12-23T15:08:17.117460+00:00"
-  },
-  {
-    "title": "Agentic AI Software Engineer",
-    "company": "Machine Learning Reply GmbH",
-    "url": "https://www.linkedin.com/jobs/view/4504808725",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 52,
-    "reason": "Biggest gap is that there is no job description, so the seniority, stack, and day-to-day scope are unknown; that triggers the stated cap and makes this a cautious fit. Even so, the title suggests agentic AI engineering, which aligns well with Damilola’s hands-on experience building multi-agent systems, LLM orchestration, RAG pipelines, and automation workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-21T21:18:11.797729+00:00"
   },
   {
     "title": "AI IP Engineer",
