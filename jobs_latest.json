@@ -126,6 +126,22 @@
     "scraped_at": "2026-12-22T18:10:01.669141+00:00"
   },
   {
+    "title": "AI Engineer (f/m/d)",
+    "company": "Sonar",
+    "url": "https://www.linkedin.com/jobs/view/4505936627",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role is too underspecified, so we can’t confirm it is a hands-on LLM/automation builder role, and the posting also has no description available, which caps the score. Fit: if Sonar’s AI Engineer work is mainly shipping LLM workflows, agentic systems, or integrations, Damilola’s n8n/Claude/OpenAI/LangChain/RAG and automation background is highly relevant. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T12:09:09.199572+00:00"
+  },
+  {
     "title": "Senior Automation Engineer",
     "company": "Digital Waffle",
     "url": "https://www.linkedin.com/jobs/view/4504681776",
@@ -224,6 +240,22 @@
     "scraped_at": "2026-12-22T18:10:01.669141+00:00"
   },
   {
+    "title": "Arada | Senior AI Engineer, Dubai",
+    "company": "Arada",
+    "url": "https://www.linkedin.com/jobs/view/4505957989",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 52,
+    "reason": "Biggest gap: this is a Senior AI Engineer role with no description available, so the actual scope, seniority expectations, and whether it is hands-on LLM automation vs broader AI engineering are unknown, which caps confidence. Fit-wise, Damilola is very strong on practical agentic systems, LLM orchestration, integrations, and shipped automations, so if the role is mainly building applied AI workflows he could contribute well, but the lack of detail keeps this below a high-match score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T12:09:09.199572+00:00"
+  },
+  {
     "title": "Percheron LLC: Mineral Title Agent",
     "company": "",
     "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -237,6 +269,36 @@
     "score": 52,
     "reason": "Biggest gap: this role is mineral title research in oil & gas, requiring deep domain knowledge of mineral/surface title, chain of title, plats, deed plots, probate/district clerk records, and CityVerse workflows that are not reflected in Damilola’s background. Fit-wise, it is remote and detail-heavy, but his experience is centered on LLM automation and workflow systems rather than legal/title research, so this is a weak role match.",
     "scraped_at": "2026-12-23T15:08:17.117460+00:00"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Netrolynx AI",
+    "url": "https://www.linkedin.com/jobs/view/4503897090",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 42,
+    "reason": "Biggest gap is that there is no job description, so the actual stack, scope, and seniority are unknown; per the cap, this cannot score above 60. On what is visible, Damilola is a good technical fit for hands-on AI automation and LLM integration work, but the role cannot be validated beyond that. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T12:09:09.199572+00:00"
+  },
+  {
+    "title": "AI Deployment Strategist, Science - EMEA",
+    "company": "Mistral.ai",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165",
+    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role As an AI Deployment Strategist with Science Focus , you will drive the adoption and deployment of Mistral's AI solutions for science-heavy projects , working closely with customers from strategic vision to production implementation in domains like computer vision, robotics, and embodied AI . This role sits at the intersection of deep technical expertise , business strategy, and hands-on deployment, ensuring our customers achieve transformative outcomes in specialized AI applications . You will partner with senior executives to design AI roadmaps for science-driven use cases , collaborate with the Applied AI and Research teams to deliver solutions in production, and ensure seamless transitions from presales to postsales. Your work will directly contribute to expanding Mistral's capabilities in cutting-edge AI domains . This role is ideal for those who thrive in a fast-paced environment, enjoy solving complex technical challenges in specialized domains, and are passionate about turning AI science into real-world impact. What You Will Do Strategic Discovery &amp; Vision Setting Lead executive-level workshops to identify science-specific business challenges and opportunities where Mistral's AI can drive step-change improvements in vision, robotics, embodied AI, and other specialized domains . Co-create AI adoption roadmaps with customers, articulating the \"art of the possible\" in science applications and a clear path to value. Collaborate with Account Executives to develop business cases for technically complex, science-driven solutions , quantify ROI, and align with customer objectives. AI Solution Design &amp; Deployment (Science Focus) Architect end-to-end AI solutions for specialized domains, integrating Mistral's models and platform into science-specific workflows and technical infrastructure. Partner with the Applied AI and Research teams to design, prototype, and deploy science-focused AI solutions in production, ensuring scalability and impact. Own the execution of science-heavy pilot projects and proofs-of-value, demonstrating the potential of our technology in specialized domains and paving the way for full-scale deployment. Value Realization &amp; Customer Success Serve as a trusted advisor to customers on science-driven AI strategies , ensuring they maximize the value of their investment in Mistral's specialized capabilities. Monitor key performance indicators (KPIs) tied to technical and business outcomes in science domains, and communicate progress to executive sponsors. Proactively identify expansion opportunities within accounts for science applications , building on initial successes to drive long-term partnerships. Cross-Functional Collaboration Act as the bridge between customers and Mistral's Research and Applied AI teams , synthesizing feedback to influence science-focused product and research roadmaps . Develop reusable assets, best practices, and playbooks for science domain deployments to scale go-to-market efforts. Travel (~30-60%) to foster deep client relationships and support on-site deployment of specialized solutions . What We're Looking For 2+ years in a client-facing technical role (e.g., data science consulting, research engineering, or technical sales) with strong background in AI science domains (computer vision, robotics, embodied AI, etc.) You hold a degree in a scientific field (e.g., Computer Science, Robotics, Physics, Mathematics) - PhD is a plus Deep technical knowledge of AI/ML/Data Science with specialization in science domains , and the credibility to advise highly technical audiences Hands-on experience building and deploying science-focused AI applications (Python, C++, or similar) to demonstrate value in specialized domains Strong business acumen and problem-solving skills, with the ability to translate complex technical concepts into business value Executive presence and communication skills to influence senior stakeholders (VP, C-level) on technically advanced solutions Hands-on experience building and deploying AI applications (Python) in science domains Resilient, results-driven, and comfortable leading through influence in a highly technical, collaborative environment Experience with research-to-production transitions and working with research teams is a plus Why This Role Matters You will play a pivotal role in shaping how enterprises adopt and deploy AI, ensuring Mistral’s solutions deliver measurable impact. By partnering with the Applied AI team, you’ll help turn strategic visions into production-ready solutions, making Mistral an indispensable partner for our customers. Hiring Process • Talent Acquisition screening call • 30min Hiring Manager Interview • 45min Business Acumen Interview • 60min Technical Deep Dive on LLMs • Panel (Home Prep &amp; Restitution) • 30min Value Talk • Reference check What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find Jobs in France on Arbeitnow",
+    "location": "Paris",
+    "posted": 1798105215,
+    "source": "Arbeitnow",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Paris)",
+    "score": 24,
+    "reason": "Biggest gap: this role is science-focused and centered on computer vision, robotics, embodied AI, and deep production deployment with Applied AI/Research teams, which is far outside Damilola’s current LLM automation and workflow integration background. He does fit the hands-on delivery, stakeholder coaching, and AI systems orchestration aspects, but the domain/seniority mismatch is too large for a high score.",
+    "scraped_at": "2026-12-24T12:09:09.199572+00:00"
   },
   {
     "title": "Percheron LLC: Mineral Title Agent (WV)",
