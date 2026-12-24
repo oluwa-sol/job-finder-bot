@@ -29,6 +29,20 @@
     "scraped_at": "2026-12-23T06:11:25.876773+00:00"
   },
   {
+    "title": "Applied AI Engineer",
+    "company": "Resonance",
+    "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+    "description": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital. Our mission is to close the AI diffusion gap and rebuild businesses for the AI era. We're looking to hire Europe’s elite AI talent, and we're building our Berlin hub to serve clients across Germany, Austria and Switzerland. Why now We believe the economic diffusion of AI is the major challenge of the next decade. Foundation models are advancing far faster than organisations can absorb them; the bottleneck is embedding AI deeply into the core processes of a company to drive an inflection in pace and create organisational advantage. Europe is falling behind on AI, and we exist to help its businesses build real, defensible advantage from it rather than simply adopting it. The role As an Applied AI Engineer in Berlin, you’ll build the production AI systems behind Resonance’s client engagements across DACH, driving a dramatic acceleration in productivity or a step change in growth for our key clients. You will work at the AI frontier alongside Senior AI Engineers, owning features, integrations and evals end to end. You’ll build and ship agentic systems, from agents and MCP servers into client systems to retrieval and the product around them, working across the stack from data pipelines and the AI layer to the client’s core systems and the interfaces people use. You’ll build evals and observability from day one, take features from first prototype to production, and deploy and extend what we build inside client environments, shipping at pace with the latest AI coding tools. You’ll grow with the firm by contributing to Resonance’s own AI products and shared platform, turning what you learn on each build into reusable components, and taking on more ownership as you grow. What we’re looking for: You have extreme agency and a bias for action, thrive on ambiguity, and are AI-obsessed, getting hands-on with new models and tools the day they hit the market. You typically have up to four years building software at a startup, a scale-up, a fast-moving product team or your own company. You write production Python or TypeScript, have shipped software with an LLM at its core, at work or on your own projects, and have iterated on prompts, agent loops and evals. You’re at home with messy real-world data, APIs and SQL, you ship fast without cutting corners, and you enjoy solving problems with technical and non-technical people. You have consistently been among the top performers in high-performing environments, at university or at work. Forward deployed experience, AI side projects or a company you founded are a plus, and so is German for client work in DACH. What we offer: Competitive total compensation plus equity. Most engineers get one shot at a startup. Here you build many products, not one: our own AI products and platform, and several production AI systems a year across industries. You’ll learn fast alongside people who have embedded AI into 50+ businesses, with scope that grows as fast as your impact. Europe is falling behind on AI, and every build moves another European business to the right side of the productivity chasm. As one of our first engineers in Berlin, you’ll shape how we build, operate and grow. Logistics: Berlin, 3+ days a week in the office or at client sites, mostly in DACH and Europe. English is our working language; German is a plus. We can sponsor visas for eligible candidates, and start dates are flexible. Apply Send your CV, your GitHub profile and a short note on the AI system you're proudest of shipping and the impact it delivered. We hire people from every background and judge them on what they've built. If you don't tick every box, apply anyway. Resonance is an equal opportunity employer. We welcome applications regardless of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex or sexual orientation. If you need adjustments at any stage, tell us and we'll make them. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "location": "Berlin",
+    "posted": 1798126814,
+    "source": "Arbeitnow",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Berlin)",
+    "score": 78,
+    "reason": "Biggest gap: this role expects production Python/TypeScript engineering with client-side ownership across the stack, while Damilola’s profile is strongest in no-code/low-code automation and LLM orchestration rather than deeper software engineering at scale. Fit is still solid because the job is explicitly about shipping agentic LLM systems, evals, APIs, SQL, integrations and fast-moving client implementations—the core of Damilola’s recent work, with relevant multi-agent, RAG, orchestration and production automation experience.",
+    "scraped_at": "2026-12-24T18:10:39.433657+00:00"
+  },
+  {
     "title": "Workflow Implementation Engineer",
     "company": "Hire Hangar",
     "url": "https://himalayas.app/companies/hire-hangar/jobs/workflow-implementation-engineer-169210817",
@@ -78,6 +92,22 @@
     "scraped_at": "2026-12-22T21:12:03.674276+00:00"
   },
   {
+    "title": "Senior Machine Learning Engineer (Voice & Video AI)",
+    "company": "Telnyx",
+    "url": "https://www.linkedin.com/jobs/view/4482435572",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior ML Engineer role in Voice & Video AI with no description, so the likely scope may include deeper ML/modeling, audio/video domain work, and a seniority level beyond Damilola’s current independent automation profile. Fit-wise, he is strong on LLM orchestration, agentic workflows, integrations, and voice-adjacent tooling like ElevenLabs/Vapi, so he could contribute to applied automation and AI workflow pieces if the role is mainly hands-on building. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T18:10:39.433657+00:00"
+  },
+  {
     "title": "Senior AI Engineer",
     "company": "Lawrence Harvey",
     "url": "https://www.linkedin.com/jobs/view/4479128675",
@@ -110,9 +140,9 @@
     "scraped_at": "2026-12-23T12:09:57.602929+00:00"
   },
   {
-    "title": "Senior Engineer, Global Technical Support Tools and AI Solutions",
-    "company": "Bentley Systems",
-    "url": "https://www.linkedin.com/jobs/view/4492520084",
+    "title": "Senior Machine Learning Engineer, Ranking - Quora (Remote)",
+    "company": "Quora",
+    "url": "https://www.linkedin.com/jobs/view/4477615527",
     "description": "",
     "location": "Ireland",
     "posted": "",
@@ -121,9 +151,23 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the role is titled Senior Engineer and likely implies broader enterprise support/tooling ownership than Damilola has demonstrated, and the posting has no description so the exact stack and daily responsibilities are unclear. Fit-wise, he is a strong hands-on builder for AI automations, LLM orchestration, integrations, and workflow systems, so the technical overlap is good but the seniority/role ambiguity keeps this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
+    "score": 57,
+    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role focused on ranking, which likely needs traditional ML/ranking systems, feature engineering, experimentation, and production ML depth that Damilola has not clearly demonstrated. Fit: he is strong in LLM orchestration, automation, and agentic workflows, so he could transfer well to applied AI infrastructure, but the 'No description available' cap and seniority mismatch keep the score moderate. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-24T18:10:39.433657+00:00"
+  },
+  {
+    "title": "Senior Applied AI Engineer",
+    "company": "Resonance",
+    "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
+    "description": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital. Our mission is to close the AI diffusion gap and rebuild businesses for the AI era. We're looking to hire Europe’s elite AI talent, and we're building our Berlin hub to serve clients across Germany, Austria and Switzerland. Why now We believe the economic diffusion of AI is the major challenge of the next decade. Foundation models are advancing far faster than organisations can absorb them; the bottleneck is embedding AI deeply into the core processes of a company to drive an inflection in pace and create organisational advantage. Europe is falling behind on AI, and we exist to help its businesses build real, defensible advantage from it rather than simply adopting it. The role As a Senior Applied AI Engineer in Berlin, you’ll lead Resonance’s most ambitious client engagements across DACH. You will design and build production AI systems to drive a dramatic acceleration in productivity or a step change in growth for our key clients. You will work at the AI frontier, own end-to-end deployments, and lead a team of AI engineers to build at pace. You’ll set the technical direction, advising CTOs and engineering leads of leading enterprises and owning security, reliability and governance for everything we put into production. You’ll lead the build from first prototype to production while staying hands-on in the code, working across the stack from data pipelines and the AI layer to the client’s core systems, and setting the bar for code quality, evals and observability. You’ll grow the firm by building Resonance’s own AI products and shared platform, turning patterns from client work into reusable components, and coaching the engineers on your team as one of our first technical leaders in Berlin. What we’re looking for: You have extreme agency and a bias for action, thrive on ambiguity, and are AI-obsessed, getting hands-on with new models and tools the day they hit the market. You typically have 5+ years building software, including technical lead or architect responsibility for a production AI system. You might be a senior, staff or principal engineer at an AI-first company or scale-up, a lead forward deployed engineer, a technical lead at an AI consultancy or an AI lab’s applied team, or the founder of your own company. You write production Python or TypeScript, have designed and shipped LLM systems in production, including agents, retrieval and evals, and design for how they fail. You’ve led engineering teams and raised their bar, make clear decisions under uncertainty, and are commercial and comfortable problem solving with technical and non-technical execs. German is a plus for client work in DACH, but not a requirement. What we offer: Competitive total compensation plus equity. Most engineers get one shot at a startup. Here you build many products, not one: our own AI products and platform, and several production AI systems a year across industries. Your work drives tangible outcomes for consequential companies, alongside a team aiming to be one of the most talent-dense in Europe and worldwide. Europe is falling behind on AI, and every build moves another European business to the right side of the productivity chasm. As one of our early joiners in Berlin, you’ll shape how we build, operate and grow. Logistics: Berlin, 3+ days a week in the office or at client sites, mostly in DACH and Europe. English is our working language; German is a plus. We can sponsor visas for eligible candidates, and start dates are flexible. Apply Send your CV, your GitHub profile and a short note on the AI system you're proudest of shipping and the impact it delivered. We hire people from every background and judge them on what they've built. If you don't tick every box, apply anyway. Resonance is an equal opportunity employer. We welcome applications regardless of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex or sexual orientation. If you need adjustments at any stage, tell us and we'll make them. Find Jobs in Germany on Arbeitnow",
+    "location": "Berlin",
+    "posted": 1798126814,
+    "source": "Arbeitnow",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Berlin)",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior/Lead role expecting 5+ years of production software engineering and technical ownership of enterprise-grade AI systems, while Damilola’s experience is recent and largely independent/automation-focused rather than deep full-stack product engineering at scale. Fit is still solid on the core work—LLM orchestration, agents, RAG, evals, integrations, and shipping practical AI automations with client-facing delivery—so he could contribute technically, but seniority and production depth are the main constraints.",
+    "scraped_at": "2026-12-24T18:10:39.433657+00:00"
   },
   {
     "title": "AI Engineer (f/m/d)",
@@ -206,38 +250,6 @@
     "score": 55,
     "reason": "Biggest gap is that there is no job description, so the scope, daily stack, and seniority bar are unknown and the role is capped at 60 by policy. That said, the title suggests a hands-on AI engineering role and Damilola has strong direct fit in LLM agents, orchestration, automations, integrations, and shipped client-facing systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-22T21:12:03.674276+00:00"
-  },
-  {
-    "title": "Founding AI Engineer - Python, LLM's, Model Fine-Tuning & Evaluation | DeepTech × Enterprise SaaS Start-up | Circa £150k Base, 1-2% equity | London, Hybrid (Flexible)",
-    "company": "Owen Thomas | B Corp™",
-    "url": "https://www.linkedin.com/jobs/view/4505167409",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that this is a Founding AI Engineer role with model fine-tuning/evaluation expectations, while Damilola’s background is strongest in AI automation, orchestration, and integrations rather than hands-on ML research or training. Fit is still solid for building LLM workflows, agent systems, RAG, and production automations in Python/Node, but the no-description posting limits confidence and the likely seniority stretch keeps it capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
-  },
-  {
-    "title": "Forward Deployed Engineer, Enterprise AI (EMEA)",
-    "company": "Meta",
-    "url": "https://www.linkedin.com/jobs/view/4494841211",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Meta forward-deployed enterprise role with no description, so the seniority and day-to-day scope are unclear and could exceed Damilola’s current independent builder profile. Fit is still solid for hands-on AI automation and integration work—he has direct experience shipping multi-agent LLM systems, orchestration, RAG, validation, and client-facing deployments—but the lack of detail and likely enterprise complexity cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T18:10:01.669141+00:00"
   },
   {
     "title": "Arada | Senior AI Engineer, Dubai",
