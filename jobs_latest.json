@@ -73,40 +73,6 @@
     "scraped_at": "2026-12-24T21:08:26.495950+00:00"
   },
   {
-    "title": "Merchant Support Agent - UKIE",
-    "company": "Deliveroo",
-    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8506783",
-    "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8506783",
-    "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team. Join us in our mission to transform the way people shop and eat, where impact, innovation, and growth drives everything we do. Our Merchant Support team supports Deliveroo’s restaurant and grocery partners delivering thoughtful, efficient, and empathetic service at every interaction. Whether solving live issues, building proactive support experiences, or driving continuous improvement through data and insights, we are champions of service excellence across our entire marketplace. If you care deeply about people and love making things better, this is the place for you. We’re looking for a Merchant Support Agent to join our Merchant Excellence team. In this role, you’ll help us deliver fair, timely and high-quality resolutions for our Merchants. What You’ll Be Doing You’ll be joining the Merchant Support team, working at the forefront of complex and high-impact cases involving our restaurant and grocery partners. Here’s what your day-to-day might look like: Own complex partner resolutions: Manage high-impact queries and escalations from our Merchants with an obsessive focus on service excellence. Navigate multi-channel support: Solve intricate issues primarily through non-live channels, utilizing phone calls and written correspondence based on partner preference. Deliver end-to-end case management: Independently seek out the best resolutions for complex requirements while keeping Merchants updated throughout the process. Champion the Merchant experience: Act as the face of the escalation team, ensuring every interaction is detail-oriented and resolution-focused to achieve best in class CSAT scores. Help our Merchants succeed - Promote value add initiatives such as launching ads to improve the merchants success on the platform. What You’ll Need to Thrive Our ideal candidate will bring strong expertise in these areas and curiosity to grow in others: Proven ability to work independently: Comfortable managing a high-volume workload and driving tasks to a favorable outcome autonomously. Strong solution-based mindset: An organized and driven approach to problem-solving in a fast-paced environment. Exceptional communication skills: Ability to handle sensitive cases with empathy and professional clarity. Commercial mindset: Come to each interaction with an idea how to help and improve the commercial return of Deliveroo Merchants. Operational curiosity: A keen eye for detail and a desire to understand the mechanics of a complex, three-sided marketplace. Technical aptitude: Familiarity with CRM systems (such as Salesforce), telephony platforms, or knowledge bases is a plus. Why Join Us? At Deliveroo, customer care is central to how we build trust across our marketplace. You’ll work in a fast-paced, global environment where service excellence drives real impact. 🔧 Make a visible impact every day – Your work directly improves outcomes for customers, riders and restaurant partners. 🌱 Grow through ownership – Take responsibility for complex cases and help shape improvements to how we operate. 🧠 Develop deep operational expertise – Work across teams and markets to build strong regulatory and service knowledge. 🌎 Deliver together in an inclusive culture – Collaborative, values-driven teams that support how you work best. Benefits: * 25 days holiday + bank holidays (depending on department commitments) and \"Time off for Charity\" days. Subsidised health, dental, and life insurance. Deliveroo Plus subscription and company-paid team meals. Online learning courses from global universities and gym discounts. Cycle to work scheme and pension contributions. Diversity, Equity and Inclusion At Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong. We believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief. If you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience. If you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you! Privacy Deliveroo will process your personal information in accordance with our&nbsp; Candidate Privacy Policy . Beware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness .",
-    "location": "Manchester, United Kingdom",
-    "posted": "2026-12-22",
-    "source": "Company-Deliveroo",
-    "relocation_market": "UK",
-    "licensed_sponsor": true,
-    "age_days": 1.0,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "UK role at a verified visa sponsor, not stated in ad: ask the employer",
-    "score": 64,
-    "reason": "Biggest gap: this role is customer support and merchant case management, not a hands-on LLM/automation building role, so Damilola’s core strength in agentic system design and integrations won’t be used directly. Fit is moderate because he has strong workflow automation, CRM/tooling exposure, and experience with end-to-end resolution, communication, and process improvement, which could transfer to complex support operations and merchant-facing coordination.",
-    "scraped_at": "2026-12-23T00:10:02.334818+00:00"
-  },
-  {
-    "title": "Innovation Studios - Applied AI Architect - CSS",
-    "company": "Oracle",
-    "url": "https://www.linkedin.com/jobs/view/4503152758",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is the lack of any job description, so the scope, seniority, and daily tools are unknown and this is capped at 60. Fit-wise, Damilola is strong for hands-on AI automation, LLM orchestration, multi-agent systems, and integrations, which aligns well with an applied AI architect role if it is implementation-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T21:12:03.674276+00:00"
-  },
-  {
     "title": "Senior Machine Learning Engineer (Voice & Video AI)",
     "company": "Telnyx",
     "url": "https://www.linkedin.com/jobs/view/4482435572",
@@ -171,6 +137,21 @@
     "scraped_at": "2026-12-24T18:10:39.433657+00:00"
   },
   {
+    "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+    "company": "G2i Inc.",
+    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
+    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing. That includes graphics and rendering engineers, game engine developers, audio and video engineers, computer vision engineers and DSP engineers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in at least one of these: computer graphics, simulation and game engines, audio and video, computer vision, signal processing You write code as part of that work Practical experience counts, with or without a degree Clear written English Nice to have A master's or PhD, or published work Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Fri, 25 Dec 2026 00:45:41 GMT",
+    "source": "Himalayas",
+    "age_days": 0.0,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 55,
+    "reason": "Biggest gap: this role is centered on graphics, media, signal processing, and building benchmark-grade coding tasks in those domains, which Damilola has no demonstrated hands-on experience in. Fit-wise, he is strong in LLM automation, orchestration, validation, and building complex coding workflows, so the remote contractor setup and task-building aspect are appealing, but the domain mismatch keeps this to a moderate score.",
+    "scraped_at": "2026-12-25T01:34:56.485852+00:00"
+  },
+  {
     "title": "Senior Applied AI Engineer",
     "company": "Resonance",
     "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
@@ -233,38 +214,6 @@
     "score": 55,
     "reason": "Biggest gap is seniority: this is a Senior AI Engineer role at a global fintech-scale company, while Damilola has about 1 year of independent client work and no large-scale production engineering tenure, so it likely exceeds current level. On fit, the role is highly aligned with his hands-on LLM automation, agentic workflows, integrations, evaluation, and business-process automation experience, which maps well to Paddle’s AI enablement use cases.",
     "scraped_at": "2026-12-23T18:09:30.274330+00:00"
-  },
-  {
-    "title": "Agentic AI Engineer",
-    "company": "Marsh",
-    "url": "https://www.linkedin.com/jobs/view/4505442232",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role has no description, so the actual scope, stack, and seniority are unknown, which makes this a capped-fit evaluation rather than a confident match. Fit-wise, Damilola is well aligned to hands-on agentic AI building, orchestration, and integrations, but the lack of detail plus the likely enterprise context means the safest score stays moderate. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-23T00:10:02.334818+00:00"
-  },
-  {
-    "title": "(Senior) AI Engineer (w/d/m)",
-    "company": "WE BUILD AI",
-    "url": "https://www.linkedin.com/jobs/view/4503536399",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that there is no job description, so the scope, daily stack, and seniority bar are unknown and the role is capped at 60 by policy. That said, the title suggests a hands-on AI engineering role and Damilola has strong direct fit in LLM agents, orchestration, automations, integrations, and shipped client-facing systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-22T21:12:03.674276+00:00"
   },
   {
     "title": "Arada | Senior AI Engineer, Dubai",
@@ -341,5 +290,20 @@
     "score": 22,
     "reason": "Biggest gap: this role is specialized mineral title / oil & gas title research, chain-of-title analysis, deed plots, and courthouse records work, which is a legal/domain skill set Damilola does not appear to have. Fit is low despite remote compatibility because his background is in LLM automation and agentic workflows, not title examination or mineral interest calculations.",
     "scraped_at": "2026-12-23T15:08:17.117460+00:00"
+  },
+  {
+    "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+    "company": "G2i Inc.",
+    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
+    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling. That includes weather and climate modelling scientists. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in weather and climate modelling, in industry or research You write code as part of that work A master's or PhD in the field, published work, or proven industry experience. Current PhD students and candidates are welcome Clear written English Nice to have Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Fri, 25 Dec 2026 01:00:39 GMT",
+    "source": "Himalayas",
+    "age_days": 0.0,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 18,
+    "reason": "Biggest gap: this role requires deep hands-on weather and climate modelling experience plus a science-domain background, which Damilola does not have. The fit is otherwise weak because the work is about building long-running benchmark tasks for AI research in a specialized domain, not the LLM automation/integration engineering he has been doing, though the remote contractor setup and coding-heavy nature are compatible.",
+    "scraped_at": "2026-12-25T01:34:56.485852+00:00"
   }
 ]
