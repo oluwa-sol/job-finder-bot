@@ -43,21 +43,6 @@
     "scraped_at": "2026-12-24T18:10:39.433657+00:00"
   },
   {
-    "title": "Workflow Implementation Engineer",
-    "company": "Hire Hangar",
-    "url": "https://himalayas.app/companies/hire-hangar/jobs/workflow-implementation-engineer-169210817",
-    "description": "Join Hire Hangar and work with fast-growing global companies while building a long-term career. Job Title: Workflow Implementation Engineer Location: Remote Time Zone: US Time Zones (EST–PST) Role Overview We’re building the future of AI-powered marketing and are looking for a technically strong Workflow Implementation Engineer to help bring our platform to life for customers. This role sits at the intersection of engineering and customer success, owning the technical onboarding and workflow buildout for clients. You will design, build, and deploy custom solutions using Python and SQL while partnering directly with marketing and operations teams to implement scalable AI-driven workflows. Key Responsibilities Lead technical onboarding and end-to-end implementations of our AI marketing platform for mid-market and enterprise clients Design and build custom workflows, automations, and integrations aligned with each client’s marketing and data infrastructure Write Python scripts and SQL queries to support integrations, data transformations, and workflow troubleshooting Investigate and resolve complex technical issues by reproducing environments and developing solutions directly with clients Collaborate with Product and Engineering teams to share customer insights and improve platform capabilities Maintain documentation and reusable workflow templates to support scalable implementations Required Qualifications Strong proficiency in Python and SQL with the ability to build automation scripts, integrations, and data workflows Experience in a technical implementation, solutions engineering, or developer-facing customer role Experience designing or configuring workflow automation systems (e.g., Zapier, Make, n8n, or similar tools) Ability to translate business requirements into scalable technical workflow architectures Prior remote work experience is required. Candidates must be fluent in remote collaboration tools such as Slack, Zoom, Google Workspace, Asana, or similar platforms, and should ideally have worked with US or UK-based companies. Applications without this experience will not be considered. Preferred Qualifications Background in marketing technology, SEO platforms, or digital marketing operations Experience working in high-growth SaaS or startup environments Familiarity with AI/ML platforms, LLM tooling, or AI-powered marketing workflows Tools &amp; Technology Python SQL Workflow automation platforms (Zapier, Make, n8n, or similar) Marketing technology and SEO platforms Remote collaboration tools (Slack, Zoom, Google Workspace, Asana) Please NOTE It is crucial that you complete the application form in full. As part of the application process, you will be required to record a video. If your application is successful, you will receive an email confirming next steps—the video is the first step of the interview process. If you do not record a video, we will not be able to consider you for ANY open roles. We connect top talent with vetted employers, competitive pay, and real growth opportunities. Originally posted on Himalayas\nLocation restriction: South Africa\nTimezone restriction: 2",
-    "location": "South Africa",
-    "posted": "Wed, 23 Dec 2026 02:55:48 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: South Africa",
-    "score": 78,
-    "reason": "Biggest gap: the role requires strong Python and SQL for client-facing implementations, while Damilola’s profile shows extensive workflow automation and AI orchestration but only light explicit evidence of SQL depth and enterprise implementation work in marketing tech. Fit is still strong because the job is hands-on building work in n8n/Make/Zapier-adjacent systems, includes LLM tooling, and matches his remote automation delivery experience, client coaching, and integration stack well.",
-    "scraped_at": "2026-12-23T03:09:36.125687+00:00"
-  },
-  {
     "title": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
     "company": "G2i Inc.",
     "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
@@ -101,6 +86,22 @@
     "score": 62,
     "reason": "Biggest gap: this role centers on applied machine learning, GPU/accelerator infrastructure, and building long-run benchmark tasks with working reference implementations and graders, which Damilola has not shown hands-on experience with. Fit: he is strong on LLM orchestration, agentic automation, integrations, validation, and clear technical communication, so he could contribute to AI task design if the work leans more toward LLM systems than low-level ML/accelerators.",
     "scraped_at": "2026-12-25T03:09:22.357976+00:00"
+  },
+  {
+    "title": "Senior Full Stack Engineer, AI Platform & Agents",
+    "company": "Wolters Kluwer",
+    "url": "https://www.linkedin.com/jobs/view/4354854127",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role is titled Senior Full Stack Engineer and, with no description available, there’s no evidence it is mainly LLM-agent/automation work or that Damilola has the broader full-stack product engineering depth expected for a senior engineering seat. Fit is otherwise solid for AI platform/agent building, orchestration, integrations, and client-facing delivery, but the missing scope and seniority uncertainty keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-25T06:10:00.495945+00:00"
   },
   {
     "title": "Senior Machine Learning Engineer (Voice & Video AI)",
@@ -165,6 +166,22 @@
     "score": 57,
     "reason": "Biggest gap: this is a Senior Machine Learning Engineer role focused on ranking, which likely needs traditional ML/ranking systems, feature engineering, experimentation, and production ML depth that Damilola has not clearly demonstrated. Fit: he is strong in LLM orchestration, automation, and agentic workflows, so he could transfer well to applied AI infrastructure, but the 'No description available' cap and seniority mismatch keep the score moderate. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-24T18:10:39.433657+00:00"
+  },
+  {
+    "title": "Senior Machine Learning Engineer",
+    "company": "SurePay",
+    "url": "https://www.linkedin.com/jobs/view/4504998289",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role, and with no job description available there is no evidence it is an LLM automation/integration build role rather than a more traditional ML engineering position, so the score is capped at 60 and kept conservative. Fit-wise, Damilola is strong on hands-on AI automation, LLM orchestration, RAG, multi-agent systems, APIs, and production workflows, which aligns well only if the role is primarily applied LLM systems rather than core ML model development. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-25T06:10:00.495945+00:00"
   },
   {
     "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
