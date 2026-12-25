@@ -59,6 +59,22 @@
     "scraped_at": "2026-12-25T03:09:22.357976+00:00"
   },
   {
+    "title": "(Senior-) AI Engineer (m/w/d)",
+    "company": "Atruvia AG",
+    "url": "https://www.linkedin.com/jobs/view/4465874840",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day responsibilities are unknown, which caps confidence and fit. Still, Damilola looks directionally strong for a hands-on senior AI engineering role because his experience is centered on LLM orchestration, multi-agent systems, automation pipelines, integrations, and client-shipped production workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-25T21:11:09.095311+00:00"
+  },
+  {
     "title": "Junior AI Engineer",
     "company": "Mobility Care Group BV",
     "url": "https://www.linkedin.com/jobs/view/4505203427",
@@ -230,24 +246,6 @@
     "scraped_at": "2026-12-24T09:11:53.271019+00:00"
   },
   {
-    "title": "Senior AI Engineer",
-    "company": "Paddle",
-    "url": "https://jobs.ashbyhq.com/paddle/c3b18b38-90c3-4bc8-8905-4161cfc8dc09",
-    "apply_url": "https://jobs.ashbyhq.com/paddle/c3b18b38-90c3-4bc8-8905-4161cfc8dc09/application",
-    "description": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk. Paddle is backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North. The role: We’re looking for an entrepreneurial and technically strong Senior AI Engineer to join our Data & AI team and work across the business. You’ll report to the AI Enablement Lead. This is a builder’s role, end to end. You’ll work closely with the teams that keep Paddle running, such as Risk, Support, Finance and Operations, to solve high-value problems, design practical AI solutions and build them into reliable systems that people use every day. You’ll be expected to move comfortably from an ambiguous business challenge to a technical design, a working prototype, and then a production-ready solution. Your work could include developing agents that resolve routine requests, building systems that gather and summarise the evidence people need for a decision, or automating a process that’s run by hand today. You’ll own the full lifecycle of what you build, including evaluation, observability, reliability and cost optimisation. The focus is on automating business processes, usually by building on existing models rather than training your own. Machine learning and automated decisions in the product sit with our Data Science team. This role is ideal for someone who enjoys being close to users, can write production-quality code and is excited by the challenge of turning rapidly evolving AI capabilities into measurable results for the business. You don’t need a background in payments: the ability to understand problems, build effective systems and measure their impact is more important. What you’ll do: - Work with teams to understand how a process runs today, agree what success looks like, and design the simplest system that gets there. - Design and build AI-powered systems that classify, extract, summarise and act on information from across the business. - Develop and deploy agentic workflows for use cases such as answering common queries, reviewing documents, gathering information for a case and keeping records up to date. - Write production-quality code and build the integrations, data pipelines and services required to take solutions from prototype to reliable daily use. - Optimise systems for quality, latency and cost through evaluation, prompt design, model selection, routing, caching, context management and token optimisation. - Establish practical patterns for building AI systems at Paddle, including monitoring, guardrails, cost controls, documentation and clear measures of business impact, and help other teams use them. We’d love to hear from you if you have: - Have strong software engineering experience and can independently take a problem from technical design through to production; Python and SQL experience would be particularly relevant. - Have hands-on experience building applications with large language models, APIs, retrieval systems, agents or other applied AI technologies. - Understand how to evaluate and operate AI systems in production, including managing hallucination risk, latency, reliability, context limits and variable model costs. - Are comfortable working with structured and unstructured data, building integrations and turning information from multiple sources into useful systems. - Learn an unfamiliar business area quickly and can tell which problems are worth solving. - Enjoy working directly with the people who use what you build, are comfortable with ambiguity and can balance speed, quality and long-term maintainability. Everyone is welcome at Paddle At Paddle, we’re committed to removing invisible barriers, both for our customers and within our own teams. We recognise and celebrate that every Paddler is unique and we welcome every individual perspective. As an inclusive employer, we don’t care if, or where, you studied, what you look like or where you’re from. We’re more interested in your craft, curiosity, passion for learning and what you’ll add to our culture. We encourage you to apply even if you don’t match every part of the job ad, especially if you’re part of an underrepresented group. Please let us know if there’s anything we can do to better support you through the application process and in the workplace. We will do everything we can to support any accommodations needed. We’re committed to building a diverse team where everyone feels safe to be their authentic self. Let’s grow together. Why you’ll love working at Paddle We’re a diverse, growing group of Paddlers who pride ourselves on our transparent, collaborative and respectful culture. We live and breathe our values, which are: - Paddle Together - “None of us, is as smart as all of us” - Paddle Simply - “Simple can be harder than complex: you have to get your thinking clean to make it simple” - Paddle for others - “We can realise our wildest dreams, so long as we help enough other people to realise theirs” We offer a full suite of benefits, including attractive salaries, stock options, unlimited holidays, enhanced parental leave, retirement plans, private healthcare and well-being initiatives. We invest in learning and will help you with your personal development via constant exposure to new challenges, an annual learning fund, and regular internal and external training. Connecting at Paddle We’re a ‘digital-first’ company, which means our Paddlers always have the freedom to choose where, when and how they work within our hub locations. We recognize that where our Paddlers do their best work is unique to them and we provide trust and autonomy for everyone to work in a way which fits them best. We also value the power of connection and have invested in global hubs which help local communities flourish and bring us together for focused collaboration. Our Paddle hubs: - In Europe: UK (London headquarters), Portugal (Lisbon hub), Netherlands and Ireland (Dublin hub) - In North America: Austin, TX (USA) and Toronto (Canada) - In APAC: Singapore Our hub philosophy creates an engaging experience for all Paddlers, wherever, whenever and however we choose to work. To support this, we focus hiring within our hubs and will always openly share the available locations for each open position on our job description.",
-    "location": "UK",
-    "posted": "2026-12-23",
-    "source": "Company-Paddle",
-    "relocation_market": "UK",
-    "licensed_sponsor": true,
-    "age_days": 0.8,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "UK role at a verified visa sponsor, not stated in ad: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is seniority: this is a Senior AI Engineer role at a global fintech-scale company, while Damilola has about 1 year of independent client work and no large-scale production engineering tenure, so it likely exceeds current level. On fit, the role is highly aligned with his hands-on LLM automation, agentic workflows, integrations, evaluation, and business-process automation experience, which maps well to Paddle’s AI enablement use cases.",
-    "scraped_at": "2026-12-23T18:09:30.274330+00:00"
-  },
-  {
     "title": "Arada | Senior AI Engineer, Dubai",
     "company": "Arada",
     "url": "https://www.linkedin.com/jobs/view/4505957989",
@@ -278,6 +276,20 @@
     "score": 42,
     "reason": "Biggest gap is that there is no job description, so the actual stack, scope, and seniority are unknown; per the cap, this cannot score above 60. On what is visible, Damilola is a good technical fit for hands-on AI automation and LLM integration work, but the role cannot be validated beyond that. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-24T12:09:09.199572+00:00"
+  },
+  {
+    "title": "Scientific Machine Learning Engineer",
+    "company": "Confidential",
+    "url": "https://www.linkedin.com/jobs/view/4506365303",
+    "description": "Our client is a deep-tech company developing advanced imaging and scientific machine learning solutions for industrial inspection and other research-led applications. You will own the machine-learning core of the reconstruction pipeline, working in a small engineering team where validated models have a direct impact on real-world imaging performance.What you’ll doTrain graph neural networks or point-cloud models on labelled detector data, including denoising, track identification and momentum estimation.Develop physics-informed 3D reconstruction systems using differentiable models and validate simulations against Geant4 and real measurements.Build robust, scalable pipelines for generating, curating and validating synthetic training data.Quantify and calibrate prediction uncertainty and optimise models for dependable real-time performance.Translate research into production-ready ML systems in collaboration with engineering and research partners.What you’ll bringPhD/doctorate and postdoctoral experience, ideally several years, in a relevant scientific or engineering field.Hands-on experience training GNN or point-cloud models with labelled detector data; classical reconstruction or generic ML alone is not sufficient.Practical physics-informed differentiable reconstruction, synthetic-data pipeline experience and Geant4 validation.Experience with calibrated uncertainty, real-world validation and end-to-end production ML delivery.English C1; German advantageous; willingness to undertake occasional international research travel.What you can expectOwnership of core technology and rapid iteration with access to advanced computing infrastructure and real detector data.A collaborative, agile research and engineering team with direct product impact.Equity, international relocation and visa assistance, and opportunities to work with research partners. Show more Show less",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Germany)",
+    "score": 24,
+    "reason": "Biggest gap is that this role is centered on scientific ML research: GNNs/point-cloud models on detector data, physics-informed differentiable reconstruction, Geant4 validation, and PhD-level domain experience, none of which Damilola has. His fit is mainly for production automation and LLM orchestration, with some transferable pipeline/validation skills, but the seniority and scientific ML depth required are far beyond his current profile.",
+    "scraped_at": "2026-12-25T21:11:09.095311+00:00"
   },
   {
     "title": "AI Deployment Strategist, Science - EMEA",
