@@ -1,20 +1,5 @@
 [
   {
-    "title": "Junior Agentic AI Engineer",
-    "company": "Smarterise",
-    "url": "https://www.linkedin.com/jobs/view/4505917805",
-    "description": "We’re Hiring: Junior Agentic AI Engineer Location: Lekki, Lagos, NigeriaWork Mode: HybridEmployment Type: Full-timeExperience Level: Entry-level (0–2 years)We are looking for an ideal candidate who is passionate about Artificial Intelligence and interested in developing practical solutions to real-world business challenges. We need someone proactive, innovative, detail-oriented and comfortable working under the guidance of a Senior AI Engineer while contributing to the development of AI-driven solutions.Key ResponsibilitiesAssist the Senior AI Engineer in designing, developing and implementing AI-powered solutions and intelligent agents.Support the development and maintenance of AI assistants that help employees perform their daily tasks more efficiently.Identify opportunities to integrate AI and automation into existing business processes.Assist in testing, deploying and monitoring AI agents and automated workflows.Support the integration of AI solutions with existing company applications and systems.Troubleshoot technical issues and contribute to improving the performance of AI solutions.Collaborate with different departments to understand their operational needs and identify opportunities for AI implementation.Research emerging AI technologies, tools and frameworks to improve the organisation's operations.Maintain technical documentation relating to AI systems, workflows and development processes.Qualifications and ExperienceBachelor's degree in Computer Science, Software Engineering, Artificial Intelligence, Information Technology or a related field.0–2 years of relevant experience in AI development, software engineering or automation.Relevant personal projects, internships or practical experience in AI development will be an added advantage.Basic to intermediate knowledge of Python programming.Understanding of Artificial Intelligence, Machine Learning and Large Language Models (LLMs).Basic understanding of Agentic AI and intelligent AI agents.Knowledge of APIs and software integration.Familiarity with prompt engineering and Generative AI tools.Understanding workflow automation and process optimisation.Basic knowledge of Git and GitHub.Strong analytical, critical-thinking and problem-solving skills.Good communication and teamwork abilities.Willingness to learn, adapt and work collaboratively.Additional SkillsFamiliarity with AI frameworks such as LangChain, LangGraph or CrewAI.Exposure to OpenAI API, Anthropic Claude API or other LLM platforms.Experience developing AI assistants, chatbots or automated workflows.Basic knowledge of databases and cloud technologies.Practical experience through internships, personal projects or relevant certifications.📩 HOW TO APPLY Interested candidates should send their CVs to reach@smarterise.com Show more Show less",
-    "location": "Lekki, Lagos State, Nigeria",
-    "posted": "",
-    "source": "LinkedIn",
-    "_linkedin_work_type": "UNKNOWN",
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: Lekki, Lagos State, Nigeria",
-    "score": 84,
-    "reason": "Biggest gap is the hybrid Lekki, Lagos requirement, since the candidate is UTC+1 remote-first and the role is entry-level but local on-site presence may matter. Otherwise the fit is very strong: this is a hands-on building role centered on AI assistants, agentic workflows, APIs, LangChain/OpenAI/Claude, automation, testing, deployment, and documentation—all directly aligned with Damilola’s shipped multi-agent and workflow automation work.",
-    "scraped_at": "2026-12-23T12:09:57.602929+00:00"
-  },
-  {
     "title": "Applied AI Engineer",
     "company": "Resonance",
     "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
@@ -74,6 +59,22 @@
     "scraped_at": "2026-12-25T03:09:22.357976+00:00"
   },
   {
+    "title": "Junior AI Engineer",
+    "company": "Mobility Care Group BV",
+    "url": "https://www.linkedin.com/jobs/view/4505203427",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the role has no description, so there is no evidence it is a hands-on LLM/automation building role rather than a more general junior AI position. Fit is decent on technical stack and seniority because Damilola has strong experience with LLM orchestration, multi-agent systems, RAG, and automation tools, but the lack of detail keeps this capped and makes the match uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-25T15:10:00.491000+00:00"
+  },
+  {
     "title": "Senior Full Stack Engineer, AI Platform & Agents",
     "company": "Wolters Kluwer",
     "url": "https://www.linkedin.com/jobs/view/4354854127",
@@ -120,22 +121,6 @@
     "score": 58,
     "reason": "Biggest gap: this role has no description, so seniority, scope, and daily build expectations are unclear, which caps confidence and score. Fit-wise, Damilola is strong for hands-on AI automation, LLM orchestration, agentic workflows, and integrations, but without evidence this is specifically an LLM/build role rather than broader senior engineering, I’d keep it in the mid range. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-24T10:43:42.704544+00:00"
-  },
-  {
-    "title": "Senior QA / Test Automation Engineer (m/f/d)",
-    "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
-    "url": "https://www.linkedin.com/jobs/view/4502159005",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: this is a Senior QA / Test Automation role, and Damilola’s background is in AI automation and LLM orchestration rather than hands-on QA frameworks, test design, or enterprise test automation stacks. Fit is limited by the missing job description and likely seniority expectations, but his workflow automation, validation, and output-checking experience could translate partially to testing and quality assurance tasks. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-23T12:09:57.602929+00:00"
   },
   {
     "title": "Senior Machine Learning Engineer, Ranking - Quora (Remote)",
@@ -279,21 +264,6 @@
     "scraped_at": "2026-12-24T12:09:09.199572+00:00"
   },
   {
-    "title": "Percheron LLC: Mineral Title Agent",
-    "company": "",
-    "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "description": "Headquarters: Katy, Texas Job Description Job Description Description To complete various title tasks in an efficient manner and to furnish a correct final deliverable. Essential Tasks and Responsibilities Research mineral title using online resources (including production history when required). Communicate with Field Agents regarding needed research to cover gaps, Probates, District Clerk, etc. Examine documents provided by Field Agents. Using CityVerse, enter required data to generate necessary reports or use the client provided program to create reports. Prepare flowcharts, Plats &amp; Deed Plots. When required, review other agents' work &amp; make corrections. Prepare final deliverable to be sent to the client. Collaborates well with others and functions as part of a team to accomplish a common goal. Follow specific instructions regarding CityVerse and other software. Performs title obligations in a manner that is consistent with title protocol directions. Other duties as assigned. Job Requirements Highly knowledgeable in Oil &amp; Gas Mineral Title and Surface Title requisites in the various states Percheron operates. Sufficient knowledge to display the ability to quickly access online records and review documents to complete a chain of titles. Ability to work autonomously and to collaborate fully as a team player. Ability to pay close attention to details, and present good planning, organization, and time management skills. Ability to work in a team environment and willingness to assume additional or new responsibilities readily. Ability to maintain regular attendance as per the work schedule agreed with manager (may require working an adjusted work schedule based on project assigned and working overtime if warranted). Ability to comply with applicable laws and regulations and Company policies and procedures. Work Environment and Physical Demands Spends 100% of the time in a remote environment. While performing the duties of this job, it is regularly required to sit; use hands to finger, handle, or feel; reach with hands and arms, and talk or hear. It is occasionally required to stand, walk, and stoop, kneel, or crouch. The employee must occasionally lift and/or move up to 25 pounds. Specific vision abilities required by this job include close vision, distance vision, color vision, and the ability to adjust focus. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. To apply: https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-    "location": "Remote",
-    "posted": "Wed, 23 Dec 2026 13:02:49 +0000",
-    "source": "WeWorkRemotely",
-    "age_days": 0.1,
-    "remote_verdict": "unverified",
-    "remote_note": "remote work confirmed, hiring geography not stated",
-    "score": 52,
-    "reason": "Biggest gap: this role is mineral title research in oil & gas, requiring deep domain knowledge of mineral/surface title, chain of title, plats, deed plots, probate/district clerk records, and CityVerse workflows that are not reflected in Damilola’s background. Fit-wise, it is remote and detail-heavy, but his experience is centered on LLM automation and workflow systems rather than legal/title research, so this is a weak role match.",
-    "scraped_at": "2026-12-23T15:08:17.117460+00:00"
-  },
-  {
     "title": "AI Engineer",
     "company": "Netrolynx AI",
     "url": "https://www.linkedin.com/jobs/view/4503897090",
@@ -322,21 +292,6 @@
     "score": 24,
     "reason": "Biggest gap: this role is science-focused and centered on computer vision, robotics, embodied AI, and deep production deployment with Applied AI/Research teams, which is far outside Damilola’s current LLM automation and workflow integration background. He does fit the hands-on delivery, stakeholder coaching, and AI systems orchestration aspects, but the domain/seniority mismatch is too large for a high score.",
     "scraped_at": "2026-12-24T12:09:09.199572+00:00"
-  },
-  {
-    "title": "Percheron LLC: Mineral Title Agent (WV)",
-    "company": "",
-    "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent-wv?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "description": "Headquarters: Bridgeport, West Virginia Job Description Job Description Description Percheron is seeking a strong Mineral Title Agent in West Virginia experience within two hours of Taylor and Barbour Counties. The agent will complete various title tasks in an efficient manner to furnish a correct final deliverable.&nbsp; Essential Tasks and Responsibilities Research vesting title, surface title, or mineral title using online and courthouse resources (including production history when required). Locate and research mineral interests starting from a tax ticket. Calculate mineral interests, royalty interests and net mineral interests. Using CityVerse, enter required data to generate necessary reports or use the client provided program to create reports. Prepare flowcharts, Plats &amp; Deed Plots. When required, review other agents' work &amp; make corrections. Prepare final deliverable to be sent to the client. Collaborates well with others and functions as part of a team to accomplish a common goal. Follow specific instructions regarding CityVerse and other software. Performs title obligations in a manner that is consistent with title protocol directions. Other duties as assigned. Job Requirements Highly knowledgeable in Oil &amp; Gas Mineral Title and Surface Title requisites in the various states Percheron operates. Sufficient knowledge to display the ability to quickly access online records and review documents to complete a chain of titles. Ability to work autonomously and to collaborate fully as a team player. Ability to pay close attention to details, and present good planning, organization, and time management skills. Ability to work in a team environment and willingness to assume additional or new responsibilities readily. Ability to maintain regular attendance as per the work schedule agreed with manager (may require working an adjusted work schedule based on project assigned and working overtime if warranted). Ability to comply with applicable laws and regulations and Company policies and procedures. Work Environment and Physical Demands Spends 100% of the time in a remote environment. While performing the duties of this job, it is regularly required to sit; use hands to finger, handle, or feel; reach with hands and arms, and talk or hear. It is occasionally required to stand, walk, and stoop, kneel, or crouch. The employee must occasionally lift and/or move up to 25 pounds. Specific vision abilities required by this job include close vision, distance vision, color vision, and the ability to adjust focus. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. To apply: https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent-wv?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-    "location": "Remote",
-    "posted": "Wed, 23 Dec 2026 13:04:57 +0000",
-    "source": "WeWorkRemotely",
-    "age_days": 0.1,
-    "remote_verdict": "unverified",
-    "remote_note": "remote work confirmed, hiring geography not stated",
-    "score": 22,
-    "reason": "Biggest gap: this role is specialized mineral title / oil & gas title research, chain-of-title analysis, deed plots, and courthouse records work, which is a legal/domain skill set Damilola does not appear to have. Fit is low despite remote compatibility because his background is in LLM automation and agentic workflows, not title examination or mineral interest calculations.",
-    "scraped_at": "2026-12-23T15:08:17.117460+00:00"
   },
   {
     "title": "Software Engineer, Physics (AI Task Creation)",
