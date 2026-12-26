@@ -278,6 +278,22 @@
     "scraped_at": "2026-12-24T12:09:09.199572+00:00"
   },
   {
+    "title": "Staﬀ Machine Learning Engineer, End-to-End Autonomy",
+    "company": "Rivian",
+    "url": "https://www.linkedin.com/jobs/view/4480740126",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 38,
+    "reason": "Biggest gap: this is a Staff-level ML Engineer role with no description, so the seniority and likely ML/autonomy depth are beyond Damilola’s current hands-on automation/agent-building profile. Fit is limited to adjacent experience in LLM orchestration, multi-agent workflows, RAG, and integrations, but there’s not enough evidence of staff-level ML engineering, robotics, or end-to-end autonomy ownership. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-26T01:26:50.493187+00:00"
+  },
+  {
     "title": "Scientific Machine Learning Engineer",
     "company": "Confidential",
     "url": "https://www.linkedin.com/jobs/view/4506365303",
