@@ -75,6 +75,22 @@
     "scraped_at": "2026-12-25T21:11:09.095311+00:00"
   },
   {
+    "title": "AI Development Builder",
+    "company": "ECI Software Solutions",
+    "url": "https://www.linkedin.com/jobs/view/4497395951",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the posting has no description, so the actual stack, scope, and seniority are unknown and this caps confidence; it may also sit closer to a general software/automation builder than a pure LLM-agent role. Fit is still decent because Damilola has strong hands-on experience building AI automations, agent orchestration, RAG, and integrations, and relocation is acceptable. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-26T06:09:38.644663+00:00"
+  },
+  {
     "title": "Junior AI Engineer",
     "company": "Mobility Care Group BV",
     "url": "https://www.linkedin.com/jobs/view/4505203427",
