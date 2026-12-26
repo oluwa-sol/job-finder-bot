@@ -1,0 +1,40 @@
+name: Hackathon Finder
+
+on:
+  schedule:
+    - cron: "23 6 * * 5"        # Fridays, 7:23am Port Harcourt
+  workflow_dispatch:
+
+concurrency:
+  group: hackathon-finder
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write           # saves which ones were already shown
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Find and email
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+        run: python hackathon_finder.py
+      - name: Save state
+        run: |
+          git config user.name "job-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add seen_hackathons.json
+          git diff --staged --quiet || git commit -m "chore: update hackathon state [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin master && git push && exit 0
+            sleep 15
+          done
+          exit 1
