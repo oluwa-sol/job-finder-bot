@@ -75,6 +75,22 @@
     "scraped_at": "2026-12-25T21:11:09.095311+00:00"
   },
   {
+    "title": "Digital Solution Specialist - Cloud & AI (Norwegian speaking)",
+    "company": "Microsoft",
+    "url": "https://www.linkedin.com/jobs/view/4498546779",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the role provides no description and is for a Microsoft cloud/AI specialist, so the actual daily stack and depth requirements are unknown; that uncertainty plus the likely enterprise Microsoft ecosystem makes the fit hard to verify. Still, Damilola is a strong hands-on builder for agentic automation, LLM orchestration, integrations, and client-facing solution delivery, so the technical profile is relevant even though this is likely a broader specialist role than his current independent work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-26T09:11:02.731712+00:00"
+  },
+  {
     "title": "AI Development Builder",
     "company": "ECI Software Solutions",
     "url": "https://www.linkedin.com/jobs/view/4497395951",
