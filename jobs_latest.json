@@ -96,22 +96,6 @@
     "scraped_at": "2026-12-26T06:09:38.644663+00:00"
   },
   {
-    "title": "Junior AI Engineer",
-    "company": "Mobility Care Group BV",
-    "url": "https://www.linkedin.com/jobs/view/4505203427",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that the role has no description, so there is no evidence it is a hands-on LLM/automation building role rather than a more general junior AI position. Fit is decent on technical stack and seniority because Damilola has strong experience with LLM orchestration, multi-agent systems, RAG, and automation tools, but the lack of detail keeps this capped and makes the match uncertain. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-25T15:10:00.491000+00:00"
-  },
-  {
     "title": "Senior Agentic AI Developer (Full Stack)",
     "company": "Goaco Middle East",
     "url": "https://www.linkedin.com/jobs/view/4504728771",
@@ -158,6 +142,22 @@
     "score": 52,
     "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM/automation build role, and that alone caps the score at 60. Fit-wise, the title suggests agentic cloud work and Damilola has strong, directly relevant experience with multi-agent systems, LLM orchestration, and automation integrations, but seniority and actual stack requirements are unknown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-27T06:05:04.521103+00:00"
+  },
+  {
+    "title": "Senior Developer (f/m/d) - Industry AI Utilities (Metering) / St. Ingbert",
+    "company": "SAP",
+    "url": "https://www.linkedin.com/jobs/view/4464894481",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 45,
+    "reason": "Biggest gap: this is a Senior Developer role at SAP with no job description, so the actual stack and scope are unclear and the title suggests a likely seniority/enterprise-product bar above a typical automation-builder profile. Fit is moderate because Damilola is strong in hands-on AI automation, LLM orchestration, integrations, and workflow systems, but the SAP-specific environment and the no-description constraint cap confidence and the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-27T21:09:34.211941+00:00"
   },
   {
     "title": "Staﬀ Machine Learning Engineer, End-to-End Autonomy",
