@@ -1,35 +1,5 @@
 [
   {
-    "title": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
-    "company": "G2i Inc.",
-    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
-    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in networks, product and enterprise systems. That includes network engineers, security engineers, cloud and platform engineers, and backend and full-stack engineers who build business software. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in at least one of these: networking, security and identity, cloud infrastructure, enterprise systems and business web applications, product engineering, developer tools and platforms You write code as part of that work Practical experience counts, with or without a degree Clear written English Nice to have A master's or PhD, or published work Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Fri, 25 Dec 2026 02:46:36 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 72,
-    "reason": "Biggest gap: this role is about designing long-running benchmarking tasks with a working reference solution, tests, and grader for a frontier AI research project, which is more software engineering/benchmark construction than the candidate’s current AI automation and client-delivery background. Fit is still solid because Damilola has hands-on experience with LLM orchestration, multi-agent workflows, validation, and building real systems with JavaScript, Python, APIs, and automation tools, which should transfer well to task creation for business software and enterprise workflows.",
-    "scraped_at": "2026-12-25T03:09:22.357976+00:00"
-  },
-  {
-    "title": "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
-    "company": "G2i Inc.",
-    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
-    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in machine learning and accelerators. That includes ML engineers, GPU programmers and ML infrastructure engineers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in at least one of these: applied machine learning, GPU programming, TPU and XLA, ML infrastructure You write code as part of that work Practical experience counts, with or without a degree Clear written English Nice to have A master's or PhD, or published work Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Fri, 25 Dec 2026 02:51:32 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 62,
-    "reason": "Biggest gap: this role centers on applied machine learning, GPU/accelerator infrastructure, and building long-run benchmark tasks with working reference implementations and graders, which Damilola has not shown hands-on experience with. Fit: he is strong on LLM orchestration, agentic automation, integrations, validation, and clear technical communication, so he could contribute to AI task design if the work leans more toward LLM systems than low-level ML/accelerators.",
-    "scraped_at": "2026-12-25T03:09:22.357976+00:00"
-  },
-  {
     "title": "(Senior-) AI Engineer (m/w/d)",
     "company": "Atruvia AG",
     "url": "https://www.linkedin.com/jobs/view/4465874840",
@@ -44,6 +14,22 @@
     "score": 60,
     "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day responsibilities are unknown, which caps confidence and fit. Still, Damilola looks directionally strong for a hands-on senior AI engineering role because his experience is centered on LLM orchestration, multi-agent systems, automation pipelines, integrations, and client-shipped production workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-25T21:11:09.095311+00:00"
+  },
+  {
+    "title": "Machine Learning Engineer (m/w/d) mit Schwerpunkt LLM-Anwendungen und Optimierung",
+    "company": "Karriere Tutor GmbH",
+    "url": "https://www.linkedin.com/jobs/view/4498572665",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM building role versus broader ML work; with that uncertainty, the score is capped at 60. Fit-wise, Damilola is a strong match for applied LLM applications, orchestration, automations, and integrations, and the sponsor/relocation setup removes geography friction. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-27T03:10:16.929751+00:00"
   },
   {
     "title": "Forward Deployed Engineer (+ Equity) at AI operations platform for retail & CPG",
@@ -156,21 +142,6 @@
     "scraped_at": "2026-12-25T06:10:00.495945+00:00"
   },
   {
-    "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
-    "company": "G2i Inc.",
-    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
-    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing. That includes graphics and rendering engineers, game engine developers, audio and video engineers, computer vision engineers and DSP engineers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in at least one of these: computer graphics, simulation and game engines, audio and video, computer vision, signal processing You write code as part of that work Practical experience counts, with or without a degree Clear written English Nice to have A master's or PhD, or published work Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Fri, 25 Dec 2026 00:45:41 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 55,
-    "reason": "Biggest gap: this role is centered on graphics, media, signal processing, and building benchmark-grade coding tasks in those domains, which Damilola has no demonstrated hands-on experience in. Fit-wise, he is strong in LLM automation, orchestration, validation, and building complex coding workflows, so the remote contractor setup and task-building aspect are appealing, but the domain mismatch keeps this to a moderate score.",
-    "scraped_at": "2026-12-25T01:34:56.485852+00:00"
-  },
-  {
     "title": "Staﬀ Machine Learning Engineer, End-to-End Autonomy",
     "company": "Rivian",
     "url": "https://www.linkedin.com/jobs/view/4480740126",
@@ -229,36 +200,6 @@
     "score": 22,
     "reason": "Biggest gap: the role requires native/near-native Italian and current residence in Budapest, Hungary, which are not evidenced in the profile and are hard requirements. On fit, Damilola’s AI evaluation and hallucination-detection experience aligns with the safety review aspect, but this is more of a language/annotation evaluation role than a hands-on automation-building job, and the remote/location constraints make it a poor match.",
     "scraped_at": "2026-12-26T21:08:20.930536+00:00"
-  },
-  {
-    "title": "Software Engineer, Physics (AI Task Creation)",
-    "company": "G2i Inc.",
-    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
-    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in physics. That includes computational physicists. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in physics, in industry or research You write code as part of that work A master's or PhD in the field, published work, or proven industry experience. Current PhD students and candidates are welcome Clear written English Nice to have Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Fri, 25 Dec 2026 02:53:50 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 18,
-    "reason": "The biggest gap is that this role is physics-specific and expects hands-on physics expertise plus coding tasks drawn from that domain, which Damilola does not have. Fit is otherwise decent for the building and remote aspects, but his background is in AI automation and orchestration rather than physics, so this is a poor match.",
-    "scraped_at": "2026-12-25T03:09:22.357976+00:00"
-  },
-  {
-    "title": "Software Engineer, Weather and Climate (AI Task Creation)",
-    "company": "G2i Inc.",
-    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
-    "description": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling. That includes weather and climate modelling scientists. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model. What you'll do Design original coding tasks from your field Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in weather and climate modelling, in industry or research You write code as part of that work A master's or PhD in the field, published work, or proven industry experience. Current PhD students and candidates are welcome Clear written English Nice to have Experience working with AI coding agents Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training How it works Apply with your resume. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test. Our engineering team reviews it. If you pass, you'll complete an identity check and sign a contract. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work. Pay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location. Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Fri, 25 Dec 2026 01:00:39 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 18,
-    "reason": "Biggest gap: this role requires deep hands-on weather and climate modelling experience plus a science-domain background, which Damilola does not have. The fit is otherwise weak because the work is about building long-running benchmark tasks for AI research in a specialized domain, not the LLM automation/integration engineering he has been doing, though the remote contractor setup and coding-heavy nature are compatible.",
-    "scraped_at": "2026-12-25T01:34:56.485852+00:00"
   },
   {
     "title": "AI Safety Evaluator – French",
