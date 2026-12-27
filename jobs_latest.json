@@ -15,21 +15,6 @@
     "scraped_at": "2026-12-25T03:09:22.357976+00:00"
   },
   {
-    "title": "AI Drama Creator",
-    "company": "HEA Writing Academy",
-    "url": "https://www.linkedin.com/jobs/view/4504650204",
-    "description": "Remote | Starts January 2027We're looking for an experienced AI drama creator who can take a story from script to finished episode on their own. If you already have several AI dramas behind you and a process that works, we'd love to see them.What You'll DoWrite, storyboard, generate, and edit short-form romance dramasCreate strong hooks, natural dialogue, and cliffhangers that keep viewers watchingProduce realistic, cinematic scenes with consistent characters and settingsDeliver polished episodes on a regular scheduleWho You AreYou've written and produced multiple AI dramas, ideally including a series with several episodes.You have your own workflow and can start with little training.You're highly skilled with AI video, image, and voice tools, and you can edit your own final cut.You understand pacing, shot composition, and emotional and visual storytelling. Romance experience is a big plus.You solve common AI problems, such as changing faces, awkward movement, and continuity errors, without wasting time or credits.You take feedback well, communicate clearly, and meet deadlines.Why Join Us?Lead your own projects from script to screenWork with a creative team that loves great storytellingEnjoy a fully remote, long-term roleHow to ApplyEmail operations@whiteriverpublishing.net with the subject line Application for AI Drama Creator - [Your Name]. Please include:Your CVLinks to at least three AI drama episodes you wrote and produced yourself, from more than one projectThe tools you use, and roughly how long one episode takes youApplications without work samples won't be considered. Show more Show less",
-    "location": "Nigeria",
-    "posted": "",
-    "source": "LinkedIn",
-    "_linkedin_work_type": "UNKNOWN",
-    "remote_verdict": "global",
-    "remote_note": "location field open worldwide: Nigeria",
-    "score": 72,
-    "reason": "Biggest gap: this role is primarily end-to-end AI video/drama production, and Damilola’s background is in AI automation, orchestration, and workflow systems rather than multi-episode AI video storytelling with editing, cinematography, and character continuity. Fit is decent on the systems side because he can already build AI pipelines, automate workflows, and integrate tools, but he lacks proven experience shipping AI dramas and the portfolio this job explicitly requires.",
-    "scraped_at": "2026-12-24T21:08:26.495950+00:00"
-  },
-  {
     "title": "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
     "company": "G2i Inc.",
     "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
@@ -59,6 +44,22 @@
     "score": 60,
     "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day responsibilities are unknown, which caps confidence and fit. Still, Damilola looks directionally strong for a hands-on senior AI engineering role because his experience is centered on LLM orchestration, multi-agent systems, automation pipelines, integrations, and client-shipped production workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-25T21:11:09.095311+00:00"
+  },
+  {
+    "title": "Forward Deployed Engineer (+ Equity) at AI operations platform for retail & CPG",
+    "company": "TechTree",
+    "url": "https://www.linkedin.com/jobs/view/4480073704",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the role has no description, so there is no evidence it is a hands-on LLM/automation build position rather than a broader FDE, and the max is capped at 60. Fit is still decent because Damilola has strong experience shipping LLM orchestration, agentic workflows, and integrations across n8n, APIs, and automation stacks that align with AI operations work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-27T00:11:10.565374+00:00"
   },
   {
     "title": "Digital Solution Specialist - Cloud & AI (Norwegian speaking)",
