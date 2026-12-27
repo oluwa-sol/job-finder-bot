@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: master   # latest saved state, not the commit from when the run was queued
 
       - name: Set up Python
         uses: actions/setup-python@v5
