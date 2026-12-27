@@ -142,6 +142,22 @@
     "scraped_at": "2026-12-25T06:10:00.495945+00:00"
   },
   {
+    "title": "Agentic Cloud Engineer - NL",
+    "company": "Capgemini",
+    "url": "https://www.linkedin.com/jobs/view/4497551350",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 52,
+    "reason": "Biggest gap: the posting has no description, so there is no evidence this is a hands-on LLM/automation build role, and that alone caps the score at 60. Fit-wise, the title suggests agentic cloud work and Damilola has strong, directly relevant experience with multi-agent systems, LLM orchestration, and automation integrations, but seniority and actual stack requirements are unknown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-27T06:05:04.521103+00:00"
+  },
+  {
     "title": "Staﬀ Machine Learning Engineer, End-to-End Autonomy",
     "company": "Rivian",
     "url": "https://www.linkedin.com/jobs/view/4480740126",
