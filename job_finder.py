@@ -30,6 +30,8 @@ GMAIL_USER         = os.getenv("GMAIL_USER")
 GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD")
 RECIPIENT_EMAIL    = os.getenv("RECIPIENT_EMAIL", "kelvinjr995@gmail.com")
 
+import visa_digest
+
 BOT_DIR      = Path(__file__).parent
 SEEN_FILE    = BOT_DIR / "seen_jobs.json"
 LATEST_FILE  = BOT_DIR / "jobs_latest.json"
@@ -2220,7 +2222,7 @@ def main():
     print(f"\nSource health: {len(healthy)} producing, {len(dead)} silent")
     for s, v in sorted(source_health.items(), key=lambda kv: -kv[1]["count"]):
         print(f"  {s:<16} {v['count']:>4} jobs  {v['seconds']:>6}s  {v['status']}")
-    SOURCE_HEALTH_FILE.write_text(json.dumps(source_health, indent=2), encoding="utf-8")
+    SOURCE_HEALTH_FILE.write_text(json.dumps({**source_health, visa_digest.KEY: visa_digest.load_state(SOURCE_HEALTH_FILE)}, indent=2), encoding="utf-8")
 
     print(f"\nTotal raw jobs: {len(all_jobs)}")
 
@@ -2322,3 +2324,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Once a day: visa jobs whose description was blocked (they can never reach 70+)
+    try:
+        print("[Visa digest]", visa_digest.run(SOURCE_HEALTH_FILE, LATEST_FILE, GMAIL_USER, GMAIL_APP_PASSWORD, RECIPIENT_EMAIL))
+    except Exception as e:
+        print(f"[Visa digest] Skipped: {type(e).__name__}")
