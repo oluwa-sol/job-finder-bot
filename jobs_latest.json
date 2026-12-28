@@ -1,5 +1,21 @@
 [
   {
+    "title": "Applied AI Engineer – Industrielles Fine-Tuning (m/w/d)",
+    "company": "Reply",
+    "url": "https://www.linkedin.com/jobs/view/4504799117",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is the complete lack of a job description, so the role could involve industrial fine-tuning, ML research, or domain-specific applied AI work beyond his proven automation/agent-building scope. That said, his hands-on experience with LLM orchestration, multi-agent systems, RAG, validation, and production automations is a solid fit for an applied AI engineering role if the work is mainly building and integrating LLM systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-28T22:47:12.936987+00:00"
+  },
+  {
     "title": "AI Engineer - Gen AI & KI-Agenten",
     "company": "Apleona Italy",
     "url": "https://www.linkedin.com/jobs/view/4504776748",
@@ -14,6 +30,21 @@
     "score": 60,
     "reason": "Biggest gap: the role has no description, so the real scope, tools, and seniority are unknown and I can’t justify a higher score. Fit-wise, Damilola is strong for hands-on GenAI/agent and automation work, with proven multi-agent orchestration, LLM pipelines, and integration experience that likely maps well if this is a building role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T12:09:09.894101+00:00"
+  },
+  {
+    "title": "SEO and AI Search Specialist",
+    "company": "Hire Overseas",
+    "url": "https://www.linkedin.com/jobs/view/4506843756",
+    "description": "We're looking for an SEO and AI Search Specialist to own organic growth for a fast-growing consumer voice AI company with a large global user base. You will run SEO, answer engine optimization (AEO), and generative engine optimization (GEO), so that people looking for a text-to-speech or voice AI tool find the product on Google and in the answers that AI tools give.This is a hands-on role at a scaled consumer subscription business with a growing AI and developer arm. Buyers now get answers from ChatGPT, Perplexity, Gemini, and Google's AI results before they ever click a link, and the company wants to be named in those answers. We want someone who is already strong at traditional SEO, already testing how to win in AI search, and who understands how consumer apps grow. If you can show real results, move quickly, and own the organic channel, this role is a strong fit.Why You'll Want to JoinYou will be paid in USD (bi-monthly: every 15th and 30th)Paid Time Off in accordance with company policyObservance of Holidays per company guidelines100% remote setup so you can work wherever you're most productiveThis role requires availability during US business hoursOwn a core growth channel for a product used by millions of peopleWork on search in a category where AI tools and comparisons shape how people chooseWhat You'll Work OnSEO Strategy and ContentBuild and run the organic strategy across keyword research, content planning, and priorities, and decide where to focus firstDevelop content that ranks and helps consumers choose, including comparison pages, alternatives pages, use case pages, and guidesRefresh and consolidate existing content to protect and grow rankingsWork with writers and the team to produce content that is accurate, useful, and originalTechnical SEO and AuthorityOwn technical health across crawling, indexing, site structure, internal linking, schema, and page speedFix issues quickly, working with the team that manages the website and app pagesEarn high-quality backlinks and mentions through digital PR, partnerships, and content worth citingAnswer Engine and Generative Engine OptimizationImprove visibility in AI search experiences such as ChatGPT, Perplexity, Gemini, and Google AI OverviewsStructure content and entities so AI systems can understand, trust, and cite the productIdentify the sources AI tools rely on when they answer questions about voice AI and text-to-speech, and build the product's presence thereTrack citations, mentions, and referral traffic, and keep testing as AI search changesMeasurement and ReportingBuild reporting across Google Search Console, GA4, SEO tools, and AI search trackingTie organic traffic and visibility to signups, subscriptions, and revenueTell the team clearly what is working, what is not, and where to invest nextRequirementsWhat You BringProven results in SEO, with traffic and signup or subscription growth you can showExperience in a consumer app or consumer subscription businessHands-on experience with technical SEO, content strategy, and link buildingReal experience with answer engine and generative engine optimization, including testing how content appears and gets cited in AI searchExperience building comparison and alternatives content that ranks and convertsProficiency with Google Search Console, GA4, and SEO tools such as Semrush or AhrefsStrong written English and the ability to explain SEO decisions to non-SEO stakeholdersComfort using AI tools to speed up research, briefs, and analysisAbility to move quickly and own the channel without being directed task by taskAvailable to work full-time during US business hoursNice to HaveExperience with mobile app or app store optimizationExperience in AI, productivity, education, or accessibility productsExperience scaling programmatic SEO or large content librariesExperience building dashboards and reports for AI search visibilityExperience with conversion rate optimization on landing pagesHow to ApplyPlease include:Your updated resumeA portfolio or case studies showing organic growth results you have owned, with traffic, signup, or revenue outcomes where possibleA short Loom video (1 to 2 minutes) introducing yourself, describing your SEO and AI search experience, and walking through one growth result you drove and what you would do in your first 30 daysShortlisted candidates will be asked to complete a short homework assignment: writing a comparison article between two voice AI products, which tests search intent, structure, and how well the piece would perform in both Google and AI answers.Only candidates who submit both examples and a Loom video will be moved to the next step of the hiring process.If you can show real SEO results, you are already testing what works in AI search, and you want to own organic growth for a consumer product at scale, this role gives you the ownership and the direct impact to do your best work. Show more Show less",
+    "location": "Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Nigeria",
+    "score": 58,
+    "reason": "Biggest gap: this role is primarily SEO/AEO/GEO, technical SEO, content strategy, and growth reporting, while Damilola's background is in building AI automations and multi-agent systems rather than proving hands-on SEO results, consumer growth ownership, or search optimization for subscriptions. Fit-wise, there is some overlap in AI/LLM understanding, content automation, and analytics mindset, but the role needs an experienced SEO operator with evidence of rankings, traffic, backlinks, and signup growth; remote and seniority are otherwise workable.",
+    "scraped_at": "2026-12-28T22:47:12.936987+00:00"
   },
   {
     "title": "Data & AI Engineer",
@@ -110,6 +141,22 @@
     "score": 58,
     "reason": "Biggest gap is that the role has no description, so there is no evidence it is a hands-on LLM/automation build position rather than a broader FDE, and the max is capped at 60. Fit is still decent because Damilola has strong experience shipping LLM orchestration, agentic workflows, and integrations across n8n, APIs, and automation stacks that align with AI operations work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-27T00:11:10.565374+00:00"
+  },
+  {
+    "title": "Senior AI Engineer (all genders)",
+    "company": "GeneralMind",
+    "url": "https://www.linkedin.com/jobs/view/4504777932",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: there is no job description, so the actual scope, stack, and seniority are unknown, which caps confidence and fit. On the positive side, the title suggests a hands-on senior AI engineering role, and Damilola’s experience with LLM orchestration, multi-agent systems, RAG, and automation builders aligns well if the role is focused on building agentic AI systems rather than research or heavy ML. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-28T22:47:12.936987+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -234,50 +281,5 @@
     "score": 38,
     "reason": "Biggest gap: this role explicitly requires prior work in roads/transportation, safety, CCTV/video intelligence, or connected vehicle/IoT systems, and Damilola’s experience is strong in LLM automation but not in that domain or in computer vision/sensor-heavy production systems. Fit: he does match the hands-on AI engineering/agentic automation side and has deployed real-world systems with Python, APIs, and orchestration, but the domain mismatch and seniority expectation make this a partial rather than strong fit.",
     "scraped_at": "2026-12-28T21:08:20.545047+00:00"
-  },
-  {
-    "title": "AI Safety Evaluator – German (Budapest, Hungary)",
-    "company": "Deccan AI",
-    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary",
-    "description": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary. Role Overview We are hiring German speakers for an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The role involves evaluating AI-generated responses in German, testing contextual memory, identifying inaccuracies, and assessing how AI systems protect personal and sensitive information. Key Responsibilities Develop realistic German-language conversational scenarios. Evaluate AI memory, recall, and contextual understanding. Identify inaccurate information retrieval and inconsistent responses. Assess AI handling of personal, confidential, and sensitive data. Flag privacy-related concerns and potentially unsafe outputs. Provide structured feedback to improve AI response quality and safety. Requirements Native or near-native German proficiency. Currently residing in Budapest, Hungary. Excellent German reading, writing, and comprehension skills. Strong analytical and problem-solving abilities. Ability to identify linguistic and contextual inconsistencies. Previous AI evaluation, data annotation, or content-quality experience is beneficial. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Sat, 26 Dec 2026 20:40:44 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 34,
-    "reason": "Biggest gap: the role requires native or near-native German and current residence in Budapest, Hungary, which the candidate does not appear to meet. Fit-wise, the work is a structured AI evaluation/safety task rather than a hands-on building role, though the candidate’s LLM, hallucination detection, and output validation experience is somewhat relevant.",
-    "scraped_at": "2026-12-26T21:08:20.930536+00:00"
-  },
-  {
-    "title": "AI Safety Evaluator – Italian",
-    "company": "Deccan AI",
-    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
-    "description": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary. Role Overview We are looking for Italian speakers to join an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The selected candidates will assess AI-generated responses in Italian, evaluate memory and recall accuracy, and identify potential privacy and data-handling concerns. Key Responsibilities Develop realistic Italian-language conversations for AI testing. Assess AI memory and contextual recall capabilities. Identify incorrect information, hallucinations, and inconsistencies. Evaluate the safe handling of personal and sensitive information. Identify privacy-related risks and inappropriate responses. Provide structured feedback to support AI model improvements. Requirements Native or near-native Italian proficiency. Currently residing in Budapest, Hungary. Excellent Italian reading, writing, and comprehension skills. Strong analytical thinking and attention to detail. Ability to evaluate language accuracy and conversational context. Experience in AI evaluation, data annotation, or content quality is preferred. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Sat, 26 Dec 2026 20:40:45 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 22,
-    "reason": "Biggest gap: the role requires native/near-native Italian and current residence in Budapest, Hungary, which are not evidenced in the profile and are hard requirements. On fit, Damilola’s AI evaluation and hallucination-detection experience aligns with the safety review aspect, but this is more of a language/annotation evaluation role than a hands-on automation-building job, and the remote/location constraints make it a poor match.",
-    "scraped_at": "2026-12-26T21:08:20.930536+00:00"
-  },
-  {
-    "title": "AI Safety Evaluator – French",
-    "company": "Deccan AI",
-    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
-    "description": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary. Role Overview We are seeking French speakers to contribute to an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. Candidates will evaluate AI conversations in French, test the system's ability to remember and retrieve information, and assess its approach to privacy and sensitive data protection. Key Responsibilities Create realistic French-language conversational scenarios. Evaluate AI memory retention and information recall. Identify incorrect contextual references and response inconsistencies. Review AI-generated responses for appropriate handling of sensitive information. Identify privacy risks and inappropriate disclosure of personal data. Submit detailed feedback and evaluation reports. Requirements Native or near-native proficiency in French. Currently residing in Budapest, Hungary. Strong French reading, writing, and comprehension skills. Excellent attention to detail and critical-thinking abilities. Understanding of conversational context and language nuances. Prior experience in AI evaluation, data annotation, or content moderation is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
-    "location": "Remote",
-    "posted": "Sat, 26 Dec 2026 20:40:44 GMT",
-    "source": "Himalayas",
-    "age_days": 0.0,
-    "remote_verdict": "unverified",
-    "remote_note": "remote stated, hiring geography not stated",
-    "score": 12,
-    "reason": "Biggest gap: this role requires native or near-native French and currently residing in Budapest, Hungary, which is not evidenced in the profile and is likely a hard stop. The fit is otherwise limited because the work is AI evaluation/content review rather than hands-on building, though the candidate does have relevant LLM and privacy-aware workflow experience.",
-    "scraped_at": "2026-12-26T21:08:20.930536+00:00"
   }
 ]
