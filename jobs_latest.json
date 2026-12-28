@@ -16,6 +16,22 @@
     "scraped_at": "2026-12-28T12:09:09.894101+00:00"
   },
   {
+    "title": "Data & AI Engineer",
+    "company": "Haystack People",
+    "url": "https://www.linkedin.com/jobs/view/4505583272",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is the complete lack of a job description, which makes it impossible to confirm the actual stack, level, and whether this is a hands-on builder role or a more data-engineering/Snowflake-heavy position. Fit is still decent on title and seniority because Damilola has strong experience with LLM orchestration, automation, integrations, and shipped client systems, but the missing details and likely broader data-engineering scope cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-28T15:09:20.410359+00:00"
+  },
+  {
     "title": "Agentic AI Developer, Senior - Cork, Ireland",
     "company": "Qualcomm",
     "url": "https://www.linkedin.com/jobs/view/4463853853",
@@ -142,6 +158,20 @@
     "score": 55,
     "reason": "Biggest gap: this is a senior Solutions Architect role at NVIDIA with no description available, so the real scope, required years, and whether it is hands-on building vs pre-sales/architecture are unclear; that caps confidence and fit. On the positive side, Damilola is a strong match for LLM automation, multi-agent orchestration, integrations, and client-facing solution delivery, but the missing role detail and likely seniority keep this at a mid-range score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-27T12:09:23.749253+00:00"
+  },
+  {
+    "title": "Automation Engineer",
+    "company": "Progressive",
+    "url": "https://www.linkedin.com/jobs/view/4506699006",
+    "description": "Automation Engineer - Industrial Automation & SCADALimburg| Full-time | €57,000 - €79,800 annually | Relocation support availableOur client is a leading international biotechnology company specializing in advanced pharmaceutical manufacturing.They are looking for an experienced Automation Engineer to join their Engineering & Operational Technology team.You will develop, improve, and maintain industrial automation systems within a regulated manufacturing environment. Your focus will be on SCADA development, system integration, programming, and data visualization.You will work closely with Manufacturing, Engineering, Quality, and IT teams to improve system reliability, production efficiency, and digital connectivity.ResponsibilitiesDesign, develop, and maintain SCADA and industrial automation systems.Integrate manufacturing equipment, PLCs, and other industrial systems.Develop scripts, dashboards, and operator interfaces.Build and maintain connections between manufacturing and IT systems.Work with technologies such as Kepware, OPC-UA, REST APIs, and SQL databases.Develop and optimize SQL queries using Oracle SQL, Microsoft SQL Server, and Databricks.Troubleshoot automation systems, dashboards, and technical interfaces.Support automation projects from design and testing through implementation and handover.Prepare technical documentation and support Computer System Validation (CSV).Ensure compliance with GMP, cybersecurity, and quality requirements.Work closely with Manufacturing, Engineering, Quality, and IT teams.RequirementsBachelor's degree in Automation Engineering, Electrical Engineering, Computer Science, or a related technical field.4-6 years of experience in industrial automation within manufacturing.Strong SCADA development experience is essential.Experience with PLC systems and industrial equipment integration.Strong programming and scripting skills, particularly Python and SQL.Experience developing dashboards, data visualization, and system interfaces.Understanding of industrial networking and IT/OT connectivity.Strong troubleshooting and problem-solving skills.Good communication and organizational skills.A proactive, hands-on attitude.Experience in pharmaceutical manufacturing or another regulated environment is an advantage.Let op: vacaturefraudeHelaas komt vacaturefraude steeds vaker voor. We waarschuwen je voor mogelijke misleiding:* Wij zullen nooit via WhatsApp of in een videogesprek vragen om jouw persoonlijke gegevens (zoals een kopie van je ID, bankgegevens of BSN).* Twijfel je over de echtheid van een vacature of contactpersoon? Neem dan altijd rechtstreeks contact met ons op via de officiële contactgegevens op onze website.Important: job fraudUnfortunately, job fraud is becoming more common. Beware of such scams:* We will never ask for personal information (such as a copy of your ID, bank details, or social security number) via WhatsApp or during a video call.* If you're unsure whether a vacancy or contact person is legitimate, please reach out to us directly using the official contact details on our website. Show more Show less",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "remote_verdict": "sponsored",
+    "remote_note": "visa sponsorship or relocation offered (Netherlands)",
+    "score": 52,
+    "reason": "Biggest gap: this is a 4-6 year industrial automation/SCADA role in regulated pharmaceutical manufacturing, and Damilola has strong automation and integration experience but no proven SCADA, PLC, OPC-UA, Kepware, or CSV/GMP background. Fit: his Python, REST/API integration, dashboards, troubleshooting, and system-automation work translate well to the IT/OT and scripting parts, but the core daily industrial automation stack is outside his current track.",
+    "scraped_at": "2026-12-28T15:09:20.410359+00:00"
   },
   {
     "title": "Agentic Cloud Engineer - NL",
