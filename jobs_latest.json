@@ -1,19 +1,19 @@
 [
   {
-    "title": "(Senior-) AI Engineer (m/w/d)",
-    "company": "Atruvia AG",
-    "url": "https://www.linkedin.com/jobs/view/4465874840",
+    "title": "AI Engineer (up to £130k)",
+    "company": "Dex",
+    "url": "https://www.linkedin.com/jobs/view/4506631344",
     "description": "",
-    "location": "Germany",
+    "location": "United Kingdom",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day responsibilities are unknown, which caps confidence and fit. Still, Damilola looks directionally strong for a hands-on senior AI engineering role because his experience is centered on LLM orchestration, multi-agent systems, automation pipelines, integrations, and client-shipped production workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-25T21:11:09.095311+00:00"
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that the posting has no description, so the exact stack, scope, and seniority are unknown; that caps confidence and fit. On the plus side, this looks like a hands-on AI engineering role and Damilola is well aligned with LLM orchestration, multi-agent systems, RAG, and automation/integration work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-28T00:08:54.407441+00:00"
   },
   {
     "title": "Forward Deployed AI Engineer, Germany",
@@ -94,6 +94,22 @@
     "score": 58,
     "reason": "Biggest gap is that the posting has no description, so the actual stack, scope, and seniority are unknown and this caps confidence; it may also sit closer to a general software/automation builder than a pure LLM-agent role. Fit is still decent because Damilola has strong hands-on experience building AI automations, agent orchestration, RAG, and integrations, and relocation is acceptable. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-26T06:09:38.644663+00:00"
+  },
+  {
+    "title": "Software Engineer, AI - London (up to £170k)",
+    "company": "Dex",
+    "url": "https://www.linkedin.com/jobs/view/4506643007",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the missing job description, so seniority, scope, and whether this is truly a hands-on AI building role are unknown; that caps confidence and fit. Technically, Damilola is strong for AI automation, LLM orchestration, agents, and integrations, which aligns well if Dex is building agentic products, but the role cannot score above the no-description limit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-28T00:08:54.407441+00:00"
   },
   {
     "title": "Senior Agentic AI Developer (Full Stack)",
@@ -189,20 +205,6 @@
     "score": 34,
     "reason": "Biggest gap: the role requires native or near-native German and current residence in Budapest, Hungary, which the candidate does not appear to meet. Fit-wise, the work is a structured AI evaluation/safety task rather than a hands-on building role, though the candidate’s LLM, hallucination detection, and output validation experience is somewhat relevant.",
     "scraped_at": "2026-12-26T21:08:20.930536+00:00"
-  },
-  {
-    "title": "Scientific Machine Learning Engineer",
-    "company": "Confidential",
-    "url": "https://www.linkedin.com/jobs/view/4506365303",
-    "description": "Our client is a deep-tech company developing advanced imaging and scientific machine learning solutions for industrial inspection and other research-led applications. You will own the machine-learning core of the reconstruction pipeline, working in a small engineering team where validated models have a direct impact on real-world imaging performance.What you’ll doTrain graph neural networks or point-cloud models on labelled detector data, including denoising, track identification and momentum estimation.Develop physics-informed 3D reconstruction systems using differentiable models and validate simulations against Geant4 and real measurements.Build robust, scalable pipelines for generating, curating and validating synthetic training data.Quantify and calibrate prediction uncertainty and optimise models for dependable real-time performance.Translate research into production-ready ML systems in collaboration with engineering and research partners.What you’ll bringPhD/doctorate and postdoctoral experience, ideally several years, in a relevant scientific or engineering field.Hands-on experience training GNN or point-cloud models with labelled detector data; classical reconstruction or generic ML alone is not sufficient.Practical physics-informed differentiable reconstruction, synthetic-data pipeline experience and Geant4 validation.Experience with calibrated uncertainty, real-world validation and end-to-end production ML delivery.English C1; German advantageous; willingness to undertake occasional international research travel.What you can expectOwnership of core technology and rapid iteration with access to advanced computing infrastructure and real detector data.A collaborative, agile research and engineering team with direct product impact.Equity, international relocation and visa assistance, and opportunities to work with research partners. Show more Show less",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "remote_verdict": "sponsored",
-    "remote_note": "visa sponsorship or relocation offered (Germany)",
-    "score": 24,
-    "reason": "Biggest gap is that this role is centered on scientific ML research: GNNs/point-cloud models on detector data, physics-informed differentiable reconstruction, Geant4 validation, and PhD-level domain experience, none of which Damilola has. His fit is mainly for production automation and LLM orchestration, with some transferable pipeline/validation skills, but the seniority and scientific ML depth required are far beyond his current profile.",
-    "scraped_at": "2026-12-25T21:11:09.095311+00:00"
   },
   {
     "title": "AI Safety Evaluator – Italian",
