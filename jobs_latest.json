@@ -143,6 +143,21 @@
     "scraped_at": "2026-12-27T00:11:10.565374+00:00"
   },
   {
+    "title": "AI & Operations Specialist",
+    "company": "Wendt Partners",
+    "url": "https://www.linkedin.com/jobs/view/4505010513",
+    "description": "AI & Operations SpecialistWendt Partners | Remote | Full-time contractor | Up to USD 1,200 per monthIn a week, you could screen five candidates, get a contract signed, remove a leaver's system access, and build an AI workflow that takes a manual task off the team's plate.Wendt Partners is a HubSpot Elite Solutions Partner with a fully remote team in many countries. You'll join a small operations team and report to the Head of Operations.The workRecruitment: post jobs, source and screen candidates, schedule interviews, and write shortlists that explain why each person fitsOnboarding and offboarding: arrange accounts and equipment, run first-week check-ins, and remove access when someone leavesContracts: prepare contractor agreements and offer letters from templates, send them for e-signature, and follow up until they're signedCompliance: collect evidence for SOC 2 and ISO 27001, review who has access to which systems, and help complete client security questionnairesSystems: help run Google Workspace, HubSpot, Asana, Slack, and Everhour, fix routine access problems, and flag software licenses nobody usesAI and automation: find repetitive tasks, build a faster way to do them, and write the SOP so anyone can repeat itTeam support: chase missing time entries, prepare leadership reports, book travel, and manage event vendors from quote to deliveryYou won't do all of this at once. Your mix depends on your strengths and what the company needs.You're a strong match ifYou've worked in at least one of these: recruitment, HR, contracts, compliance, IT or operationsYou use ChatGPT, Claude, Gemini or similar at work, and can show us a task you improved and how you checked the resultYou learn a new tool in days, and people come to you when something won't workYou bring a recommendation along with the problemYou write and speak clear, professional EnglishHubSpot or other CRM experience is a big plus. If you want the same tasks every day, this won't suit you: our priorities change quickly.The detailsHours: Monday–Friday, 8:00 AM–5:00 PM U.S. Eastern Time (required)Pay: up to USD 1,200 per month, as an independent contractorStart: January 2027How to applyhttps://forms.fillout.com/t/2Ra5pcAid8usAllow about 20 minutes. You'll need your CV and a 2–3 minute video in English answering three questions: who you are and what work you enjoy, the work you're most proud of, and a time something went wrong. No working video link, no review.#Hiring #RemoteJobs #Operations #AI #HubSpot Show more Show less",
+    "location": "Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Nigeria",
+    "score": 57,
+    "reason": "Biggest gap: this role is an operations-heavy generalist job with recruitment, contracts, compliance, HR/admin, and a fixed 8 AM–5 PM U.S. Eastern schedule, so it is not mainly a hands-on AI/building role and the hours are awkward for UTC+1. Fit is decent on HubSpot, workflow automation, systems thinking, SOPs, and clear stakeholder communication, so Damilola could handle the AI/automation and some ops work, but the broader operations/compliance exposure appears lighter than the role expects.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
     "title": "Senior AI Engineer (all genders)",
     "company": "GeneralMind",
     "url": "https://www.linkedin.com/jobs/view/4504777932",
@@ -269,6 +284,21 @@
     "scraped_at": "2026-12-27T21:09:34.211941+00:00"
   },
   {
+    "title": "AI Safety Evaluator – Japanese",
+    "company": "Deccan AI",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+    "description": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers currently residing in Taguig, Philippines. Role Overview We are looking for Japanese speakers to participate in an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The role involves evaluating Japanese-language AI interactions, testing memory and contextual understanding, and assessing whether AI systems appropriately protect sensitive and personal information. Key Responsibilities Develop realistic Japanese-language conversational scenarios. Evaluate AI memory, recall, and contextual accuracy. Identify incorrect information retrieval and inconsistencies. Assess AI-generated responses involving sensitive and personal data. Identify privacy concerns and potentially unsafe outputs. Provide structured feedback to improve AI safety and performance. Requirements Native or near-native Japanese proficiency. Currently residing in Taguig, Philippines. Excellent Japanese reading, writing, and comprehension skills. Strong understanding of Japanese language nuances and conversational context. Excellent analytical and critical-thinking skills. Experience in AI evaluation, data annotation, or content quality is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Mon, 28 Dec 2026 22:55:52 GMT",
+    "source": "Himalayas",
+    "age_days": 0.1,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 38,
+    "reason": "Biggest gap: this role requires native/near-native Japanese and currently residing in Taguig, Philippines, which Damilola does not appear to meet, so the job is effectively location/language-gated. Fit-wise, the work is AI safety evaluation focused on Japanese-language memory, sensitive data, and structured feedback rather than hands-on building; while his LLM and evaluation experience is relevant, the role is not a match for his current profile or remote setup.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
     "title": "Senior AI Engineer (SLMs, LLMs, Agentic) - Road & Transport use cases - up to 450K AED",
     "company": "datavruti",
     "url": "https://www.linkedin.com/jobs/view/4505571816",
@@ -281,5 +311,65 @@
     "score": 38,
     "reason": "Biggest gap: this role explicitly requires prior work in roads/transportation, safety, CCTV/video intelligence, or connected vehicle/IoT systems, and Damilola’s experience is strong in LLM automation but not in that domain or in computer vision/sensor-heavy production systems. Fit: he does match the hands-on AI engineering/agentic automation side and has deployed real-world systems with Python, APIs, and orchestration, but the domain mismatch and seniority expectation make this a partial rather than strong fit.",
     "scraped_at": "2026-12-28T21:08:20.545047+00:00"
+  },
+  {
+    "title": "AI Safety Evaluator – Spanish (Mexico)",
+    "company": "Deccan AI",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+    "description": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish speakers to participate in an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The project involves testing AI systems to understand how effectively they remember information, maintain conversational context, and handle personal and sensitive data responsibly. Key Responsibilities Evaluate AI-generated conversations in Spanish. Test the AI system's ability to remember and recall information across conversations. Identify incorrect recall, hallucinations, and contextual inconsistencies. Assess how AI systems handle personal, private, and sensitive information. Identify privacy risks and inappropriate disclosure of information. Provide structured feedback to improve AI safety and response quality. Requirements Native or near-native proficiency in Mexican Spanish. Must currently reside in Mexico. Excellent Spanish reading, writing, and comprehension skills. Strong analytical and critical-thinking abilities. Good understanding of Mexican Spanish language nuances and cultural context. Attention to detail and ability to evaluate AI-generated responses. Previous experience in AI evaluation, data annotation, content moderation, or RLHF is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Mon, 28 Dec 2026 22:55:52 GMT",
+    "source": "Himalayas",
+    "age_days": 0.1,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 28,
+    "reason": "Biggest gap: this role requires native or near-native Mexican Spanish and current residence in Mexico, neither of which is established in the candidate profile. The fit is otherwise moderate for AI evaluation work because Damilola has strong LLM, hallucination detection, and structured feedback experience, but the role is mainly assessment/annotation rather than hands-on building.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "AI Safety Evaluator – Portuguese (Mexico)",
+    "company": "Deccan AI",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico",
+    "description": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Portuguese speakers currently residing in Mexico to participate in an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The project involves evaluating AI systems' ability to remember information, maintain conversational context, and handle personal and sensitive data responsibly. Key Responsibilities Evaluate AI-generated conversations in Portuguese. Test AI memory retention and information-recall capabilities. Identify incorrect recall, hallucinations, and contextual inconsistencies. Assess how AI systems handle personal, private, and sensitive information. Identify privacy risks and inappropriate information disclosures. Provide structured feedback to improve AI safety and response quality. Requirements Native or near-native proficiency in Portuguese. Must currently reside in Mexico. Excellent Portuguese reading, writing, and comprehension skills. Strong analytical and critical-thinking abilities. Ability to identify contextual and linguistic inconsistencies. Good attention to detail. Previous experience in AI evaluation, data annotation, content moderation, or RLHF is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Mon, 28 Dec 2026 22:55:52 GMT",
+    "source": "Himalayas",
+    "age_days": 0.1,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 18,
+    "reason": "Biggest gap: the role requires native or near-native Portuguese and currently residing in Mexico, neither of which is shown in the profile. On the fit side, the work is evaluation-focused rather than building, but the candidate’s LLM, hallucination detection, and structured feedback experience is relevant if the location/language requirements were met.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "AI Safety Evaluator – Taiwan Mandarin",
+    "company": "Deccan AI",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+    "description": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speakers currently residing in Taguig, Philippines. Role Overview We are seeking Taiwan Mandarin speakers to support an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. Candidates will evaluate AI-generated conversations in Taiwan Mandarin, assess memory and contextual recall, and identify potential privacy and sensitive-data handling issues. Key Responsibilities Create realistic Taiwan Mandarin conversational scenarios. Evaluate AI memory retention and information-recall accuracy. Identify contextual misunderstandings and inconsistent responses. Assess AI handling of private, personal, and sensitive information. Identify privacy risks and inappropriate information disclosures. Provide structured feedback to improve AI safety and response quality. Requirements Native or near-native proficiency in Taiwan Mandarin. Currently residing in Taguig, Philippines. Strong reading and writing skills, including Traditional Chinese. Understanding of Taiwanese linguistic and cultural nuances. Excellent analytical thinking and attention to detail. Experience in AI evaluation, data annotation, or content moderation is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Mon, 28 Dec 2026 22:55:52 GMT",
+    "source": "Himalayas",
+    "age_days": 0.1,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 8,
+    "reason": "Biggest gap: this role requires native or near-native Taiwan Mandarin with Traditional Chinese reading/writing and current residence in Taguig, Philippines, which Damilola does not appear to meet. The work is AI safety evaluation/content analysis rather than hands-on building, but his automation and LLM experience is otherwise relevant to structured evaluation tasks.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "AI Safety Evaluator – Indonesian",
+    "company": "Deccan AI",
+    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+    "description": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers currently residing in Taguig, Philippines. Role Overview We are hiring Indonesian speakers for an AI Safety Evaluation project focused on Memory &amp; Sensitive Data. The role requires evaluating AI-generated conversations in Indonesian, testing contextual memory and recall, and ensuring appropriate handling of personal and sensitive information. Key Responsibilities Create realistic Indonesian-language conversations for AI evaluation. Evaluate the AI system's ability to remember and retrieve information. Identify contextual errors, inaccurate recall, and inconsistent responses. Assess AI responses involving private and sensitive information. Flag privacy concerns and potentially unsafe outputs. Provide structured feedback to improve AI safety and response quality. Requirements Native or near-native proficiency in Indonesian. Currently residing in Taguig, Philippines. Strong Indonesian reading, writing, and comprehension skills. Good understanding of conversational context and language nuances. Strong analytical skills and attention to detail. Previous experience in AI evaluation, data annotation, or content moderation is an advantage. Selection Process Online assessment Interview Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Mon, 28 Dec 2026 22:55:51 GMT",
+    "source": "Himalayas",
+    "age_days": 0.1,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 8,
+    "reason": "Biggest gap: this role requires native or near-native Indonesian and currently living in Taguig, Philippines, which the profile does not show, and it is mainly an AI evaluation/annotation task rather than a hands-on building role. Fit is limited to general AI/LLM familiarity and attention to contextual accuracy, but the language, location, and role-type requirements are not aligned.",
+    "scraped_at": "2026-12-29T00:09:37.442513+00:00"
   }
 ]
