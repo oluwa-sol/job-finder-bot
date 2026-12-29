@@ -143,22 +143,6 @@
     "scraped_at": "2026-12-28T00:08:54.407441+00:00"
   },
   {
-    "title": "Forward Deployed AI Engineer, Germany",
-    "company": "ICEYE",
-    "url": "https://www.linkedin.com/jobs/view/4457317258",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: ICEYE is a forward-deployed engineering role at a company centered on remote sensing/SAR and likely deeper technical/domain work, but the posting has no description so the real scope is unclear and should be treated conservatively. Fit: Damilola is a strong hands-on automation and LLM integration builder with multi-agent systems, orchestration, APIs, and client delivery experience, which transfers well to building production AI workflows, but the seniority/domain alignment is not fully evidenced here. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-27T13:42:09.915869+00:00"
-  },
-  {
     "title": "AI & Operations Specialist",
     "company": "Wendt Partners",
     "url": "https://www.linkedin.com/jobs/view/4505010513",
@@ -172,6 +156,22 @@
     "score": 57,
     "reason": "Biggest gap: this role is an operations-heavy generalist job with recruitment, contracts, compliance, HR/admin, and a fixed 8 AM–5 PM U.S. Eastern schedule, so it is not mainly a hands-on AI/building role and the hours are awkward for UTC+1. Fit is decent on HubSpot, workflow automation, systems thinking, SOPs, and clear stakeholder communication, so Damilola could handle the AI/automation and some ops work, but the broader operations/compliance exposure appears lighter than the role expects.",
     "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "Senior People Intelligence, Automation & AI Specialist",
+    "company": "Envalior",
+    "url": "https://www.linkedin.com/jobs/view/4491121798",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the role is Senior/likely broad people-intelligence work with no description available, so the real scope may lean into enterprise HR/people systems and senior cross-functional ownership beyond Damilola’s current client-built automation profile. Fit-wise, he is a strong hands-on builder for LLM orchestration, automations, and integrations, but the missing job details and seniority ceiling keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T17:33:30.928207+00:00"
   },
   {
     "title": "$6K Monthly Customer Service Agent",
@@ -251,22 +251,6 @@
     "score": 55,
     "reason": "Biggest gap is the missing job description, so seniority, scope, and whether this is truly a hands-on AI building role are unknown; that caps confidence and fit. Technically, Damilola is strong for AI automation, LLM orchestration, agents, and integrations, which aligns well if Dex is building agentic products, but the role cannot score above the no-description limit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T00:08:54.407441+00:00"
-  },
-  {
-    "title": "Senior Agentic AI Developer (Full Stack)",
-    "company": "Goaco Middle East",
-    "url": "https://www.linkedin.com/jobs/view/4504728771",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role is titled Senior Agentic AI Developer, but there is no job description, so seniority, stack, and hands-on scope are unknown and the posting is capped at 60. Fit is still decent because Damilola directly builds LLM agents, automations, and integrations with n8n, Claude/OpenAI, LangChain, and API/webhook workflows in production. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-27T13:42:09.915869+00:00"
   },
   {
     "title": "Automation Engineer",
