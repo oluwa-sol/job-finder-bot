@@ -143,6 +143,38 @@
     "scraped_at": "2026-12-28T00:08:54.407441+00:00"
   },
   {
+    "title": "Senior AI/ML Engineer",
+    "company": "HCLTech",
+    "url": "https://www.linkedin.com/jobs/view/4505064896",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 57,
+    "reason": "Biggest gap: there is no job description, so seniority, day-to-day scope, and whether this is actually a hands-on LLM/automation build role are unclear, which caps confidence and fit. On the plus side, Damilola is a strong hands-on AI automation builder with multi-agent orchestration, LLM pipelines, integrations, and client delivery experience that aligns well with practical engineering work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+  },
+  {
+    "title": "Senior AI Architect",
+    "company": "Ericsson",
+    "url": "https://www.linkedin.com/jobs/view/4490918101",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 57,
+    "reason": "Biggest gap: this is a Senior AI Architect role with no description, so seniority and exact scope are unclear and the posting is capped at 60 by default. Fit is still decent because Damilola has strong hands-on experience building LLM automations, multi-agent workflows, RAG pipelines, and API integrations that align with architect-level implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+  },
+  {
     "title": "AI & Operations Specialist",
     "company": "Wendt Partners",
     "url": "https://www.linkedin.com/jobs/view/4505010513",
@@ -156,6 +188,22 @@
     "score": 57,
     "reason": "Biggest gap: this role is an operations-heavy generalist job with recruitment, contracts, compliance, HR/admin, and a fixed 8 AM–5 PM U.S. Eastern schedule, so it is not mainly a hands-on AI/building role and the hours are awkward for UTC+1. Fit is decent on HubSpot, workflow automation, systems thinking, SOPs, and clear stakeholder communication, so Damilola could handle the AI/automation and some ops work, but the broader operations/compliance exposure appears lighter than the role expects.",
     "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "Senior Machine Learning Engineer",
+    "company": "Nicoll Curtin",
+    "url": "https://www.linkedin.com/jobs/view/4507060049",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role, which often implies deeper traditional ML/model-building experience than Damilola’s current focus on LLM automation, orchestration, and integrations; plus the posting has no description, which limits confidence. Fit is still decent for applied AI automation work because he has strong hands-on experience with LLMs, agentic workflows, RAG, evaluation, and client-delivered production automations. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
   },
   {
     "title": "Senior People Intelligence, Automation & AI Specialist",
@@ -265,6 +313,22 @@
     "score": 52,
     "reason": "Biggest gap: this is a 4-6 year industrial automation/SCADA role in regulated pharmaceutical manufacturing, and Damilola has strong automation and integration experience but no proven SCADA, PLC, OPC-UA, Kepware, or CSV/GMP background. Fit: his Python, REST/API integration, dashboards, troubleshooting, and system-automation work translate well to the IT/OT and scripting parts, but the core daily industrial automation stack is outside his current track.",
     "scraped_at": "2026-12-28T15:09:20.410359+00:00"
+  },
+  {
+    "title": "Partner Management Senior Specialist - AI Expertise",
+    "company": "SAP",
+    "url": "https://www.linkedin.com/jobs/view/4489798771",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 50,
+    "reason": "Biggest gap: this is a senior SAP Partner Management specialist role, which reads more like partner/process management than a hands-on LLM automation builder role, and the lack of a description makes the technical fit unclear. Damilola’s strengths in agentic automation, integrations, and AI workflow building are relevant, but the likely seniority/role type mismatch caps the fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
   },
   {
     "title": "Senior Developer (f/m/d) - Industry AI Utilities (Metering) / St. Ingbert",
