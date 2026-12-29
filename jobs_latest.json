@@ -1,5 +1,21 @@
 [
   {
+    "title": "Senior AI Engineer",
+    "company": "Jobgether",
+    "url": "https://www.linkedin.com/jobs/view/4505861170",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is that the posting has no description, so the role scope, stack, and seniority expectations are unclear and must be capped at 60. Fit-wise, Damilola is a strong hands-on builder for LLM automation, multi-agent orchestration, RAG, integrations, and client-facing delivery, which aligns well if this Senior AI Engineer role is primarily shipping agentic systems rather than research or heavy ML engineering. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
+  },
+  {
     "title": "Python & AI Software Developer (m/w/d)",
     "company": "Bank11 für Privatkunden und Handel GmbH",
     "url": "https://www.linkedin.com/jobs/view/4505043683",
@@ -46,6 +62,38 @@
     "score": 60,
     "reason": "Biggest gap: the role has no description, so the real scope, tools, and seniority are unknown and I can’t justify a higher score. Fit-wise, Damilola is strong for hands-on GenAI/agent and automation work, with proven multi-agent orchestration, LLM pipelines, and integration experience that likely maps well if this is a building role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T12:09:09.894101+00:00"
+  },
+  {
+    "title": "Senior AI & RAG Engineer (m/w/d) in Frankfurt (Main)",
+    "company": "Deloitte",
+    "url": "https://www.linkedin.com/jobs/view/4490434250",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that Deloitte’s role has no description, so the actual seniority, domain depth, and daily stack are unknown; under the rules this caps the score at 60. Fit-wise, Damilola is a strong hands-on builder for AI automation, LLM orchestration, RAG, and multi-agent systems, so if the role is truly implementation-focused he could contribute well. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
+  },
+  {
+    "title": "Forward Deployed Engineer, Agentic Platform",
+    "company": "Cohere",
+    "url": "https://www.linkedin.com/jobs/view/4418854672",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that Cohere’s Forward Deployed Engineer role may require more senior, customer-facing platform deployment experience than Damilola’s current independent automation work, and the posting has no description to confirm the exact build scope. That said, his hands-on experience with LLM orchestration, multi-agent systems, RAG, APIs, n8n, and production automations is a strong technical fit for an agentic platform builder. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
     "title": "Softwareentwickler / Full Stack AI Engineer (m/w/d)",
@@ -331,20 +379,20 @@
     "scraped_at": "2026-12-29T18:19:46.573985+00:00"
   },
   {
-    "title": "Senior Developer (f/m/d) - Industry AI Utilities (Metering) / St. Ingbert",
-    "company": "SAP",
-    "url": "https://www.linkedin.com/jobs/view/4464894481",
+    "title": "Senior AI Engineer",
+    "company": "edari",
+    "url": "https://www.linkedin.com/jobs/view/4507021109",
     "description": "",
-    "location": "Germany",
+    "location": "United Arab Emirates",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 45,
-    "reason": "Biggest gap: this is a Senior Developer role at SAP with no job description, so the actual stack and scope are unclear and the title suggests a likely seniority/enterprise-product bar above a typical automation-builder profile. Fit is moderate because Damilola is strong in hands-on AI automation, LLM orchestration, integrations, and workflow systems, but the SAP-specific environment and the no-description constraint cap confidence and the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-27T21:09:34.211941+00:00"
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 48,
+    "reason": "Biggest gap is that the role is Senior AI Engineer with no description available, so the true scope, seniority expectations, and daily stack are unclear and capped at 60. Fit-wise, Damilola is strong on hands-on LLM automation, multi-agent orchestration, integrations, and production workflows, but the missing role details make this a cautious mid-range match rather than a confident senior fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
     "title": "AI Safety Evaluator – Japanese",
