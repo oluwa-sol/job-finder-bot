@@ -1,5 +1,21 @@
 [
   {
+    "title": "Python & AI Software Developer (m/w/d)",
+    "company": "Bank11 für Privatkunden und Handel GmbH",
+    "url": "https://www.linkedin.com/jobs/view/4505043683",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: there is no job description, so the actual stack, level of hands-on building, and whether it is a Python/AI engineering role versus a broader platform or internal-tool role are unknown. Fit-wise, Damilola matches well on AI automation, LLM orchestration, integrations, and shipping production workflows, but the missing description caps confidence and keeps this at a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T12:09:59.764782+00:00"
+  },
+  {
     "title": "Applied AI Engineer – Industrielles Fine-Tuning (m/w/d)",
     "company": "Reply",
     "url": "https://www.linkedin.com/jobs/view/4504799117",
@@ -30,6 +46,22 @@
     "score": 60,
     "reason": "Biggest gap: the role has no description, so the real scope, tools, and seniority are unknown and I can’t justify a higher score. Fit-wise, Damilola is strong for hands-on GenAI/agent and automation work, with proven multi-agent orchestration, LLM pipelines, and integration experience that likely maps well if this is a building role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T12:09:09.894101+00:00"
+  },
+  {
+    "title": "Softwareentwickler / Full Stack AI Engineer (m/w/d)",
+    "company": "Instaffo",
+    "url": "https://www.linkedin.com/jobs/view/4468233141",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is the missing job description, so the actual stack, scope, and seniority are unknown and the score is capped at 60. On fit, Damilola aligns well with hands-on AI automation, LLM orchestration, and integration work, so this is plausibly relevant if the role is building full-stack AI systems rather than general software development. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-29T12:09:59.764782+00:00"
   },
   {
     "title": "(Senior) AI Engineer GenAI (m/w/d)",
@@ -235,22 +267,6 @@
     "score": 55,
     "reason": "Biggest gap: the role is titled Senior Agentic AI Developer, but there is no job description, so seniority, stack, and hands-on scope are unknown and the posting is capped at 60. Fit is still decent because Damilola directly builds LLM agents, automations, and integrations with n8n, Claude/OpenAI, LangChain, and API/webhook workflows in production. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-27T13:42:09.915869+00:00"
-  },
-  {
-    "title": "Solutions Architect - AI Factory, South Africa",
-    "company": "NVIDIA",
-    "url": "https://www.linkedin.com/jobs/view/4471964842",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a senior Solutions Architect role at NVIDIA with no description available, so the real scope, required years, and whether it is hands-on building vs pre-sales/architecture are unclear; that caps confidence and fit. On the positive side, Damilola is a strong match for LLM automation, multi-agent orchestration, integrations, and client-facing solution delivery, but the missing role detail and likely seniority keep this at a mid-range score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-27T12:09:23.749253+00:00"
   },
   {
     "title": "Automation Engineer",
