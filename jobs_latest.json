@@ -1,5 +1,21 @@
 [
   {
+    "title": "Forward Deployed Engineer (Client-Facing AI Software Engineer)",
+    "company": "RedTech Recruitment",
+    "url": "https://www.linkedin.com/jobs/view/4504202639",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: the posting has no description, so the exact stack, seniority, and day-to-day scope are unknown; that hard-caps confidence and makes it hard to verify this is a hands-on AI build role rather than a broader client-facing consulting position. Fit is still solid for a Forward Deployed Engineer because Damilola has strong experience shipping LLM automations, multi-agent workflows, integrations, and stakeholder training, which aligns well with client-facing implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T00:13:11.855820+00:00"
+  },
+  {
     "title": "Senior AI Engineer",
     "company": "Jobgether",
     "url": "https://www.linkedin.com/jobs/view/4505861170",
@@ -175,22 +191,6 @@
     "scraped_at": "2026-12-28T01:25:24.016961+00:00"
   },
   {
-    "title": "AI Engineer (up to £130k)",
-    "company": "Dex",
-    "url": "https://www.linkedin.com/jobs/view/4506631344",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that the posting has no description, so the exact stack, scope, and seniority are unknown; that caps confidence and fit. On the plus side, this looks like a hands-on AI engineering role and Damilola is well aligned with LLM orchestration, multi-agent systems, RAG, and automation/integration work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-28T00:08:54.407441+00:00"
-  },
-  {
     "title": "Senior AI/ML Engineer",
     "company": "HCLTech",
     "url": "https://www.linkedin.com/jobs/view/4505064896",
@@ -331,22 +331,6 @@
     "score": 55,
     "reason": "Biggest gap is seniority/title: this is a Senior AI Engineer role, which may imply broader product-level ownership and deeper engineering depth than Damilola has evidenced, and the posting has no description so scope is unclear. Fit is otherwise solid for hands-on LLM automation, agent orchestration, RAG, integrations, and shipped client systems, so it lands as a good but capped match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T21:08:20.545047+00:00"
-  },
-  {
-    "title": "Software Engineer, AI - London (up to £170k)",
-    "company": "Dex",
-    "url": "https://www.linkedin.com/jobs/view/4506643007",
-    "description": "",
-    "location": "United Kingdom",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is the missing job description, so seniority, scope, and whether this is truly a hands-on AI building role are unknown; that caps confidence and fit. Technically, Damilola is strong for AI automation, LLM orchestration, agents, and integrations, which aligns well if Dex is building agentic products, but the role cannot score above the no-description limit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-28T00:08:54.407441+00:00"
   },
   {
     "title": "Automation Engineer",
