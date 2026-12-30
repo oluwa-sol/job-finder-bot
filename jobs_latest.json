@@ -285,6 +285,22 @@
     "scraped_at": "2026-12-29T00:09:37.442513+00:00"
   },
   {
+    "title": "Senior AI Engineer – Azure AI Foundry",
+    "company": "Avanade",
+    "url": "https://www.linkedin.com/jobs/view/4500035712",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is seniority and role ambiguity: this is a Senior Azure AI Engineer role with no description, so there’s no evidence it is mainly the kind of hands-on LLM automation/building work Damilola does today. Fit is moderate because his experience with LLM orchestration, agentic systems, RAG, APIs, and automation platforms aligns well with practical AI integration work, but Azure AI Foundry-specific depth and enterprise Azure stack experience are not shown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T21:14:43.207734+00:00"
+  },
+  {
     "title": "AI IP Architect",
     "company": "Version 1",
     "url": "https://www.linkedin.com/jobs/view/4497431168",
@@ -460,22 +476,6 @@
     "scraped_at": "2026-12-28T22:47:12.936987+00:00"
   },
   {
-    "title": "Senior AI Engineer",
-    "company": "Birbal AI",
-    "url": "https://www.linkedin.com/jobs/view/4504784946",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is seniority/title: this is a Senior AI Engineer role, which may imply broader product-level ownership and deeper engineering depth than Damilola has evidenced, and the posting has no description so scope is unclear. Fit is otherwise solid for hands-on LLM automation, agent orchestration, RAG, integrations, and shipped client systems, so it lands as a good but capped match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-28T21:08:20.545047+00:00"
-  },
-  {
     "title": "Partner Management Senior Specialist - AI Expertise",
     "company": "SAP",
     "url": "https://www.linkedin.com/jobs/view/4489798771",
@@ -508,6 +508,22 @@
     "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
+    "title": "AI Full-Stack Engineer - Corporate Information System - CIS",
+    "company": "ByteDance",
+    "url": "https://www.linkedin.com/jobs/view/4499773963",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 45,
+    "reason": "Biggest gap is the role is undefined, and by policy a posting with no description is capped at 60, so there is not enough evidence this is a hands-on LLM/automation build role Damilola can directly assess. Fit-wise, his background in agentic workflows, LLM orchestration, and integrations aligns with the likely corporate systems automation space, but seniority and core stack requirements are unknown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T21:14:43.207734+00:00"
+  },
+  {
     "title": "AI Safety Evaluator – Japanese",
     "company": "Deccan AI",
     "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
@@ -521,20 +537,6 @@
     "score": 38,
     "reason": "Biggest gap: this role requires native/near-native Japanese and currently residing in Taguig, Philippines, which Damilola does not appear to meet, so the job is effectively location/language-gated. Fit-wise, the work is AI safety evaluation focused on Japanese-language memory, sensitive data, and structured feedback rather than hands-on building; while his LLM and evaluation experience is relevant, the role is not a match for his current profile or remote setup.",
     "scraped_at": "2026-12-29T00:09:37.442513+00:00"
-  },
-  {
-    "title": "Senior AI Engineer (SLMs, LLMs, Agentic) - Road & Transport use cases - up to 450K AED",
-    "company": "datavruti",
-    "url": "https://www.linkedin.com/jobs/view/4505571816",
-    "description": "Hiring For: A UAE based early-stage AI engineering and consulting business, founded by industry veterans with deep global enterprise and consulting experience, a track record of leading multi-million-dollar transformation programmes, and expertise in building specialist Data & AI delivery teams.Role: Senior AI Engineer (SLMs, LLMs, Agentic) - Road & Transport use casesPositions: 1Experience: 3 to 10 years (not a strict screening criterion, as long as you’ve done relevant work)Type: Full-time, permanentLocation: UAE (Dubai / Abu Dhabi)Salary: Based on experience - AED 250K - 450K annually Fixed + VariableNotice: 30-45 days (including relocation)IMPORTANT: Please apply only if:Comfortable to relocate to the UAE (relocation assistance will be provided).Have worked on complex use cases in roads, transportation and safety.Key Requirements:Our client is looking for a Senior AI Engineer who has worked on building and deploying AI solutions in AT LEAST ONE use case in roads & transportation - examples include:Road & Traffic Safety: AI solutions for identifying speeding, unsafe lane changes, wrong-side driving, traffic violations, dangerous driving patterns and accident-prone situations.Fleet & Driver Safety: AI-powered monitoring of commercial vehicle or bus fleets, driver behaviour, fatigue detection, vehicle movement and safety compliance.Video & Image Intelligence: Solutions analysing CCTV, highway cameras, dashcam or vehicle-mounted camera feeds to detect, track and interpret vehicles, pedestrians, road conditions and safety incidents.Connected Vehicles & Sensor Intelligence: Solutions combining GPS, telematics, vehicle sensors, IoT and video data to identify anomalies, predict risks and improve road safety.Intelligent Transport Systems: AI-powered platforms for traffic monitoring, incident detection, highway surveillance, traffic flow analysis and transport infrastructure management.Technical experience:Hands-on experience applying AI/ML, computer vision, deep learning, multimodal AI or other relevant techniques to the above use cases.Experience working with LLMs, SLMs, open-weight models or agentic AI where relevant to the solution.Experience deploying AI solutions in production, preferably on-premise or in private cloud environments.Strong Python and practical AI engineering skills, with experience integrating models into real-world applications and operational systems. Show more Show less",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "remote_verdict": "sponsored",
-    "remote_note": "visa sponsorship or relocation offered (United Arab Emirates)",
-    "score": 38,
-    "reason": "Biggest gap: this role explicitly requires prior work in roads/transportation, safety, CCTV/video intelligence, or connected vehicle/IoT systems, and Damilola’s experience is strong in LLM automation but not in that domain or in computer vision/sensor-heavy production systems. Fit: he does match the hands-on AI engineering/agentic automation side and has deployed real-world systems with Python, APIs, and orchestration, but the domain mismatch and seniority expectation make this a partial rather than strong fit.",
-    "scraped_at": "2026-12-28T21:08:20.545047+00:00"
   },
   {
     "title": "AI Safety Evaluator – Spanish (Mexico)",
