@@ -1,6 +1,21 @@
 [
   {
     "title": "AI Engineer",
+    "company": "Call a Human",
+    "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer",
+    "description": "Your friends are tired of hearing about what you built with Claude. We want to see it. Call a Human gives companies their own fractional AI engineer, on call from inside Claude. You get to be that dedicated engineer for a group of our customers. They call you when they're stuck, have an idea, or want to talk through building internal tools, skills, automations and agents. Your job is to find the problem, sketch out the system, and build it with their team. WHAT YOU WILL BUILD Company brains. Every new customer starts with one, built on top of HQ. It holds the full context of the business, so Claude, their agents, automations and workflows can actually use it Skills, plugins, automations, workflows and agents Operations, growth and marketing systems: lead research, outreach, scraping, sales enablement, CRMs and other internal tools Connections between the tools a company already uses THIS IS YOU You are fluent in Claude and Claude Code, and use them every day You think in systems, and are comfortable running multiple agents at a time You can take a vague wish, outline it, and ship a useful first version You follow the top AI builders closely, and try what they share You explain your work in clear, fluent spoken English THE DEAL Earn up to $120K USD per year, plus performance bonuses Start part-time on a fractional basis, then scale up to full-time hours as we add customers Independent contractor, paid twice a month, never by the hour 100% remote, Monday to Friday, 9 to 5 US Eastern HOW WE HIRE 1. A short application with recent projects and a 2-minute Loom video in English. No resume needed 2. A call with our founder 3. A paid trial with us 4. You start getting customers Originally posted on Himalayas\nTimezone restriction: 14",
+    "location": "Remote",
+    "posted": "Wed, 30 Dec 2026 17:52:42 GMT",
+    "source": "Himalayas",
+    "age_days": 0.0,
+    "remote_verdict": "unverified",
+    "remote_note": "remote stated, hiring geography not stated",
+    "score": 91,
+    "reason": "Biggest gap: the role is explicitly centered on Claude/Claude Code and customer-facing system design, and Damilola’s profile doesn’t show direct Claude Code depth or experience working inside a productized consulting motion, which may matter in the trial. Fit is very strong because he already builds the exact kind of LLM agent, automation, RAG, and integration systems this job wants, ships multi-agent workflows with real business outcomes, and can explain and train non-technical stakeholders in clear English.",
+    "scraped_at": "2026-12-30T18:14:45.992289+00:00"
+  },
+  {
+    "title": "AI Engineer",
     "company": "ANVA",
     "url": "https://www.linkedin.com/jobs/view/4505096237",
     "description": "",
@@ -78,6 +93,22 @@
     "score": 60,
     "reason": "Biggest gap is the complete lack of a job description, so the role could involve industrial fine-tuning, ML research, or domain-specific applied AI work beyond his proven automation/agent-building scope. That said, his hands-on experience with LLM orchestration, multi-agent systems, RAG, validation, and production automations is a solid fit for an applied AI engineering role if the work is mainly building and integrating LLM systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-28T22:47:12.936987+00:00"
+  },
+  {
+    "title": "Senior Software Engineer (AI & Prototyping)",
+    "company": "Bentley Systems",
+    "url": "https://www.linkedin.com/jobs/view/4504469625",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role is titled Senior Software Engineer, and with no description available it likely implies broader product engineering depth and senior-level scope that is not fully evidenced here, so the score is capped at 60. Fit is still decent because Damilola is a hands-on builder with strong AI automation, LLM orchestration, integrations, and shipped multi-agent systems, which could transfer well to prototyping and applied AI work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T18:14:45.992289+00:00"
   },
   {
     "title": "Software Engineer – Machine Learning (AI Training)",
@@ -252,6 +283,22 @@
     "score": 57,
     "reason": "Biggest gap: this role is an operations-heavy generalist job with recruitment, contracts, compliance, HR/admin, and a fixed 8 AM–5 PM U.S. Eastern schedule, so it is not mainly a hands-on AI/building role and the hours are awkward for UTC+1. Fit is decent on HubSpot, workflow automation, systems thinking, SOPs, and clear stakeholder communication, so Damilola could handle the AI/automation and some ops work, but the broader operations/compliance exposure appears lighter than the role expects.",
     "scraped_at": "2026-12-29T00:09:37.442513+00:00"
+  },
+  {
+    "title": "AI IP Architect",
+    "company": "Version 1",
+    "url": "https://www.linkedin.com/jobs/view/4497431168",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the missing job description, which caps confidence and suggests this may be a senior architecture role rather than a hands-on automation build role. Fit is otherwise decent for AI systems/LLM orchestration, integrations, and agentic workflows, but the likely seniority and unclear stack keep it at a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T18:14:45.992289+00:00"
   },
   {
     "title": "GenAI Engineer - Asset Reuse Team",
