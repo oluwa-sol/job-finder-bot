@@ -80,20 +80,20 @@
     "scraped_at": "2026-12-28T22:47:12.936987+00:00"
   },
   {
-    "title": "AI Engineer - Gen AI & KI-Agenten",
-    "company": "Apleona Italy",
-    "url": "https://www.linkedin.com/jobs/view/4504776748",
+    "title": "Full-Stack Software Engineer (Business Applications, AI & IoT)",
+    "company": "Pedigri Technologies",
+    "url": "https://www.linkedin.com/jobs/view/4507380091",
     "description": "",
-    "location": "Germany",
+    "location": "United Arab Emirates",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap: the role has no description, so the real scope, tools, and seniority are unknown and I can’t justify a higher score. Fit-wise, Damilola is strong for hands-on GenAI/agent and automation work, with proven multi-agent orchestration, LLM pipelines, and integration experience that likely maps well if this is a building role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-28T12:09:09.894101+00:00"
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so the actual stack, scope, and seniority are unknown, which forces a conservative cap. Fit-wise, Damilola is a strong hands-on builder for AI automations, integrations, and business applications, but this title could also hide broader full-stack or IoT expectations beyond his proven LLM/workflow focus. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T12:13:43.716675+00:00"
   },
   {
     "title": "Senior AI & RAG Engineer (m/w/d) in Frankfurt (Main)",
