@@ -1,5 +1,21 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "ANVA",
+    "url": "https://www.linkedin.com/jobs/view/4505096237",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is specifically an LLM-agent/automation build role, which caps the score despite ANVA being in the AI space. Fit is still solid for a hands-on AI Engineer given Damilola’s recent experience shipping agentic workflows, LLM orchestration, RAG, integrations, and automation systems end to end. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-30T06:55:55.217083+00:00"
+  },
+  {
     "title": "Forward Deployed Engineer (Client-Facing AI Software Engineer)",
     "company": "RedTech Recruitment",
     "url": "https://www.linkedin.com/jobs/view/4504202639",
