@@ -2,32 +2,32 @@
   "remotive": {
     "count": 0,
     "status": "empty",
-    "seconds": 0.2
+    "seconds": 0.1
   },
   "wwr": {
-    "count": 37,
+    "count": 35,
     "status": "ok",
-    "seconds": 1.2
+    "seconds": 1.5
   },
   "remoteok": {
-    "count": 11,
+    "count": 10,
     "status": "ok",
-    "seconds": 0.5
+    "seconds": 0.6
   },
   "arbeitnow": {
-    "count": 2,
+    "count": 1,
     "status": "ok",
-    "seconds": 0.3
+    "seconds": 0.4
   },
   "jobicy": {
-    "count": 9,
+    "count": 14,
     "status": "ok",
-    "seconds": 4.6
+    "seconds": 5.3
   },
   "himalayas": {
-    "count": 3,
+    "count": 4,
     "status": "ok",
-    "seconds": 0.5
+    "seconds": 0.6
   },
   "workingnomads": {
     "count": 5,
@@ -35,28 +35,28 @@
     "seconds": 0.4
   },
   "linkedin": {
-    "count": 6,
+    "count": 4,
     "status": "ok",
-    "seconds": 490.4
+    "seconds": 511.8
   },
   "linkedin_sponsored": {
     "count": 6,
     "status": "ok",
-    "seconds": 183.2
+    "seconds": 179.1
   },
   "company_boards": {
-    "count": 456,
+    "count": 454,
     "status": "ok",
-    "seconds": 11.3
+    "seconds": 14.4
   },
   "hn_hiring": {
     "count": 53,
     "status": "ok",
-    "seconds": 7.7
+    "seconds": 1.0
   },
   "_visa_digest": {
     "last_sent": "2026-12-30T06:10:09.883817+00:00",
-    "runs": 4,
-    "posts": 2389
+    "runs": 5,
+    "posts": 2975
   }
 }
