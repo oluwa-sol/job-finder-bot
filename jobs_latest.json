@@ -127,9 +127,9 @@
     "scraped_at": "2026-12-30T00:13:11.855820+00:00"
   },
   {
-    "title": "Senior AI Engineer",
-    "company": "Jobgether",
-    "url": "https://www.linkedin.com/jobs/view/4505861170",
+    "title": "Forward Deployed AI Engineer, United Arab Emirates - BCG X",
+    "company": "BCG X",
+    "url": "https://www.linkedin.com/jobs/view/4390743994",
     "description": "",
     "location": "United Arab Emirates",
     "posted": "",
@@ -138,9 +138,25 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is that the posting has no description, so the role scope, stack, and seniority expectations are unclear and must be capped at 60. Fit-wise, Damilola is a strong hands-on builder for LLM automation, multi-agent orchestration, RAG, integrations, and client-facing delivery, which aligns well if this Senior AI Engineer role is primarily shipping agentic systems rather than research or heavy ML engineering. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
+    "score": 58,
+    "reason": "Biggest gap is that BCG X Forward Deployed roles often skew toward senior client-facing consulting delivery and broad enterprise transformation, while the posting has no description so the exact hands-on building scope is unclear. That said, Damilola fits the core LLM automation/agentic integration work very well with multi-agent systems, n8n, RAG, orchestration, validation, and stakeholder training, so this is a solid but capped technical match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T21:18:39.713871+00:00"
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Revolut",
+    "url": "https://www.linkedin.com/jobs/view/4474625005",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so the actual scope, stack, and seniority are unknown, and that caps confidence heavily. Fit-wise, Damilola is a strong hands-on Applied AI builder for LLM orchestration, agents, automations, and integrations, which aligns well if this role is implementation-focused rather than research or platform-heavy. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T21:18:39.713871+00:00"
   },
   {
     "title": "Senior Software Engineer – AI Workflow Optimisation",
@@ -317,38 +333,6 @@
     "score": 58,
     "reason": "Biggest gap: the role has no description, so the actual stack, scope, and seniority are unknown, which forces a conservative cap. Fit-wise, Damilola is a strong hands-on builder for AI automations, integrations, and business applications, but this title could also hide broader full-stack or IoT expectations beyond his proven LLM/workflow focus. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-30T12:13:43.716675+00:00"
-  },
-  {
-    "title": "Senior AI & RAG Engineer (m/w/d) in Frankfurt (Main)",
-    "company": "Deloitte",
-    "url": "https://www.linkedin.com/jobs/view/4490434250",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that Deloitte’s role has no description, so the actual seniority, domain depth, and daily stack are unknown; under the rules this caps the score at 60. Fit-wise, Damilola is a strong hands-on builder for AI automation, LLM orchestration, RAG, and multi-agent systems, so if the role is truly implementation-focused he could contribute well. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
-  },
-  {
-    "title": "Forward Deployed Engineer, Agentic Platform",
-    "company": "Cohere",
-    "url": "https://www.linkedin.com/jobs/view/4418854672",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that Cohere’s Forward Deployed Engineer role may require more senior, customer-facing platform deployment experience than Damilola’s current independent automation work, and the posting has no description to confirm the exact build scope. That said, his hands-on experience with LLM orchestration, multi-agent systems, RAG, APIs, n8n, and production automations is a strong technical fit for an agentic platform builder. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
     "title": "Senior Software Engineer – Automation & Platforms (m/w/d)",
@@ -559,6 +543,22 @@
     "scraped_at": "2026-12-30T03:14:26.149200+00:00"
   },
   {
+    "title": "Software Engineer Java & AI (m/w/d) Vollzeit / Teilzeit",
+    "company": "RIWA GmbH",
+    "url": "https://www.linkedin.com/jobs/view/4507565754",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 52,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM automation/integration build role like Damilola’s work, and the hard cap for missing description limits it to 60. Fit is otherwise decent for Java plus AI-adjacent engineering because he has strong automation, API orchestration, and agentic workflow experience, but the Java requirement is only partially evidenced and seniority/actual scope are unclear. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T21:18:39.713871+00:00"
+  },
+  {
     "title": "Machine Learning Engineer",
     "company": "Alignerr",
     "url": "https://www.linkedin.com/jobs/view/4507554676",
@@ -573,22 +573,6 @@
     "score": 52,
     "reason": "Biggest gap: this is titled Machine Learning Engineer, and with no description available there is no evidence it is a hands-on LLM/automation build role, so the safest cap is 60 and the ML/research ambiguity keeps it conservative. Fit-wise, Damilola is strong on practical AI automation, LLM orchestration, and integrations, but the role could easily be more model-training/research oriented than his current profile. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T18:19:58.134225+00:00"
-  },
-  {
-    "title": "Senior AI Engineer",
-    "company": "edari",
-    "url": "https://www.linkedin.com/jobs/view/4507021109",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 48,
-    "reason": "Biggest gap is that the role is Senior AI Engineer with no description available, so the true scope, seniority expectations, and daily stack are unclear and capped at 60. Fit-wise, Damilola is strong on hands-on LLM automation, multi-agent orchestration, integrations, and production workflows, but the missing role details make this a cautious mid-range match rather than a confident senior fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
     "title": "AI Full-Stack Engineer - Corporate Information System - CIS",
