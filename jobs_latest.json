@@ -143,6 +143,38 @@
     "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
+    "title": "Senior Software Engineer – AI Workflow Optimisation",
+    "company": "Arm",
+    "url": "https://www.linkedin.com/jobs/view/4490860340",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is seniority: this is a Senior Software Engineer role at Arm, while Damilola’s experience is relatively recent and centered on independent automation/integration work rather than years of broad software engineering in a large-scale enterprise environment. Fit is still solid on the technical side because the role appears to favor AI workflow optimization, and his hands-on experience with LLM orchestration, multi-agent systems, n8n, APIs, and automation pipelines aligns well with the likely core work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T18:19:58.134225+00:00"
+  },
+  {
+    "title": "Machine Learning Engineer Degree Apprentice",
+    "company": "Lucy Group Ltd",
+    "url": "https://www.linkedin.com/jobs/view/4498376804",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Machine Learning Engineer Degree Apprentice role with no description available, so the actual work could involve core ML engineering, model training, or apprenticeship-level responsibilities that may not align with Damilola’s seniority. Fit-wise, he is strong on hands-on automation, LLM orchestration, RAG, integrations, and client delivery, but the lack of detail and the apprentice/title mismatch keep this below a strong match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T18:19:58.134225+00:00"
+  },
+  {
     "title": "AI-ontwikkelaar – ontwikkeling en implementatie AI-toepassingen",
     "company": "Delta Solutions",
     "url": "https://www.linkedin.com/jobs/view/4507533304",
@@ -335,9 +367,9 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
-    "title": "Senior AI/ML Engineer",
-    "company": "HCLTech",
-    "url": "https://www.linkedin.com/jobs/view/4505064896",
+    "title": "AI Engineer (all genders)",
+    "company": "PRODYNA",
+    "url": "https://www.linkedin.com/jobs/view/4447124552",
     "description": "",
     "location": "United Kingdom",
     "posted": "",
@@ -346,14 +378,14 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 57,
-    "reason": "Biggest gap: there is no job description, so seniority, day-to-day scope, and whether this is actually a hands-on LLM/automation build role are unclear, which caps confidence and fit. On the plus side, Damilola is a strong hands-on AI automation builder with multi-agent orchestration, LLM pipelines, integrations, and client delivery experience that aligns well with practical engineering work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+    "score": 55,
+    "reason": "Biggest gap is the complete lack of a job description, so the role could involve seniority, stack, or responsibilities that do not match Damilola’s hands-on automation focus; per the posting constraint, this caps the score at 60. Fit-wise, if PRODYNA is seeking an AI Engineer for building LLM-driven automations, integrations, and agentic workflows, Damilola is technically strong with relevant delivery across n8n, Claude/OpenAI, LangChain, RAG, and production client systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T18:19:58.134225+00:00"
   },
   {
-    "title": "Senior AI Architect",
-    "company": "Ericsson",
-    "url": "https://www.linkedin.com/jobs/view/4490918101",
+    "title": "Senior Machine Learning Engineer",
+    "company": "Alignerr",
+    "url": "https://www.linkedin.com/jobs/view/4507570036",
     "description": "",
     "location": "Ireland",
     "posted": "",
@@ -362,9 +394,9 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 57,
-    "reason": "Biggest gap: this is a Senior AI Architect role with no description, so seniority and exact scope are unclear and the posting is capped at 60 by default. Fit is still decent because Damilola has strong hands-on experience building LLM automations, multi-agent workflows, RAG pipelines, and API integrations that align with architect-level implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+    "score": 55,
+    "reason": "Biggest gap: the role is Senior Machine Learning Engineer with no description available, so the actual scope may involve ML model training/research or broader engineering depth that isn't evidenced here; the lack of detail also forces a conservative cap. Fit: Damilola is a strong hands-on builder for LLM orchestration, agentic automation, RAG, and API integrations, which maps well if this is an applied ML/LLM systems role rather than core research. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T18:19:58.134225+00:00"
   },
   {
     "title": "(Senior) AI Engineer - Co-Innovation Programs (m/w/d)",
@@ -527,9 +559,9 @@
     "scraped_at": "2026-12-30T03:14:26.149200+00:00"
   },
   {
-    "title": "Senior Machine Learning Engineer",
-    "company": "Nicoll Curtin",
-    "url": "https://www.linkedin.com/jobs/view/4507060049",
+    "title": "Machine Learning Engineer",
+    "company": "Alignerr",
+    "url": "https://www.linkedin.com/jobs/view/4507554676",
     "description": "",
     "location": "Ireland",
     "posted": "",
@@ -538,41 +570,9 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: this is a Senior Machine Learning Engineer role, which often implies deeper traditional ML/model-building experience than Damilola’s current focus on LLM automation, orchestration, and integrations; plus the posting has no description, which limits confidence. Fit is still decent for applied AI automation work because he has strong hands-on experience with LLMs, agentic workflows, RAG, evaluation, and client-delivered production automations. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
-  },
-  {
-    "title": "Senior People Intelligence, Automation & AI Specialist",
-    "company": "Envalior",
-    "url": "https://www.linkedin.com/jobs/view/4491121798",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role is Senior/likely broad people-intelligence work with no description available, so the real scope may lean into enterprise HR/people systems and senior cross-functional ownership beyond Damilola’s current client-built automation profile. Fit-wise, he is a strong hands-on builder for LLM orchestration, automations, and integrations, but the missing job details and seniority ceiling keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T17:33:30.928207+00:00"
-  },
-  {
-    "title": "Partner Management Senior Specialist - AI Expertise",
-    "company": "SAP",
-    "url": "https://www.linkedin.com/jobs/view/4489798771",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 50,
-    "reason": "Biggest gap: this is a senior SAP Partner Management specialist role, which reads more like partner/process management than a hands-on LLM automation builder role, and the lack of a description makes the technical fit unclear. Damilola’s strengths in agentic automation, integrations, and AI workflow building are relevant, but the likely seniority/role type mismatch caps the fit. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+    "score": 52,
+    "reason": "Biggest gap: this is titled Machine Learning Engineer, and with no description available there is no evidence it is a hands-on LLM/automation build role, so the safest cap is 60 and the ML/research ambiguity keeps it conservative. Fit-wise, Damilola is strong on practical AI automation, LLM orchestration, and integrations, but the role could easily be more model-training/research oriented than his current profile. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T18:19:58.134225+00:00"
   },
   {
     "title": "Senior AI Engineer",
