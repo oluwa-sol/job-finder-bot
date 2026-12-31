@@ -15,6 +15,38 @@
     "scraped_at": "2026-12-30T18:14:45.992289+00:00"
   },
   {
+    "title": "Senior AI/ML Engineer (F567FA0)",
+    "company": "Referment",
+    "url": "https://www.linkedin.com/jobs/view/4507565724",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is that the role has no description, so the actual stack, scope, and whether it is a true hands-on LLM/automation build role are unknown, which caps confidence and fit. Still, Damilola matches the likely senior applied-AI engineering profile well through multi-agent systems, LLM orchestration, RAG, automation pipelines, and client-facing delivery of production workflows. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T09:15:30.748272+00:00"
+  },
+  {
+    "title": "Senior AI Engineer",
+    "company": "Hays",
+    "url": "https://www.linkedin.com/jobs/view/4505371941",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: there is no job description, so the actual scope, seniority, and day-to-day stack are unknown and this hard-caps the score. Fit-wise, the title suggests senior AI engineering and Damilola is strong in hands-on LLM orchestration, agents, automations, and integrations, so he could likely contribute well if the role is build-focused. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T09:15:30.748272+00:00"
+  },
+  {
     "title": "KI- und Automation Engineer m/w/d",
     "company": "TAG Immobilien AG",
     "url": "https://www.linkedin.com/jobs/view/4505370139",
@@ -109,6 +141,22 @@
     "score": 60,
     "reason": "Biggest gap: there is no job description, so the actual stack, level of hands-on building, and whether it is a Python/AI engineering role versus a broader platform or internal-tool role are unknown. Fit-wise, Damilola matches well on AI automation, LLM orchestration, integrations, and shipping production workflows, but the missing description caps confidence and keeps this at a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-29T12:09:59.764782+00:00"
+  },
+  {
+    "title": "Senior GenAI Engineer (UK)",
+    "company": "Pigment",
+    "url": "https://www.linkedin.com/jobs/view/4500083175",
+    "description": "",
+    "location": "United Kingdom",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is seniority uncertainty: this is a Senior GenAI Engineer role, and with no job description available it's hard to confirm the depth of architecture, ownership, or 7+ year expectations, so the score is capped. That said, the technical fit is solid for hands-on LLM automation, agent orchestration, RAG, integrations, and production workflows, which aligns well with Damilola's recent independent client work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T09:15:30.748272+00:00"
   },
   {
     "title": "AI Agent Engineer",
