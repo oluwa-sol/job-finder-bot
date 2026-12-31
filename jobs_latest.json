@@ -143,6 +143,22 @@
     "scraped_at": "2026-12-29T21:14:43.197755+00:00"
   },
   {
+    "title": "AI-ontwikkelaar – ontwikkeling en implementatie AI-toepassingen",
+    "company": "Delta Solutions",
+    "url": "https://www.linkedin.com/jobs/view/4507533304",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is the complete lack of a job description, so there is no evidence this is specifically an LLM/automation build role; by policy that caps the score at 60. Fit is still decent because Damilola has hands-on experience building AI automations, multi-agent workflows, RAG, and integrations, and the role title suggests implementation work rather than research or management. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T17:32:52.746818+00:00"
+  },
+  {
     "title": "Senior AI & RAG Engineer (m/w/d) in Köln",
     "company": "Deloitte",
     "url": "https://www.linkedin.com/jobs/view/4490425676",
