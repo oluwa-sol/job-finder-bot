@@ -15,6 +15,38 @@
     "scraped_at": "2026-12-30T18:14:45.992289+00:00"
   },
   {
+    "title": "KI- und Automation Engineer m/w/d",
+    "company": "TAG Immobilien AG",
+    "url": "https://www.linkedin.com/jobs/view/4505370139",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap is the lack of a job description, so the role’s actual stack, scope, and seniority are unclear and the score is capped at 60. Fit is otherwise solid for a hands-on AI automation builder: Damilola has direct experience with LLM orchestration, multi-agent systems, n8n, APIs, integrations, validation, and client-facing automation delivery. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
+    "title": "Process Automation & AI Specialist (m/w/d)",
+    "company": "Gründerplattform",
+    "url": "https://www.linkedin.com/jobs/view/4505371136",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 60,
+    "reason": "Biggest gap: the role has no description, so the actual day-to-day scope is unclear and should be capped at 60 by policy. Fit-wise, the title suggests process automation and AI work that aligns well with Damilola’s hands-on LLM orchestration, n8n, integrations, and automation delivery experience, with good seniority match for an independent builder. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
     "title": "AI Engineer",
     "company": "ANVA",
     "url": "https://www.linkedin.com/jobs/view/4505096237",
@@ -207,9 +239,9 @@
     "scraped_at": "2026-12-29T12:09:59.764782+00:00"
   },
   {
-    "title": "(Senior) AI Engineer GenAI (m/w/d)",
-    "company": "REWE GROUP",
-    "url": "https://www.linkedin.com/jobs/view/4506802475",
+    "title": "Senior Software Engineer – Automation & Platforms (m/w/d)",
+    "company": "EngRadar",
+    "url": "https://www.linkedin.com/jobs/view/4507350120",
     "description": "",
     "location": "Germany",
     "posted": "",
@@ -218,9 +250,9 @@
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
     "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: the role has no description, so the actual stack, scope, and seniority are unknown, which caps confidence and fits the stated 60 maximum. Fit-wise, Damilola is a strong hands-on builder for GenAI automation, agent orchestration, and integrations, so this could be a good technical match if the role is focused on practical LLM systems rather than SAP-heavy or research-oriented work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T03:09:48.469659+00:00"
+    "score": 57,
+    "reason": "Biggest gap: this role lacks a description, so seniority and daily responsibilities are unclear, and the title suggests a senior software engineer/automation platforms scope that may be broader than his current independent automation-builder experience. Fit: he is strong on hands-on automation, LLM orchestration, integrations, and workflow systems, so if the job is mainly building automation and platform tooling he could contribute well, but I would still cap it at a cautious mid-range score due to the missing details and senior-level ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
     "title": "Senior AI/ML Engineer",
@@ -253,6 +285,22 @@
     "score": 57,
     "reason": "Biggest gap: this is a Senior AI Architect role with no description, so seniority and exact scope are unclear and the posting is capped at 60 by default. Fit is still decent because Damilola has strong hands-on experience building LLM automations, multi-agent workflows, RAG pipelines, and API integrations that align with architect-level implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-29T18:19:46.573985+00:00"
+  },
+  {
+    "title": "Senior AI & Automation Engineer (m/f/x) | München",
+    "company": "fleetster",
+    "url": "https://www.linkedin.com/jobs/view/4506542373",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the posting has no description, so the real scope, seniority, and daily stack are unclear, which caps confidence and keeps this below a strong-match range. Fit-wise, Damilola is a strong hands-on automation/LLM builder with relevant agentic orchestration, integrations, and client delivery experience that could suit a senior AI automation role if the work is mainly building systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
     "title": "Senior AI Engineer – Azure AI Foundry",
@@ -412,22 +460,6 @@
     "score": 55,
     "reason": "Biggest gap: this role is a customer service representative position and explicitly requires the candidate to be currently living in the United States, while Damilola is UTC+1 and based outside the US. Fit-wise, the customer-facing workflow and remote work format are compatible, but the job is not a hands-on AI/building role and the core work appears to be support operations rather than automation engineering.",
     "scraped_at": "2026-12-29T06:09:00.358843+00:00"
-  },
-  {
-    "title": "Junior AI Specialist (UAE National)",
-    "company": "Parsons Corporation",
-    "url": "https://www.linkedin.com/jobs/view/4506845183",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role is only titled Junior AI Specialist with no description, so seniority, day-to-day tools, and actual hands-on scope are unclear, which caps confidence and makes this a cautious fit. On the positive side, Damilola has directly relevant LLM orchestration, multi-agent automation, RAG, validation, and integration experience with n8n/Claude/OpenAI that could align well if the job is building AI workflows rather than research or platform-specific enterprise tooling. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-29T03:09:48.469659+00:00"
   },
   {
     "title": "Partner Management Senior Specialist - AI Expertise",
