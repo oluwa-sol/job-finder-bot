@@ -111,6 +111,22 @@
     "scraped_at": "2026-12-29T12:09:59.764782+00:00"
   },
   {
+    "title": "AI Agent Engineer",
+    "company": "Hunkemöller",
+    "url": "https://www.linkedin.com/jobs/view/4506516260",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so there is no evidence it is a hands-on LLM/automation build role versus a broader AI engineering or platform role. Fit is otherwise plausible because Damilola has strong experience shipping agentic workflows, LLM orchestration, and integrations, but the missing scope and likely seniority uncertainty cap confidence. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2026-12-31T06:59:37.920802+00:00"
+  },
+  {
     "title": "Senior Analyst, Automation & Efficiency",
     "company": "SEI",
     "url": "https://www.linkedin.com/jobs/view/4507520867",
@@ -445,21 +461,6 @@
     "score": 55,
     "reason": "Biggest gap: the role is Senior/likely broad people-intelligence work with no description available, so the real scope may lean into enterprise HR/people systems and senior cross-functional ownership beyond Damilola’s current client-built automation profile. Fit-wise, he is a strong hands-on builder for LLM orchestration, automations, and integrations, but the missing job details and seniority ceiling keep this capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-29T17:33:30.928207+00:00"
-  },
-  {
-    "title": "$6K Monthly Customer Service Agent",
-    "company": "LaBottega USA",
-    "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-    "description": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. La Bottega USA is looking for a customer-oriented service representative that is available to work from home FT or PT. The target is to ensure excellent service standards, respond efficiently to customer inquiries and maintain high customer satisfaction.Â Click the company career webpage to read the work from home position and submit the requested information . LABOTTEGA COMPANY CAREER WEBPAGE Please mention the word **AMIABILY** and tag RNC4yMzYuMTU1Ljcz when applying to show you read the job post completely (#RNC4yMzYuMTU1Ljcz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-    "location": "Remote",
-    "posted": "2026-12-23T16:19:41+00:00",
-    "source": "RemoteOK",
-    "age_days": 5.6,
-    "remote_verdict": "unverified",
-    "remote_note": "remote work confirmed, hiring geography not stated",
-    "score": 55,
-    "reason": "Biggest gap: this role is a customer service representative position and explicitly requires the candidate to be currently living in the United States, while Damilola is UTC+1 and based outside the US. Fit-wise, the customer-facing workflow and remote work format are compatible, but the job is not a hands-on AI/building role and the core work appears to be support operations rather than automation engineering.",
-    "scraped_at": "2026-12-29T06:09:00.358843+00:00"
   },
   {
     "title": "Partner Management Senior Specialist - AI Expertise",
