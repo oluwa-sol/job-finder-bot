@@ -111,20 +111,20 @@
     "scraped_at": "2026-12-30T06:55:55.217083+00:00"
   },
   {
-    "title": "Forward Deployed Engineer (Client-Facing AI Software Engineer)",
-    "company": "RedTech Recruitment",
-    "url": "https://www.linkedin.com/jobs/view/4504202639",
+    "title": "Deployment Strategist, Enterprise AI",
+    "company": "Crewlia",
+    "url": "https://www.linkedin.com/jobs/view/4507853784",
     "description": "",
-    "location": "United Kingdom",
+    "location": "United Arab Emirates",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Kingdom (sponsorship unverified)",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "United Kingdom (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap: the posting has no description, so the exact stack, seniority, and day-to-day scope are unknown; that hard-caps confidence and makes it hard to verify this is a hands-on AI build role rather than a broader client-facing consulting position. Fit is still solid for a Forward Deployed Engineer because Damilola has strong experience shipping LLM automations, multi-agent workflows, integrations, and stakeholder training, which aligns well with client-facing implementation work. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-30T00:13:11.855820+00:00"
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a very senior-sounding enterprise role with no description, so the actual scope may be closer to strategist/consultative work than hands-on building, and the posting’s lack of detail limits confidence. Fit-wise, Damilola is strong on LLM orchestration, automations, integrations, and client-facing implementation, which aligns with enterprise AI deployment work, but the unknown seniority and non-builder risk cap the match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T03:16:52.962085+00:00"
   },
   {
     "title": "AI Developer / Software Engineer - Arabic Speaker Preferred",
@@ -367,6 +367,22 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
+    "title": "Agentic-AI Harness Engineer",
+    "company": "kausable",
+    "url": "https://www.linkedin.com/jobs/view/4505760840",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the complete lack of a job description, so the actual scope, stack, and seniority are unknown and this must be capped at 60. Fit is otherwise solid for a hands-on agentic automation role because Damilola has directly built multi-agent LLM systems, orchestration workflows, RAG pipelines, and integrations with the exact kind of tools this title suggests. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T03:16:52.962085+00:00"
+  },
+  {
     "title": "AI Engineer (all genders)",
     "company": "PRODYNA",
     "url": "https://www.linkedin.com/jobs/view/4447124552",
@@ -541,22 +557,6 @@
     "score": 55,
     "reason": "Biggest gap: this is a (Senior) role with no description available, so the actual day-to-day scope, seniority bar, and stack are unclear and this must be capped at 60, with the senior title also making the fit less certain. The likely overlap is good on AI automation, LLM orchestration, integrations, and hands-on build work, but there is no evidence of the broader years-of-experience or enterprise data-engineering depth Deloitte may expect. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-30T15:13:08.365640+00:00"
-  },
-  {
-    "title": "Senior AI Engineer",
-    "company": "UMO",
-    "url": "https://www.linkedin.com/jobs/view/4494523875",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is that the role has no description, so seniority, stack, and day-to-day scope are unknown and must be capped at 60. Fit is otherwise decent for a hands-on Senior AI Engineer role because Damilola has direct experience building LLM orchestration, multi-agent systems, RAG pipelines, and automation workflows with the exact kind of tools this title usually implies. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-30T03:14:26.149200+00:00"
   },
   {
     "title": "Software Engineer Java & AI (m/w/d) Vollzeit / Teilzeit",
