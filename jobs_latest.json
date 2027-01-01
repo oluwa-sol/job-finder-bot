@@ -111,6 +111,22 @@
     "scraped_at": "2026-12-30T06:55:55.217083+00:00"
   },
   {
+    "title": "Agentic AI Engineer",
+    "company": "Sogeti",
+    "url": "https://www.linkedin.com/jobs/view/4491638400",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that there is no job description, so the role scope and daily stack are unknown; that caps confidence and overall fit. On paper, Damilola matches the likely core of an Agentic AI Engineer role well with hands-on experience building LLM orchestration, multi-agent systems, RAG pipelines, automations, and client-facing delivery, but seniority and actual platform requirements can’t be verified. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T06:16:00.551223+00:00"
+  },
+  {
     "title": "Deployment Strategist, Enterprise AI",
     "company": "Crewlia",
     "url": "https://www.linkedin.com/jobs/view/4507853784",
@@ -365,6 +381,38 @@
     "score": 57,
     "reason": "Biggest gap: this role lacks a description, so seniority and daily responsibilities are unclear, and the title suggests a senior software engineer/automation platforms scope that may be broader than his current independent automation-builder experience. Fit: he is strong on hands-on automation, LLM orchestration, integrations, and workflow systems, so if the job is mainly building automation and platform tooling he could contribute well, but I would still cap it at a cautious mid-range score due to the missing details and senior-level ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
+    "title": "AI Engineer | T&amp;T Data Consultancy",
+    "company": "Cooder",
+    "url": "https://www.linkedin.com/jobs/view/4500660367",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the complete lack of a job description, which makes the actual scope, seniority, and tooling impossible to verify, so this should be capped conservatively. Fit is otherwise decent for a hands-on AI engineer role because Damilola has strong experience building LLM orchestration, agentic automations, RAG pipelines, and integrations in production. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T06:16:00.551223+00:00"
+  },
+  {
+    "title": "Technical Project Builder – AI-Assisted Development",
+    "company": "Alignerr",
+    "url": "https://www.linkedin.com/jobs/view/4507341214",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap: the posting has no description, so the role scope, seniority, and day-to-day stack are unclear, which caps confidence and fit. On the positive side, Damilola is a strong hands-on builder for AI automation, LLM orchestration, agents, and integrations, and the role title suggests adjacent work he can likely do now. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T06:16:00.551223+00:00"
   },
   {
     "title": "Agentic-AI Harness Engineer",
