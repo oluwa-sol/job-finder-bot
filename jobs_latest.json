@@ -96,6 +96,22 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
+    "title": "Senior AI Engineer (w/m/d)",
+    "company": "BWI GmbH",
+    "url": "https://www.linkedin.com/jobs/view/4507904410",
+    "description": "",
+    "location": "Germany",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Germany (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: the role has no description, so the actual stack, scope, and seniority expectations are unknown, which makes it impossible to justify a higher score with confidence. Fit-wise, Damilola is strong for hands-on AI automation, LLM orchestration, agentic workflows, and integrations, and the title suggests a technical building role, but the lack of detail caps the match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T21:14:58.730500+00:00"
+  },
+  {
     "title": "Senior Foundational AI Engineer",
     "company": "Maisa",
     "url": "https://www.linkedin.com/jobs/view/4483691937",
@@ -512,22 +528,6 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
-    "title": "Senior AI Engineer – Azure AI Foundry",
-    "company": "Avanade",
-    "url": "https://www.linkedin.com/jobs/view/4500035712",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is seniority and role ambiguity: this is a Senior Azure AI Engineer role with no description, so there’s no evidence it is mainly the kind of hands-on LLM automation/building work Damilola does today. Fit is moderate because his experience with LLM orchestration, agentic systems, RAG, APIs, and automation platforms aligns well with practical AI integration work, but Azure AI Foundry-specific depth and enterprise Azure stack experience are not shown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-30T21:14:43.207734+00:00"
-  },
-  {
     "title": "Software Engineer Java & AI (m/w/d) Vollzeit / Teilzeit",
     "company": "RIWA GmbH",
     "url": "https://www.linkedin.com/jobs/view/4507565754",
@@ -572,22 +572,6 @@
     "score": 45,
     "reason": "Biggest gap: this is a hands-on accounting role centered on supplier reconciliations, AP aging, cutoff schedules, and finance judgment, while Damilola’s background is in AI automation and workflow engineering rather than accounting operations or ERP-led bookkeeping. Fit is partial only because he is strong at building automation, validation, and exception-handling workflows that could support reconciliation processes, but the core daily work is accounting-heavy and not a native match.",
     "scraped_at": "2027-01-01T09:15:23.847649+00:00"
-  },
-  {
-    "title": "AI Full-Stack Engineer - Corporate Information System - CIS",
-    "company": "ByteDance",
-    "url": "https://www.linkedin.com/jobs/view/4499773963",
-    "description": "",
-    "location": "United Arab Emirates",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "United Arab Emirates (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 45,
-    "reason": "Biggest gap is the role is undefined, and by policy a posting with no description is capped at 60, so there is not enough evidence this is a hands-on LLM/automation build role Damilola can directly assess. Fit-wise, his background in agentic workflows, LLM orchestration, and integrations aligns with the likely corporate systems automation space, but seniority and core stack requirements are unknown. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-30T21:14:43.207734+00:00"
   },
   {
     "title": "AI Engineer (Solution Architecture)",
