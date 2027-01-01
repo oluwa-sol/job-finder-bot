@@ -95,22 +95,6 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
-    "title": "AI Engineer",
-    "company": "ANVA",
-    "url": "https://www.linkedin.com/jobs/view/4505096237",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap: the role has no description, so there is no evidence it is specifically an LLM-agent/automation build role, which caps the score despite ANVA being in the AI space. Fit is still solid for a hands-on AI Engineer given Damilola’s recent experience shipping agentic workflows, LLM orchestration, RAG, integrations, and automation systems end to end. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-30T06:55:55.217083+00:00"
-  },
-  {
     "title": "Agentic AI Engineer",
     "company": "Sogeti",
     "url": "https://www.linkedin.com/jobs/view/4491638400",
@@ -381,6 +365,22 @@
     "score": 57,
     "reason": "Biggest gap: this role lacks a description, so seniority and daily responsibilities are unclear, and the title suggests a senior software engineer/automation platforms scope that may be broader than his current independent automation-builder experience. Fit: he is strong on hands-on automation, LLM orchestration, integrations, and workflow systems, so if the job is mainly building automation and platform tooling he could contribute well, but I would still cap it at a cautious mid-range score due to the missing details and senior-level ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
+    "title": "Data & AI Engineer",
+    "company": "Van Oers",
+    "url": "https://www.linkedin.com/jobs/view/4507594271",
+    "description": "",
+    "location": "Netherlands",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Netherlands (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is the lack of a job description, so the role could be centered on data engineering stacks, BI, or enterprise platforms outside Damilola’s proven automation/LLM focus. Fit is otherwise decent for hands-on AI integration work because he has shipped LLM orchestration, RAG, APIs, and workflow automation end to end, but the unknown scope keeps confidence capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-01T07:24:41.461977+00:00"
   },
   {
     "title": "AI Engineer | T&amp;T Data Consultancy",
