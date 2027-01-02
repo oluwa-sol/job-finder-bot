@@ -1,5 +1,20 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "Choice Talents LTD",
+    "url": "https://www.linkedin.com/jobs/view/4507964883",
+    "description": "Location: Abuja, Lagos and RiversEmployment Type: Full timeResponsibilitiesLead the development and deployment of Machine Learning models and systems.Develop prototypes for future play experiences and integrate solutions into products.Design and build Generative AI pipelines and infrastructure on cloud platforms such as AWS, Google Cloud, and AzureConduct extensive data analysis and prepare high-quality data for Generative AI modelsEvaluate and refine Generative AI models to achieve optimal performance and accuracyCollaborate with stakeholders to identify and implement AI solutions that drive value.Stay updated on the latest Machine Learning technologies and tools.Develop Python code and interfaces (APIs and services) for effective platform architecture and scalability.RequirementA Degree in Computer Science, Artificial Intelligence, or a related field3+ years of experience in building Machine Learning models and delivering high-quality solutions.Experience with cloud-based AI services (e.g., AWS, Azure, Google Cloud).Experience with Graph Machine Learning and applying methods for classification, prediction, and generation tasks.In-depth knowledge of generative AI methods and the ability to adapt them to custom datasets and domains.Proficiency in Python programming and familiarity with common software development tools.Understanding of AI behavioral techniques.Application Closing Date30th September, 2024.How to ApplyInterested and qualified candidates should their application and CV to jobs@choicetalents.com.ng using the job title as the subject of the email. Show more Show less",
+    "location": "Port Harcourt, Rivers State, Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Port Harcourt, Rivers State, Nigeria",
+    "score": 72,
+    "reason": "Biggest gap: this role expects 3+ years of ML model building, cloud-based AI services, and especially Graph Machine Learning, which are not clearly present in Damilola’s background; the title and responsibilities also lean more toward classic ML/AI engineering than agentic automation. Fit is still solid for the generative AI pipeline, Python/API, data validation, stakeholder collaboration, and deployment pieces, and the remote/contract-friendly profile could adapt well to the hands-on building aspects.",
+    "scraped_at": "2027-01-02T18:13:34.994672+00:00"
+  },
+  {
     "title": "Global Payroll Technology and AI Analyst",
     "company": "Meta",
     "url": "https://www.linkedin.com/jobs/view/4490888163",
@@ -254,22 +269,6 @@
     "score": 58,
     "reason": "Biggest gap: this is a Machine Learning Engineer Degree Apprentice role with no description available, so the actual work could involve core ML engineering, model training, or apprenticeship-level responsibilities that may not align with Damilola’s seniority. Fit-wise, he is strong on hands-on automation, LLM orchestration, RAG, integrations, and client delivery, but the lack of detail and the apprentice/title mismatch keep this below a strong match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T18:19:58.134225+00:00"
-  },
-  {
-    "title": "AI-ontwikkelaar – ontwikkeling en implementatie AI-toepassingen",
-    "company": "Delta Solutions",
-    "url": "https://www.linkedin.com/jobs/view/4507533304",
-    "description": "",
-    "location": "Netherlands",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Netherlands (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is the complete lack of a job description, so there is no evidence this is specifically an LLM/automation build role; by policy that caps the score at 60. Fit is still decent because Damilola has hands-on experience building AI automations, multi-agent workflows, RAG, and integrations, and the role title suggests implementation work rather than research or management. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T17:32:52.746818+00:00"
   },
   {
     "title": "Sr. Specialist Solutions Engineer - AI & ML",
