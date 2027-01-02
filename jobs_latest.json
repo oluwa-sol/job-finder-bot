@@ -96,6 +96,38 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
+    "title": "AI Engineer",
+    "company": "SoftwareHouse TR",
+    "url": "https://www.linkedin.com/jobs/view/4505797663",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is the missing job description, so the real scope, stack, and seniority are unknown and this caps confidence and fit. Still, the title suggests a hands-on AI engineering role, and Damilola has strong direct experience building LLM automations, multi-agent systems, RAG pipelines, and integrations that align well if the work is agent/automation-heavy. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T03:15:10.696648+00:00"
+  },
+  {
+    "title": "Domain Advisor Expert - AI Advisory - Travel & Transportation",
+    "company": "SAP",
+    "url": "https://www.linkedin.com/jobs/view/4491912483",
+    "description": "",
+    "location": "United Arab Emirates",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "United Arab Emirates (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "United Arab Emirates (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that SAP-specific advisory work in a travel and transportation context is unclear and likely to require domain and platform experience Damilola does not have, and the posting has no description, which caps confidence. Fit is still reasonable on general AI automation, LLM orchestration, multi-agent systems, integrations, and client-facing delivery, but this looks more like advisory than a hands-on build role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T03:15:10.696648+00:00"
+  },
+  {
     "title": "Machine Learning Engineer, Fraud & Abuse Detection",
     "company": "Telnyx",
     "url": "https://www.linkedin.com/jobs/view/4484401566",
@@ -336,22 +368,6 @@
     "scraped_at": "2026-12-31T06:59:37.920802+00:00"
   },
   {
-    "title": "Senior Analyst, Automation & Efficiency",
-    "company": "SEI",
-    "url": "https://www.linkedin.com/jobs/view/4507520867",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap is that SEI provides no job description, so the actual automation stack, data environment, and hands-on building expectations are unknown; per the rules this caps the score at 60. Fit is still solid at a general level because Damilola has strong hands-on automation and integration experience with LLM orchestration, n8n, APIs, webhooks, and workflow automation, which aligns well with a Senior Analyst, Automation & Efficiency role. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T00:12:56.149882+00:00"
-  },
-  {
     "title": "Senior Software Engineer – Automation & Platforms (m/w/d)",
     "company": "EngRadar",
     "url": "https://www.linkedin.com/jobs/view/4507350120",
@@ -366,6 +382,21 @@
     "score": 57,
     "reason": "Biggest gap: this role lacks a description, so seniority and daily responsibilities are unclear, and the title suggests a senior software engineer/automation platforms scope that may be broader than his current independent automation-builder experience. Fit: he is strong on hands-on automation, LLM orchestration, integrations, and workflow systems, so if the job is mainly building automation and platform tooling he could contribute well, but I would still cap it at a cautious mid-range score due to the missing details and senior-level ambiguity. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
+    "title": "AI/ML Mobile Developer",
+    "company": "JOS",
+    "url": "https://www.linkedin.com/jobs/view/4507957556",
+    "description": "Responsibilities1. AI/ML Development: Design, develop, integrate, and maintain AI and machine learning features, including intelligent automation, prediction, recommendation, classification, or other AI-driven functionality required by the product.2. AI Model Integration: Integrate machine learning models and AI services into production applications, ensuring models can communicate reliably with backend systems and mobile applications.3. Machine Learning Pipelines: Work with data preparation, preprocessing, model training, evaluation, deployment, and monitoring to build reliable machine learning systems that can improve as more data becomes available.4. Mobile Application Development: Build and maintain cross-platform mobile applications using React Native or similar technologies, ensuring responsive interfaces, reliable functionality, and consistent performance across iOS and Android.5. AI-Powered Mobile Features: Implement AI/ML capabilities directly into mobile applications where appropriate, including intelligent recommendations, computer vision, natural language features, personalization, automation, or on-device AI functionality.6. Backend & API Development: Develop and integrate backend services and APIs using technologies such as Node.js, enabling communication between mobile applications, AI/ML systems, databases, and third-party services.7. Data & Model Performance: Analyze data and model performance, identify weaknesses, improve accuracy and efficiency, and ensure AI systems produce reliable results in real-world use cases.8. Testing & Debugging: Test, debug, and troubleshoot AI models, mobile features, APIs, and backend services, identifying technical issues and implementing reliable solutions.9. Performance & Optimization: Optimize AI inference, application performance, API response times, memory usage, and resource consumption, particularly where AI features need to operate efficiently on mobile devices.10. Technical Ownership: Contribute to system architecture, AI/ML strategy, technology selection, development standards, and technical decisions while taking ownership of important engineering projects as an early member of the team. Show more Show less",
+    "location": "Lagos, Lagos State, Nigeria",
+    "posted": "",
+    "source": "LinkedIn",
+    "_linkedin_work_type": "UNKNOWN",
+    "remote_verdict": "global",
+    "remote_note": "location field open worldwide: Lagos, Lagos State, Nigeria",
+    "score": 55,
+    "reason": "Biggest gap: this role requires hands-on React Native mobile app development and more traditional ML pipeline/model work, which is not evident in Damilola’s background centered on AI automation, orchestration, and backend integrations. Fit is still decent for the AI/API/Node.js/integration side, especially for AI-powered product features and backend services, but the mobile and model-training portions make it a partial match rather than a strong one.",
+    "scraped_at": "2027-01-02T03:15:10.696648+00:00"
   },
   {
     "title": "Workplace AI Automation Engineer - NL",
@@ -604,22 +635,6 @@
     "score": 45,
     "reason": "Biggest gap: this is a hands-on accounting role centered on supplier reconciliations, AP aging, cutoff schedules, and finance judgment, while Damilola’s background is in AI automation and workflow engineering rather than accounting operations or ERP-led bookkeeping. Fit is partial only because he is strong at building automation, validation, and exception-handling workflows that could support reconciliation processes, but the core daily work is accounting-heavy and not a native match.",
     "scraped_at": "2027-01-01T09:15:23.847649+00:00"
-  },
-  {
-    "title": "AI Engineer (Solution Architecture)",
-    "company": "Johnson Controls",
-    "url": "https://www.linkedin.com/jobs/view/4497919336",
-    "description": "",
-    "location": "Ireland",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Ireland (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 42,
-    "reason": "Biggest gap is that the role is titled Solution Architecture and the posting has no description, so the actual hands-on build scope is unclear and may skew more architecture than deep agent implementation. On the fit side, Damilola matches the automation, LLM orchestration, integrations, and client-facing delivery parts very well, but the missing detail keeps this capped at a moderate score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T00:12:56.149882+00:00"
   },
   {
     "title": "Solution Advisor Senior/Expert - AI Expertise",
