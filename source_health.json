@@ -15,48 +15,48 @@
     "seconds": 0.5
   },
   "arbeitnow": {
-    "count": 8,
+    "count": 7,
     "status": "ok",
     "seconds": 0.2
   },
   "jobicy": {
-    "count": 14,
+    "count": 16,
     "status": "ok",
-    "seconds": 4.6
+    "seconds": 5.0
   },
   "himalayas": {
-    "count": 3,
+    "count": 2,
     "status": "ok",
     "seconds": 0.5
   },
   "workingnomads": {
     "count": 5,
     "status": "ok",
-    "seconds": 0.1
+    "seconds": 0.4
   },
   "linkedin": {
     "count": 2,
     "status": "ok",
-    "seconds": 712.2
+    "seconds": 717.0
   },
   "linkedin_sponsored": {
     "count": 2,
     "status": "ok",
-    "seconds": 78.4
+    "seconds": 74.4
   },
   "company_boards": {
     "count": 450,
     "status": "ok",
-    "seconds": 8.3
+    "seconds": 11.4
   },
   "hn_hiring": {
     "count": 53,
     "status": "ok",
-    "seconds": 0.8
+    "seconds": 0.9
   },
   "_visa_digest": {
     "last_sent": "2027-01-02T06:12:48.103744+00:00",
-    "runs": 2,
-    "posts": 1158
+    "runs": 3,
+    "posts": 1738
   }
 }
