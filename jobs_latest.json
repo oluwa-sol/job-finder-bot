@@ -16,20 +16,20 @@
     "scraped_at": "2027-01-01T09:15:23.847649+00:00"
   },
   {
-    "title": "AI Engineer (w/m/d)",
-    "company": "1&1",
-    "url": "https://www.linkedin.com/jobs/view/4506596875",
+    "title": "Senior AI Engineer - Finance & Process",
+    "company": "PwC Nederland",
+    "url": "https://www.linkedin.com/jobs/view/4484548018",
     "description": "",
-    "location": "Germany",
+    "location": "Netherlands",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
+    "relocation_market": "Netherlands (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 60,
-    "reason": "Biggest gap is that the role has no description, so the actual stack, scope, and seniority are unknown and this must be capped at 60. Fit-wise, the title suggests an AI engineering/building role and Damilola’s hands-on LLM orchestration, agent systems, automation, and integrations are highly relevant if the job is primarily practical implementation. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T12:16:34.713965+00:00"
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap: this is a Senior/likely lead-level PwC role with no description available, so the true scope is unclear and the title alone suggests a step above Damilola’s current independent builder profile. Fit: he is strong on hands-on AI automation, LLM orchestration, agents, RAG, integrations, and client delivery, which could translate well if the role is implementation-focused rather than SAP/Power Platform/data-heavy consulting. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T15:16:26.412351+00:00"
   },
   {
     "title": "Senior AI Engineer",
@@ -272,20 +272,20 @@
     "scraped_at": "2026-12-31T17:32:52.746818+00:00"
   },
   {
-    "title": "Senior AI & RAG Engineer (m/w/d) in Köln",
-    "company": "Deloitte",
-    "url": "https://www.linkedin.com/jobs/view/4490425676",
+    "title": "Sr. Specialist Solutions Engineer - AI & ML",
+    "company": "Databricks",
+    "url": "https://www.linkedin.com/jobs/view/4499179141",
     "description": "",
-    "location": "Germany",
+    "location": "Netherlands",
     "posted": "",
     "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
+    "relocation_market": "Netherlands (sponsorship unverified)",
     "desc_missing": true,
     "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 58,
-    "reason": "Biggest gap: this is a Senior role at Deloitte with no description available, so the seniority/expectations are unclear and the hard cap limits the score to 60. Fit-wise, Damilola is very relevant for hands-on LLM automation, RAG, orchestration, and integrations, and could contribute well if the role is primarily building AI workflows rather than platform-heavy enterprise consulting. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T12:16:34.713965+00:00"
+    "remote_note": "Netherlands (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 55,
+    "reason": "Biggest gap is seniority/role ambiguity: this is a Sr. Specialist Solutions Engineer role at Databricks, which often leans more pre-sales, platform breadth, and enterprise solutioning than the hands-on AI automation building Damilola has done. The fit is still solid on LLM orchestration, automation, integrations, RAG, and client-facing walkthroughs, but the missing job description and likely senior solution-engineering expectations cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T15:16:26.412351+00:00"
   },
   {
     "title": "AI Engineer / Specialist",
@@ -444,38 +444,6 @@
     "score": 55,
     "reason": "Biggest gap: the role is Senior Machine Learning Engineer with no description available, so the actual scope may involve ML model training/research or broader engineering depth that isn't evidenced here; the lack of detail also forces a conservative cap. Fit: Damilola is a strong hands-on builder for LLM orchestration, agentic automation, RAG, and API integrations, which maps well if this is an applied ML/LLM systems role rather than core research. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T18:19:58.134225+00:00"
-  },
-  {
-    "title": "(Senior) AI Engineer - Co-Innovation Programs (m/w/d)",
-    "company": "Schwarz Corporate Solutions",
-    "url": "https://www.linkedin.com/jobs/view/4505458759",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap: the role has no description, so the exact scope, seniority, and whether it is a hands-on LLM/automation build role versus a broader AI/consulting/programs role are unclear. That said, Damilola is a strong technical fit for co-innovation work involving LLM orchestration, multi-agent systems, RAG, automation, and integrations, but the lack of detail and the seniority ambiguity cap the score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T12:16:34.713965+00:00"
-  },
-  {
-    "title": "Sr. AI Engineer, Consumer Brands",
-    "company": "WON",
-    "url": "https://www.linkedin.com/jobs/view/4506563825",
-    "description": "",
-    "location": "Germany",
-    "posted": "",
-    "source": "LinkedIn-Sponsored",
-    "relocation_market": "Germany (sponsorship unverified)",
-    "desc_missing": true,
-    "remote_verdict": "relocation_ask",
-    "remote_note": "Germany (sponsorship unverified) role, sponsorship not stated: ask the employer",
-    "score": 55,
-    "reason": "Biggest gap is seniority ambiguity: this is a Sr. AI Engineer role with no description, so there’s no evidence it is a pure hands-on LLM automation/building role that he can slot into immediately. Fit is otherwise solid for agentic systems, LLM orchestration, RAG, integrations, and automation delivery, but the lack of detail plus senior-level uncertainty keeps it capped. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
-    "scraped_at": "2026-12-31T12:16:34.713965+00:00"
   },
   {
     "title": "AI Engineer I",
