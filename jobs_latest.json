@@ -96,6 +96,22 @@
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
   },
   {
+    "title": "Machine Learning Engineer, Fraud & Abuse Detection",
+    "company": "Telnyx",
+    "url": "https://www.linkedin.com/jobs/view/4484401566",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 58,
+    "reason": "Biggest gap is that this appears to be a specialized fraud/abuse ML engineering role with no description, so the true scope likely involves model development, data pipelines, and detection systems beyond Damilola’s current LLM automation background. Fit is still decent on hands-on engineering, APIs, orchestration, validation, and automated workflows, but the lack of direct fraud/abuse detection and traditional ML experience keeps it capped well below a strong match. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T00:05:08.630522+00:00"
+  },
+  {
     "title": "Senior AI Engineer (w/m/d)",
     "company": "BWI GmbH",
     "url": "https://www.linkedin.com/jobs/view/4507904410",
@@ -526,6 +542,22 @@
     "score": 55,
     "reason": "Biggest gap: the posting has no description, so the real scope, seniority, and daily stack are unclear, which caps confidence and keeps this below a strong-match range. Fit-wise, Damilola is a strong hands-on automation/LLM builder with relevant agentic orchestration, integrations, and client delivery experience that could suit a senior AI automation role if the work is mainly building systems. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
     "scraped_at": "2026-12-31T03:16:48.983345+00:00"
+  },
+  {
+    "title": "AI Engineer I",
+    "company": "G-P",
+    "url": "https://www.linkedin.com/jobs/view/4477706531",
+    "description": "",
+    "location": "Ireland",
+    "posted": "",
+    "source": "LinkedIn-Sponsored",
+    "relocation_market": "Ireland (sponsorship unverified)",
+    "desc_missing": true,
+    "remote_verdict": "relocation_ask",
+    "remote_note": "Ireland (sponsorship unverified) role, sponsorship not stated: ask the employer",
+    "score": 54,
+    "reason": "Biggest gap is that the role has no description, so seniority, day-to-day scope, and core stack are unclear; that uncertainty also triggers the cap for missing job details. Fit-wise, Damilola is a strong hands-on builder for AI automation, LLM orchestration, and integrations, but this title suggests a likely junior AI engineer role and there’s not enough evidence to justify a higher score. (Scored on title only: LinkedIn description not checked, open the link to confirm.)",
+    "scraped_at": "2027-01-02T00:05:08.630522+00:00"
   },
   {
     "title": "Software Engineer Java & AI (m/w/d) Vollzeit / Teilzeit",
